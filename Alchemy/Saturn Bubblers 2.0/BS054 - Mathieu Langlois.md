@@ -50,7 +50,7 @@ arrangement: "[[A0463]]"
 ### 3. Maestros visibles
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0011]] : Carl Jung
+- [[P0011]] : [[Carl Jung]]
 - [[P0179]] : Lionel Messi
 - [[P0203]] : Donald J. Trump
 - [[P0205]] : Elon Musk
@@ -61,14 +61,14 @@ arrangement: "[[A0463]]"
 
 ### 4. Maestros no visibles
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0016]] : Chamán Abuelo Bolívar
 - [[P0017]] : Taita Óscar Giovanni Queta
 - [[P0030]] : Hermes Trismegisto
 - [[P0349]] : Serapis Bey
-- [[P0425]] : Aleister Crowley
-- [[P0631]] : Allan Kardec
+- [[P0425]] : [[Aleister Crowley]]
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P1615]] : Richard Branson
 - [[P1616]] : Bryan Johnson
 

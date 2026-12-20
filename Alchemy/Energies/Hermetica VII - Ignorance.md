@@ -1,3 +1,11 @@
+---
+template: energy
+aliases:
+  - Corpus Hermeticum VII
+  - Hermetica VII
+collections:
+  - "[[Hermetica]]"
+---
 Perfect Ignorance is Perfect Knowledge Of God
 "You Know that you don't know anything."
 
@@ -12,7 +20,7 @@ It is a wake up call. Usual existence is an intoxicating ignorance of reality.
 
 Hermetic Talk: Knowledge Of God (references)
 
-References by Adi Da Samraj
+References by [[Adi Da|Adi Da Samraj]]
 
 "M" is "Perfect Ignorance"
 

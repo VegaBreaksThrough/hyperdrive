@@ -10,7 +10,7 @@ Ultimately, the gravitational pull of existence is so intense around the termina
 
 This is the only place within the Universe where there is Lawfulness. Without lawfulness, there  would be no consequence, as in the subtle realms. With consequence there is feedback. Through Divine Grace there will always be an Enlightened Being appear at any one time, to  come to show the way. Without the appearance of Enlightened Beings, this realm would  continually wind toward hellish realms. 
 
-They come to reveal the Truth to mankind. Their appearance prevents the imploding of this  realm into darkness. Each teacher comes unfolding a little of the whole process, so that this  place does not fall into the hellish realms. But at this time, the degree of turning away from God  has brought a critical point that has now forced God to come to mankind. 
+They come to reveal the [[Truth]] to mankind. Their appearance prevents the imploding of this  realm into darkness. Each teacher comes unfolding a little of the whole process, so that this  place does not fall into the hellish realms. But at this time, the degree of turning away from God  has brought a critical point that has now forced God to come to mankind. 
 
 **[[Gravity Matrix One]]**   
 

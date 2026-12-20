@@ -1,8 +1,6 @@
 ---
 aliases:
   - The Will Of God
-tags:
-  - TagDelete
 ---
 ![[The Will of God.pdf]]
 #### For the reader, from the editors:
@@ -174,7 +172,7 @@ All articles, so called, are Divine inspiration.
 - [[A0429|What it is to be Human?]]
 - (Six unrelated and untitled statements)
 	- The creative relationship to this vision is not to be found in perfect control, but in perfect surrender (constant flux suggests no possibility of control).
-	- Truth is not fascinating. It is not an experience. Fascination always appears at a sensory level; visual, auditory, some sensual experience. Truth is not of this kind. Anyone who is living the Truth is not fascinating as a rock star, for example, is fascinating.
+	- [[Truth]] is not fascinating. It is not an experience. Fascination always appears at a sensory level; visual, auditory, some sensual experience. [[Truth]] is not of this kind. Anyone who is living the [[Truth]] is not fascinating as a rock star, for example, is fascinating.
 	- God is the only Genius. We are nothing at all.
 	- You have to praise children to have them grow into the voice of your praise.
 	- Bodily well-being is paramount for health, harmony and spiritual engagement, which is the surrender of the breath into the unity from whence it came.
@@ -250,7 +248,7 @@ All articles, so called, are Divine inspiration.
 ### **Glossary**
 
 **[[Actuality]]:**
-Everyday ‘reality’, or the dream state, is termed [[Actuality]] for the purpose of this book. [[Actuality]] is the everyday ‘reality’ that most people take for granted, but in Truth is not real. [[Actuality]] is like a dream state, which we only call ‘real’, rather than recognizing it as a temporary psycho-physical effusion or dream. (See Glossary: [[Reality]])
+Everyday ‘reality’, or the dream state, is termed [[Actuality]] for the purpose of this book. [[Actuality]] is the everyday ‘reality’ that most people take for granted, but in [[Truth]] is not real. [[Actuality]] is like a dream state, which we only call ‘real’, rather than recognizing it as a temporary psycho-physical effusion or dream. (See Glossary: [[Reality]])
 
 **[[Alchymie]] / [[Alchymie|Hermetic]] / [[Alchymie|Alchymeic]]:**
 
@@ -258,18 +256,18 @@ Everyday ‘reality’, or the dream state, is termed [[Actuality]] for the purp
 
 Alchemy is commonly known as the transmutation of base metal into gold. Considering this as an early form of chemistry is fallacious. In our understanding, this statement is a metaphor, being that it is the person that is the base metal. So it is about enlightenment - the gold of enlightenment. The word is spelled as it was in the old language – [[Alchymie]] – to differentiate it from chemistry. This spelling reflects our understanding of [[Alchymie]] as real spiritual transformation.
 
-The origins of [[Alchymie]] are ancient and mysterious. The legendary Egyptian philosopher and Alchymist, Hermes Trismegistus (also known as Thoth), developed the [[Alchymie|alchymeic]] process known as Hermetic or [[Alchymie|Hermetic]] Science and wrote the Emerald Tablet. Upon this Emerald Tablet, Hermes inscribed his famous observation: “As above, so below,” as well as a description and language of the process of creation. Most, if not all, historical evidence of Hermes Trismegistus, including the Emerald Tablet, has been destroyed, hidden, or lost over time. There are now only channeled or intuited versions available.
+The origins of [[Alchymie]] are ancient and mysterious. The legendary Egyptian philosopher and Alchymist, [[P0030|Hermes Trismegistus]] (also known as [[Thoth]]), developed the [[Alchymie|alchymeic]] process known as Hermetic or [[Alchymie|Hermetic]] Science and wrote [[A0407|the Emerald Tablet]]. Upon this [[A0407|Emerald Tablet]], Hermes inscribed his famous observation: “As above, so below,” as well as a description and language of the process of creation. Most, if not all, historical evidence of [[P0030|Hermes Trismegistus]], including [[A0407|the Emerald Tablet]], has been destroyed, hidden, or lost over time. There are now only channeled or intuited versions available.
 
-The likelihood that any serious statement of Hermetic Science exists with any authority is most unlikely. Commonplace descriptions may exist in the world of the “puffers” and those willing to make exorbitant statements. (Puffers are dilettantes with respect to Alchymie, huffing and puffing and getting no- where, because they take it all so literally!) 
+The likelihood that any serious statement of Hermetic Science exists with any authority is most unlikely. Commonplace descriptions may exist in the world of the “puffers” and those willing to make exorbitant statements. (Puffers are dilettantes with respect to [[Alchymie]], huffing and puffing and getting no- where, because they take it all so literally!) 
 
-We have to separate myth from actuality - Gold as a metal is normally made in stars (through nuclear fusion). Imagine trying to transmute it from base metals in a little pot on earth! The process of turning lead into gold has to be metaphorical or allegorical. Turning us into enlightened beings itself takes a huge amount of energy and is remarkably difficult - practically impossible for most people. Spiritual transformation has all the elements of Alchymie - it requires a huge amount of heat applied steadily over years to make a difference to the usual consciousness, which is dense, karmic and lead-like. Gold is the symbol of enlightenment. 
+We have to separate myth from actuality - [[Gold]] as a metal is normally made in stars (through nuclear fusion). Imagine trying to transmute it from base metals in a little pot on earth! The process of turning lead into gold has to be metaphorical or allegorical. Turning us into enlightened beings itself takes a huge amount of energy and is remarkably difficult - practically impossible for most people. Spiritual transformation has all the elements of [[Alchymie]] - it requires a huge amount of heat applied steadily over years to make a difference to the usual consciousness, which is dense, karmic and lead-like. [[Gold]] is the symbol of enlightenment. 
 
 There is scant information on Pharaonic Alchymie, but it can be surmised that Hermetic Alchymie is a development upon Pharaonic Alchymie. The scarcity of historic information leaves us little else to say.
 
 
 
-**Angelic Forms / Angels:**
-Within the cosmic mandala, there are angelic realms. Angels are fixed forms in this world - whereas the human being can range from everything from the lowest to the highest states. Angels purport to be, in some cases, great help to human beings, but they need to be directed. It is also purported that they live a long, long time, but they are still forms within the cosmic domain and eventually everything put together falls apart. One can imagine they must enjoy blissful states all the while, although they can obviously suffer pain for all the loveless condition that is the earth realm. Eventually they’ll be translated to the Divine domain. What gathers that is a mystery.
+**Angelic [[Form|Forms]] / [[Angels]]:**
+Within the cosmic mandala, there are angelic realms. [[Angels]] are fixed forms in this world - whereas the human being can range from everything from the lowest to the highest states. [[Angels]] purport to be, in some cases, great help to human beings, but they need to be directed. It is also purported that they live a long, long time, but they are still forms within the cosmic domain and eventually everything put together falls apart. One can imagine they must enjoy blissful states all the while, although they can obviously suffer pain for all the loveless condition that is the earth realm. Eventually they’ll be translated to the Divine domain. What gathers that is a mystery.
 
 **Ascension:** 
 
@@ -308,7 +306,7 @@ This term refers to the integrated functioning of the body and mind, particularl
 
 The brain-mind is a ‘limiter’ that produces this vision of human life. There may be aspects of mind that are not dependent on the brain, but for life in this world, the mind is dependent on the brain.
 
-**Body-mind-self:**
+**[[Soul|Body-mind-self]]:**
 This term describes the combined identity of the body, mind, and self as experienced by individuals. It represents the ordinary, ego-based sense of self that identifies with the physical body and personal mind, often leading to a limited and separate sense of identity.
 
 The ‘soul’ or all that which must be yielded up at last in order to realise God.
@@ -326,11 +324,11 @@ Communion refers to the deep spiritual connection or union with the Divine. Divi
 **Confession / Happy Confession:**
 Confession in this context is the acknowledgment of one’s limitations, errors, and sins before God, accompanied by a sincere desire for forgiveness and transformation. Happy Confession goes further to recognize and confess the joy of surrendering to Divine Will, embracing the truth of existence beyond personal suffering.
 
-**Conscious / Consciousness:**
-Consciousness is the state of being aware of and able to perceive, think, and experience. It is the fundamental quality of being that allows us to engage with reality, both internal and external. In spiritual terms, consciousness is often seen as the essence of the Divine, the underlying reality of all existence.
+**Conscious / [[Consciousness]]:**
+[[Consciousness]] is the state of being aware of and able to perceive, think, and experience. It is the fundamental quality of being that allows us to engage with reality, both internal and external. In spiritual terms, consciousness is often seen as the essence of the Divine, the underlying reality of all existence.
 
 **[[Conductivity]] / Conducting:**
-Conductivity refers to the ability to channel or transmit spiritual energy, often related to practices that open the body and mind to Divine influence. Conducting is the process of allowing this energy to flow through oneself, facilitating healing, transformation, and spiritual awakening.
+[[Conductivity]] refers to the ability to channel or transmit spiritual energy, often related to practices that open the body and mind to Divine influence. Conducting is the process of allowing this energy to flow through oneself, facilitating healing, transformation, and spiritual awakening.
 
 **[[Cosmic Display]]:**
 This term describes the entire manifest universe as a play of Divine energy. The [[Cosmic Display]] is the outward expression of the Divine, seen as an interconnected and dynamic field of existence, where every part reflects the whole.
@@ -344,7 +342,7 @@ Creative control refers to the ability to direct and shape one’s experiences a
 **[[Crucible]] / Alchymeic Crucible:**
 A crucible is a container where substances are melted or transformed by heat. In Alchymic terms, the crucible represents the process of spiritual transformation, where the soul undergoes intense purification and refinement to achieve enlightenment.
 
-**Death Process:**
+**[[Death Process]]:**
 The death process is the transition from physical life to the afterlife. It is viewed not as an end but as a transformation, where the soul leaves the physical body and enters a different state of existence. This process involves the shedding of the gross body and the continuation of life in subtle or causal dimensions.
 
 **Disease:**
@@ -372,7 +370,7 @@ Ecstasy is the state of being carried away by overwhelming joy, love, or spiritu
 Embodiment is the process of bringing spiritual truths and principles into physical form. It involves living in alignment with Divine Will and manifesting the qualities of the Divine in every aspect of life. Embodiment also refers to the way in which the soul inhabits the body and expresses itself in the world.
 
 **Energy and Feeling:**
-Energy and feeling are closely related, as feelings are often the expression of underlying energies within the body-mind-self. Understanding and managing these energies is essential for spiritual growth, as they influence our thoughts, emotions, and physical well-being.
+Energy and feeling are closely related, as feelings are often the expression of underlying energies within the body-mind-self. [[Understanding]] and managing these energies is essential for spiritual growth, as they influence our thoughts, emotions, and physical well-being.
 
 **Eternal Life:**
 Eternal life is the state of being that transcends physical death. It is the [[Realisation|realization]] of one’s true nature as an immortal soul, always connected to the Divine. Eternal life is not merely endless existence but a continuous state of blissful union with God.
@@ -384,17 +382,17 @@ To exist is to have being, to be alive, to be present. In spiritual terms, exist
 The [[Feeling Dimension]] refers to the realm of emotions and sensations, where we experience life on a more subtle level. It is the bridge between the physical and the spiritual, allowing us to connect deeply with ourselves, others, and the Divine.
 for us to awaken the feeling centre or [[Feeling Dimension]] in order to allow ourselves to be love. When this feeling centre is open, it is felt to be a vulnerable position and we may quickly close it again to protect ourselves. It is difficult to remain loving in a world that feels particularly threatening on many occasions. It follows that we cannot remain in a self-contracted self-protective position and love at the same time. 
 
-**Form of Reality:**
+**Form of [[Reality]]:**
 Immutable unqualified recognition of God. Form of our relationship: The form of our relationship in truth is “I love you” always, not miscreant resort to reactive emotional babble. 
 
 **Functional Life:**
-To function in this life and be effective requires mastery over the early stages of life - at least the first three, as described by Adi Da. Being functional depends upon maturity in the third stage of life (development of will and intention) so you can conceive of something and bring it to fruition. The maturation of the first three stages could be the beginning of awakening to the fourth stage of life, which is the total [[sacrifice]] of one’s energy and time for apparent others - a ‘low grade’ saint at the truly human level of things, or the beginning of true sainthood where we are absorbed and live as love. 
+To function in this life and be effective requires mastery over the early stages of life - at least the first three, as described by [[Adi Da]]. Being functional depends upon maturity in the third stage of life (development of will and intention) so you can conceive of something and bring it to fruition. The maturation of the first three stages could be the beginning of awakening to the fourth stage of life, which is the total [[sacrifice]] of one’s energy and time for apparent others - a ‘low grade’ saint at the truly human level of things, or the beginning of true sainthood where we are absorbed and live as love. 
 
 **[[Frontal Line]]:**
 The front of the gross-vital (face forward). This [[Frontal Line]] is enlivened by the circle of conductivity, as the [[The Nine Angelic Realms|chakras]] are all lit up. Alternatively, the life-force spews out the [[Frontal Line]], manifesting as all the aberrations of the usual personality. 
 
 **[[Grace]]:** 
-Grace suggests that spiritual striving is not real. Spiritual advancement is granted effortlessly and freely by the Divine as grace. (See the Scribble: [[A0019|Take Heed Submission to Grace is the Only Way]]) 
+[[Grace]] suggests that spiritual striving is not real. Spiritual advancement is granted effortlessly and freely by the Divine as grace. (See the Scribble: [[A0019|Take Heed Submission to Grace is the Only Way]]) 
 
 **Gross / Gross-vital form / Gross-vehicle:** The food body / flesh form. (See Glossary: [[Body]])
 
@@ -411,7 +409,7 @@ The healing referred to in this book is the healing of the restoration to the co
 A matter of love, the presence that is love, is healing of all things, of all aspects of this life.
 
 **Heart:**
-The heart is a volume – the volumetric feeling center that touches all matters, even infinitely. Also see the *Heart of Understanding* by Adi Da in *The Knee of Listening*.
+The heart is a volume – the volumetric feeling center that touches all matters, even infinitely. Also see the *Heart of Understanding* by [[Adi Da]] in *[[The Knee Of Listening|The Knee of Listening]]*.
 
 **Heat/ Burn / Fire:**
 When we discipline an indulgent activity, we are going against our habits. This causes a heat or burn because the tendency or habit is not indulged despite a desire to do so. This is the heat of transformation that is a prime characteristic of the [[Alchymie|alchymeic]] process. (See Glossary: *[[Alchymie]]*)
@@ -426,7 +424,7 @@ The [[The Hermetic Touch is About Remembrance|hermetic touch]] penetrates the il
 
 The [[The Hermetic Touch is About Remembrance|hermetic touch]] is the entrance of the Divine into the ordinary situation.
 
-**Hermes Prophecy:**
+**[[A0014|Hermes Prophecy]]:**
 A prophecy of the philosopher and Alchymist Hermes Trismegistus:
 
 “Every sacred voice will be silenced.  
@@ -448,8 +446,8 @@ The perception of reality as separate from the Divine, which is considered an il
 **Immortal / Immortality:**
 Immortality refers to the eternal existence of the soul, beyond physical death. It is the [[Realisation|realization]] of one's true nature as eternal and indestructible, living in unity with the Divine.
 
-**Karma / Karmic Destiny:**
-Karma is the law of cause and effect, where every action has a corresponding reaction, shaping one's future experiences. Karmic destiny refers to the accumulation of actions and their consequences that determine the course of an individual's life.
+**[[Karma]] / Karmic Destiny:**
+[[Karma]] is the law of cause and effect, where every action has a corresponding reaction, shaping one's future experiences. Karmic destiny refers to the accumulation of actions and their consequences that determine the course of an individual's life.
 
 **Life-force:**
 The vital energy that animates all living beings. It is the sustaining power of life, flowing through the body, mind, and spirit, often associated with breath, prana, or chi.
@@ -461,9 +459,9 @@ Mysticism is the pursuit of direct, personal experience of the Divine, beyond in
 A state of spiritual [[Realisation|realization]] where there is no longer any search for truth or conflict within the mind. It is the condition of being fully at peace, knowing that all is already complete and perfect in the Divine.
 
 **[[Reality]] / [[Realisation|Realization]]:**
-Reality, in the spiritual sense, refers to the true, unchanging nature of existence, which is God. [[Realisation|Realization]] is the awakening to this truth, where one sees beyond the illusions of the world and recognizes the Divine as the only reality.
+[[Reality]], in the spiritual sense, refers to the true, unchanging nature of existence, which is God. [[Realisation|Realization]] is the awakening to this truth, where one sees beyond the illusions of the world and recognizes the Divine as the only reality.
 
-**Remembrance / Divine Remembrance:**
+**[[Remembrance]] / Divine Remembrance:**
 The practice of constantly recalling and being aware of the Divine presence. It is the cultivation of a deep, ongoing connection with God, where the mind and heart are always oriented toward the Divine.
 
 **Sub-human:**
@@ -475,7 +473,7 @@ The subtle forms of the gross body can often get distorted through tensions in t
 **Subtle dimension / subtle state:**
 (See Glossary: Causal State / Dream state)
 
-**Symbol of our [[Sacrifice]]:**
+**[[Symbol of our Sacrifice]]:**
 Our relationship to the breath, the surrender to God via the breath, sacrificing all that is less than love, for example, neither dramatizing nor clinging to that which is less than love.
 
 **[[A0001|Tears of Shiva]]:**
@@ -484,13 +482,13 @@ Shiva is an aspect of God: the aspect is the demand for [[sacrifice]], of even y
 **Unconscious / Unconsciousness:**
 The mind is our capacity to reflect things to ourselves. To have no reflection is to be unconscious. We need to be able to engage the reflecting process and to be cognizant about ourselves in this world, which includes appropriate levels of behavior. We have to be able to engage the moral disposition. (N.B. We need to be able to participate in the mind of reflection to be cognizant, but not be trapped by it, or its constructs as an addictive process. We need to be possessed by heart feeling as love.)
 
-**Understanding / Perfect Understanding:**
-To understand is the form of reality (see the Heart of Understanding in Adi Da’s *Knee of Listening*). In understanding, we begin to create in the form and logic of reality. (See, Know, Understand)
+**[[Understanding]] / Perfect Understanding:**
+To understand is the form of reality (see [[A0337|the Heart of Understanding]] in [[Adi Da]]’s *Knee of Listening*). In understanding, we begin to create in the form and logic of reality. (See, Know, Understand)
 
 **Usual / Ordinary / Conventional / Conventional life:**
 This often refers to the common personality and what is ordinarily or usually done. From our degeneration into rationalism, we see this world as being peopled by billions of apparent others. The truth is there is no such thing as billions of apparent others; they are figments in a dream. In our rationalism, these figments seem to take on an actual existence, whereas really they are just figments of ourselves we embrace as apparently real. It is all just an ongoing dream. Just so, all kinds of rational notions are imposed on these figments. These are conventional because we live by cultural conventions, including all levels of desiring and restrictions. Of course, there are extremes that stand outside the bounds of what we like to call humans, for instance, psychopaths—where everything is simply decided by their own core personality, as judge, jury, and executioner.
 
-**Very Consciousness:**
+**Very [[Consciousness]]:**
 Very Consciousness is the very reality that is God.
 
 **Will and Intention:**
@@ -500,7 +498,7 @@ Very Consciousness is the very reality that is God.
 We yield up the whole body (multidimensional structure that coincides with the cosmos) and all possible motivations within the cosmos. (See Glossary: Body)
 
 **Writings:**
-The [[Ecstatic Communication]] written in this book. (See Scribble: A Metareflection on “From Beyond the Gap.” ... the writings are an invitation to pass through a particular ‘doorway’ in order to be ‘relieved’ of some ‘aspect’ of our conventional living...)
+The [[Ecstatic Communication]] written in this book. (See Scribble: [[A Metareflection on “From Beyond the Gap.”]] ... the writings are an invitation to pass through a particular ‘doorway’ in order to be ‘relieved’ of some ‘aspect’ of our conventional living...)
 
 **Yellow place:**
 We are associated with a yellow dwarf [[A0437|sun]], so we glow with its ‘yellow’ radiation and are sustained by it. (See Glossary: Place)

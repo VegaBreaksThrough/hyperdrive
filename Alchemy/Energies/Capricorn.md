@@ -56,7 +56,7 @@ Mais plus qu’une lutte, on peut y voir une **correspondance** ou une **comp
 
 ### **Le Capricorne et les cycles.**
 
-Au coeur de l’hiver, au moment le plus sombre et le plus désespéré, le Capricorne annonce un rebond, une renaissance, autrement dit un **cycle nouveau.** Nous sommes au minuit de l’année, face à la « porte des dieux », dans cet entre-deux qui nous invite à tourner la page, à nous projeter vers l’avenir sans pour autant renier le passé.
+Au coeur de l’hiver, au moment le plus sombre et le plus désespéré, le Capricorne annonce un rebond, une renaissance, autrement dit un **cycle nouveau.** [[Nous]] sommes au minuit de l’année, face à la « porte des dieux », dans cet entre-deux qui nous invite à tourner la page, à nous projeter vers l’avenir sans pour autant renier le passé.
 
 Le Capricorne s’est retiré sur lui-même. Il a concentré ses forces vitales intérieures, qui pourront bientôt rejaillir à l’extérieur. Les scories du passé ont été abandonnées : l’individu a renoncé à ce qu’il était, il est prêt pour une nouvelle vie.
 
@@ -68,7 +68,7 @@ A la même période, **Noël** est le « jour de la naissance » (cf. le th�
 
 Le Capricorne sonne donc la renaissance de l’être, rendue possible par un processus de **transformation intérieure.** Ce processus rappelle directement les principes de l’**[alchimie spirituelle](https://www.jepense.org/alchimie-spirituelle-definition/)**, science qui consiste à trouver l’or caché dans le plomb, autrement dit à prendre conscience de notre nature véritable.
 
-Nous citerons deux principes essentiels de l’alchimie spirituelle qui peuvent éclairer le symbolisme du Capricorne :
+[[Nous]] citerons deux principes essentiels de l’alchimie spirituelle qui peuvent éclairer le symbolisme du Capricorne :
 
 - la correspondance entre les opposés : _Ce qui est en bas est comme ce qui est haut_ (**[Table d’Emeraude](https://www.jepense.org/table-demeraude-texte-signification/)** d’[Hermès Trismégiste](http://www.cosmovisions.com/$HermesTrismegiste.htm)),
 - la connaissance de soi : _Visite l’intérieur de toi-même, et en rectifiant tu trouveras la pierre cachée_ (formule alchimique **[VITRIOL](https://www.jepense.org/vitriol-signification-maconnique-interpretation/)**).

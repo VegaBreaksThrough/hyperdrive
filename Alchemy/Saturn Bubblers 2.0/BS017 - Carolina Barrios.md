@@ -63,10 +63,10 @@ arrangement: "[[A0463]]"
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0007]] : SPDA Reina Orden Sagrada Guerreros Del Arcoíris
 - [[P0009]] : SPDA Robert Detzler
-- [[P0011]] : Carl Jung
+- [[P0011]] : [[Carl Jung]]
 - [[P0018]] : SPDA Gonzalo De Lara Rojas
 - [[P0030]] : Hermes Trismegisto
 - [[P0551]] : Elisa Alicia Lynch Loyd
@@ -86,10 +86,10 @@ arrangement: "[[A0463]]"
 - [[P0343]] : Leonardo Da Vinci
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0530]] : Polvo Cósmico
 - [[P0553]] : Agustín Pío Barrios Ferreira
 - [[P0554]] : Francisca Pizarro Yupanqui
 - [[P0555]] : Iris Apfel
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 

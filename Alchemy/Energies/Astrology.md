@@ -142,16 +142,16 @@ Si on considère que le Bélier est le premier signe, si la planète est dans la
 | 1      | Le moi, le Soi, la vie de l'individu en général, son apparence physique, sa condition et sa nature. Masque social.                                                                                                                                                        | Qui tu es, ton Mejunje                                                                                   | Vie (feu) / Cardinal         |
 | 2      | Abondance et manifestation, énergie vitale, finances, gestion, biens acquis et enfants. Choses que tu estimes.                                                                                                                                                            | Relation avec le 3D, tes capacités, ressources financières                                               | Substance (terre) / Fixe     |
 | 3      | L'intelligence fonctionnelle, l'esprit et ses processus, la parole, la communication, l'écriture, les courts trajets, les liens du sang, les frères et sœurs et les voisins. Éducation jeune, attitude face à l’apprentissage.                                            | Communication, communiquer ton être et ta présence                                                       | Relation (air) / Mutable     |
-| 4      | La lignée maternelle, le principe féminin, , la connexion avec la Terre Mère et la mère, la famille, l'histoire, l'origine, l'héritage, les émotions. Maison, immobilier, sécurité, circonstances de fin de vie.                                                          | Karma familial, ce que tu reçois de tes parents, assimilation des 7 premières années de vie              | Émotion (eau) / Cardinal     |
-| 5      | Le père, l'éducation, les relations personnelles, la conscience, le leadership, le pouvoir et le divertissement. Romance, enfants, créativité, expression de soi.                                                                                                         | Création dans le 3D, connexion avec Terre Mère et Soleil, nécessite un 6e sceau propre, jardin prospère  | Vie (feu) / Fixe             |
+| 4      | La lignée maternelle, le principe féminin, , la connexion avec la [[Mother Earth|Terre Mère]] et la mère, la famille, l'histoire, l'origine, l'héritage, les émotions. Maison, immobilier, sécurité, circonstances de fin de vie.                                                          | [[Karma]] familial, ce que tu reçois de tes parents, assimilation des 7 premières années de vie              | Émotion (eau) / Cardinal     |
+| 5      | Le père, l'éducation, les relations personnelles, la conscience, le leadership, le pouvoir et le divertissement. Romance, enfants, créativité, expression de soi.                                                                                                         | Création dans le 3D, connexion avec [[Mother Earth|Terre Mère]] et Soleil, nécessite un 6e sceau propre, jardin prospère  | Vie (feu) / Fixe             |
 | 6      | Manifestation de l'énergie vitale, du travail, de la production personnelle, de la maladie, des relations de pouvoir au travail, des oncles et tantes, des animaux domestiques.<br><br>Service, habitudes et routines.                                                    | Routine, récolte des investissement, labeur (Empereur - Tarot)                                           | Substance (terre) / Mutable  |
 | 7      | La projection du soi dans la société, le mariage, les contrats, les associés, le conjoint, les grands-parents et les relations avec la société. Relations, partenariats, enemies ouverts.                                                                                 | Partenariat, compréhension/relation entre le féminin-masculin                                            | Relation (air) / Cardinal    |
 | 8      | Transformation spirituelle profonde, mort de l'égo, renaissance, fertilité, héritage, finances du conjoint/partenaire et testaments. Sexe, mort, transformation, ressources communes, mystères, magie, intérêts occultes.                                                 | Faire tout mourir pour résurection                                                                       | Émotion (eau) / Fixe         |
 | 9      | Le chemin vers les objectifs, la spiritualité, le soi supérieur, le maître spirituel, le plan divin, l'Esprit supérieur, les études supérieures, les voyages à l'étranger et les longs voyages. Éducation supérieure, religion, philosophie et publications.              | une fois que tu renaîs, tu recrée une institution intègre                                                | Vie (feu) / Mutable          |
 | 10     | Réalisation de soi, objectifs atteints, karma et réussite sociale. Carrière, vocation, un parent (père).                                                                                                                                                                  | Réputation, modèle de citoyen, ce que tu représentes pour les autres, responsabilité, ma trace sur terre | Substance (terre) / Cardinal |
-| 11     | Amitié, projets éventuels, intelligence fonctionnelle, communications, liberté, Alqvimia et leadership social. Communauté, travail d’équipe, espoirs, souhaits et aspirations.                                                                                            | Communauté, my tribe, relation avec les autres                                                           | Relation (air) / Fixe        |
+| 11     | Amitié, projets éventuels, intelligence fonctionnelle, communications, liberté, [[Alqvimia]] et leadership social. Communauté, travail d’équipe, espoirs, souhaits et aspirations.                                                                                            | Communauté, my tribe, relation avec les autres                                                           | Relation (air) / Fixe        |
 | 12     | Connexion avec l'Esprit, le système de santé, les épidémies et pandémies, les magies et la mort. Santé, mysticisme, spiritualité, karma, sacrifice, hospitalité, solidarité, vie spirituelle et détachement émotionnel. Isolement, secrets, subconscient, ennemis cachés. | Le Monde, résurrection, ascension                                                                        | Émotion (eau) / Mutable      |
-|11|Amitié, projets éventuels, intelligence fonctionnelle, communications, liberté, Alqvimia et leadership social. Communauté, travail d’équipe, espoirs, souhaits et aspirations.|Communauté, my tribe, relation avec les autres|Relation (air) / Fixe|
+|11|Amitié, projets éventuels, intelligence fonctionnelle, communications, liberté, [[Alqvimia]] et leadership social. Communauté, travail d’équipe, espoirs, souhaits et aspirations.|Communauté, my tribe, relation avec les autres|Relation (air) / Fixe|
 |12|Connexion avec l'Esprit, le système de santé, les épidémies et pandémies, les magies et la mort. Santé, mysticisme, spiritualité, karma, sacrifice, hospitalité, solidarité, vie spirituelle et détachement émotionnel. Isolement, secrets, subconscient, ennemis cachés.|Le Monde, résurrection, ascension|Émotion (eau) / Mutable|
 
   
@@ -311,51 +311,51 @@ Si une planète d’importance était rétrograde au moment de la naissance, y p
 DESCRIPTION OF THE FIRE OF THE ASTROLOGY ENERGIES AND FIRE OF THE HEART OF THE PLANETS AND STARS FROM THE GIFTS OF JOPHIEL  
   
 
-"The purest form of astrological practice tries to dissolve all the destinations written in the stars, which reflect the brain-mind pattern" (Jessa), this quotation becomes a goal that the Alchemist leaves pending, Astrology 2.0 It is the art of achieving that goal.
+"The purest form of astrological practice tries to dissolve all the destinations written in the stars, which reflect the brain-mind pattern" (Jessa), this quotation becomes a goal that [[A1441|the Alchemist]] leaves pending, Astrology 2.0 It is the art of achieving that goal.
 
   
 
-«All fire from the heart clear Karma (pattern being repeated). Clear the patterns that are surrounding the karma. It clears the same karma as what’s affecting the planet. It’s a focus that we have on an issue, it helps remove a focus on something that isn’t divine. It takes the focus and brings it into reality. Going farther back to the source of the problem/focus. »
+«All fire from the heart clear [[Karma]] (pattern being repeated). Clear the patterns that are surrounding the karma. It clears the same karma as what’s affecting the planet. It’s a focus that we have on an issue, it helps remove a focus on something that isn’t divine. It takes the focus and brings it into reality. Going farther back to the source of the problem/focus. »
 
   
 
-1. ### Astrology Teacher 2.0
+1. ### [[The Astrology Wizard|Astrology Teacher]] 2.0
     
 
 For those who see the truth of astrology, they are only witnesses to the fact that the interior becomes the exterior and that the exterior has an influence on the interior. Hermes Trismegisto puts it: "as is above, so below". The purest form of astrological practice tries to dissolve all the destinies written in the stars, which reflect the pattern of the brain-mind itself, the psyche is the destination machine and the Stars are the four-dimensional pattern of that psyche. ” (Jessa)  
   
-The Astrology Teacher 2.0 is a [[A0232|facilitator]], a guide, who takes us on a beautiful journey through the Hearts of our Planet, the [[Fire from the Heart of the Solar System|Solar System]], and the Cosmos, to connect with God. It helps us to know our place in the universe and to sustain it, to move in that great abysmal, mysterious, bright, unfathomable whirlwind of the Cosmos. It teaches us the "amazement of myself, when we see our Universe", that we are not a personality, that we are pure Heart, that we are at birth an instant from the universe, it shows us the relationships with the family, with humanity, with society , with Mother Earth. It teaches us to travel through Karma, to heal it, to clean it, to transform our lives. To overcome destiny and transform ourselves to love ...  
+The [[The Astrology Wizard|Astrology Teacher]] 2.0 is a [[A0232|facilitator]], a guide, who takes us on a beautiful journey through the Hearts of our Planet, the [[Fire from the Heart of the Solar System|Solar System]], and the Cosmos, to connect with God. It helps us to know our place in the universe and to sustain it, to move in that great abysmal, mysterious, bright, unfathomable whirlwind of the Cosmos. It teaches us the "amazement of myself, when we see our Universe", that we are not a personality, that we are pure Heart, that we are at birth an instant from the universe, it shows us the relationships with the family, with humanity, with society , with [[Mother Earth]]. It teaches us to travel through [[Karma]], to heal it, to clean it, to transform our lives. To overcome destiny and transform ourselves to love ...  
   
 
-2. ### Biodynamics Teacher (Astrologer of Mother Earth and her relation with the Cosmos)
+2. ### [[Biodynamics Teacher]] (Astrologer of [[Mother Earth]] and her relation with the Cosmos)
     
 
-Biodynamic Agriculture ... "is a cultivation system based on the preparation of organic fertilizers that bring the recovery of the life force in the soil."  
-“Biodynamics is taking the organic approach of bringing the soil to life, thus allowing what is grown in the soil to be a living organism, full of life force. Thus, the inspiration of this magician energy is to awaken our conscious participation in this process, (beyond the degrading use of pesticides, insecticides and herbicides) in which we assist in bringing restoration to the Earth plane and in turn receiving an optimal level to Nutrient production May this energy be an inspiration for positive gardening lifestyles. ” (Jessa)  
+Biodynamic Agriculture ... "is a cultivation system based on the preparation of organic fertilizers that bring the recovery of the [[Life Force|life force]] in the soil."  
+“Biodynamics is taking the organic approach of bringing the soil to life, thus allowing what is grown in the soil to be a living organism, full of [[Life Force|life force]]. Thus, the inspiration of this magician energy is to awaken our conscious participation in this process, (beyond the degrading use of pesticides, insecticides and herbicides) in which we assist in bringing restoration to the Earth plane and in turn receiving an optimal level to Nutrient production May this energy be an inspiration for positive gardening lifestyles. ” (Jessa)  
   
-Life was born from the vibratory energies of the sun and stars in an aqueous environment, which at that time covered the entire surface of the planet. Cosmic waves have considerable power, since they can break atomic nuclei in the ionosphere and penetrate the soil to the earth's magma, and transmit their vibrations to everything that exists: minerals, plants, animals. Animal and plant cells take from them the essentials of their energy through the organic water that bathes them, The Biodynamics Teacher in the context of the Gifts of Jophiel, not only allows us to improve the energy and nutritional conditions in the soil for agriculture and gardening, but returns the original life energy, restores natural fertility and restores the ideal conditions for the development of life. It improves and drives the reception and functions of the vibratory energies of the Sun, the planets and the stars of the Constellations known or not. It regenerates the land where forests grow, the land where it is planted, the land where we live. Any liquid can be energized with the wand Biodynamics Teacher, both for the regeneration of natural forests, land for planting, bio-dynamic preparations, teas for energy or healing herbs, water to hydrate, water for hygiene, water for irrigation, lagoons for irrigation, water to nurture animals, waters for fish production and aquatic species. The Biodynamics Teacher restores the conductivity of Earth and Water, so that the Life Force flows optimally and BECOMES VIBRATORY SUPPORT of the energies of the Cosmos.  
+Life was born from the vibratory energies of the sun and stars in an aqueous environment, which at that time covered the entire surface of the planet. Cosmic waves have considerable power, since they can break atomic nuclei in the ionosphere and penetrate the soil to the earth's magma, and transmit their vibrations to everything that exists: minerals, plants, animals. Animal and plant cells take from them the essentials of their energy through the organic water that bathes them, The [[Biodynamics Teacher]] in the context of the Gifts of Jophiel, not only allows us to improve the energy and nutritional conditions in the soil for agriculture and gardening, but returns the original life energy, restores natural fertility and restores the ideal conditions for the development of life. It improves and drives the reception and functions of the vibratory energies of the Sun, the planets and the stars of the Constellations known or not. It regenerates the land where forests grow, the land where it is planted, the land where we live. Any liquid can be energized with the wand [[Biodynamics Teacher]], both for the regeneration of natural forests, land for planting, bio-dynamic preparations, teas for energy or healing herbs, water to hydrate, water for hygiene, water for irrigation, lagoons for irrigation, water to nurture animals, waters for fish production and aquatic species. The [[Biodynamics Teacher]] restores the conductivity of Earth and Water, so that the [[Life Force]] flows optimally and BECOMES VIBRATORY SUPPORT of the energies of the Cosmos.  
   
 
-3. ### Fire from the Heart of the Cosmos - A0456
+3. ### [[A0456|Fire from the Heart of the Cosmos]] - A0456
     
 
-The Universe is in full expansion, galaxies that move permanently, planetary systems, interacting energetically, and the Egyptians knew about these movements and their cosmic influences, we constantly receive Waves of the Cosmos, which are the vital breath of life's existence in the planet. In that principle we feel The Fire of the Heart of the Cosmos, as The Force of Life, from where all the Hearts in the Space are projected, the current of Spirit that moves life, so that it reproduces and sustains the creation, is the Heart of God. We will try to summarize its qualities in Astrology 2.0 in three functions:  
+The Universe is in full expansion, galaxies that move permanently, planetary systems, interacting energetically, and the Egyptians knew about these movements and their cosmic influences, we constantly receive Waves of the Cosmos, which are the vital breath of life's existence in the planet. In that principle we feel The Fire of the Heart of the Cosmos, as The Force of Life, from where all the Hearts in the Space are projected, the current of Spirit that moves life, so that it reproduces and sustains the creation, is the Heart of God. We will try to summarize its qualities in [[The Gifts Of Jofiel|Astrology 2.0]] in three functions:  
   
 
 1. It is from where the Life Energy is projected, through it we receive spiritual vitality, it is the Force of the Spirit Stream.  
       
     
-2. It makes us feel love and for this quality, it allows us to see what is not love, we can warn and see the darkness and its forms in the Cosmos, locate them, feel how they work, with The Fire from the Heart of the Cosmos we clean the darkness from constellations, we evict magic and its influence on star maps. With asking this energy to show us the origin of some evil, we can feel its origin and eradicate it.  
+2. It makes us feel love and for this quality, it allows us to see what is not love, we can warn and see the darkness and its forms in the Cosmos, locate them, feel how they work, with The [[A0456|Fire from the Heart of the Cosmos]] we clean the darkness from constellations, we evict magic and its influence on star maps. With asking this energy to show us the origin of some evil, we can feel its origin and eradicate it.  
       
     
-3. Restore the Harmony in the Cosmos, through the Fires of the Hearts, in the specific case of the star maps (zodiac bands) transforms the aspects between planets, that is, if in an astral chart there are dissonant relations between two or more planets, then the Fire of the Heart of the Cosmos generates spheres of energy, which balance those aspects, these spheres not only neutralize the energy imbalance or angular structure, but also contribute to its transformation. All the Heart Fires of Jophiel's Gifts are expressions of the Fire from the Heart of the Cosmos.  
+3. Restore the Harmony in the Cosmos, through the Fires of the Hearts, in the specific case of the star maps (zodiac bands) transforms the aspects between planets, that is, if in an astral chart there are dissonant relations between two or more planets, then the Fire of the Heart of the Cosmos generates spheres of energy, which balance those aspects, these spheres not only neutralize the energy imbalance or angular structure, but also contribute to its transformation. All the Heart Fires of Jophiel's Gifts are expressions of the [[A0456|Fire from the Heart of the Cosmos]].  
       
     
 
 KEYWORD: The Heart of God.  
   
 
-4. ### Fire from the Heart of the Milky Way
+4. ### [[Fire from the Heart of the Milky Way]]
     
 
 According to Sirius, it has to do with the 8th Seal  
@@ -374,7 +374,7 @@ It is the force that maintains Harmony in the [[Fire from the Heart of the Solar
 2. It helps to purify the density in each volumetric being that inhabits the planet, catalyzes the energies coming from the Cosmos and channels them to the human body, strengthens the autonomic nervous system, improves the senses, helps to lead the consciousness towards the Heart.  
       
     
-3. Assist the planet to achieve the balance between civilization and Nature. Involved in voluntary and involuntary brain functions to achieve balance of our body, with Mother Earth.  
+3. Assist the planet to achieve the balance between civilization and Nature. Involved in voluntary and involuntary brain functions to achieve balance of our body, with [[Mother Earth]].  
       
     
 
@@ -382,13 +382,13 @@ KEYWORD: Harmony.
 
 ## Fires from the Heart of the Solar System’s Celestial Bodies
 
-6. ### ☉ Fire from the Heart of the Sun - A0437
+6. ### ☉ [[A0437|Fire from the Heart of the Sun]] - A0437
     
 
-The Fire from the Heart of the Sun is the energy of God that gives life on the planet, cleanses negative forces as it passes through the sky, crosses the shadows in our souls, transmits the life force towards the planet Earth and the rest of the Solar System . Feed life, encourage hope to grow. Three functions that describe this energy:  
+The [[A0437|Fire from the Heart of the Sun]] is the energy of God that gives life on the planet, cleanses negative forces as it passes through the sky, crosses the shadows in our souls, transmits the [[Life Force|life force]] towards the planet Earth and the rest of the Solar System . Feed life, encourage hope to grow. Three functions that describe this energy:  
   
 
-1. It is the consciousness itself, the consciousness of natural processes, the consciousness of being, the consciousness of vital energy, by calling it active awareness of the processes of life on the Planet, it is the Spirit current, which flows to Mother Earth, floods our being of vital energy, acts directly in the revitalization of the heart. Each human being possesses a Fire from the Heart of the Sun.  
+1. It is the consciousness itself, the consciousness of natural processes, the consciousness of being, the consciousness of vital energy, by calling it active awareness of the processes of life on the Planet, it is the Spirit current, which flows to [[Mother Earth]], floods our being of vital energy, acts directly in the revitalization of the heart. Each human being possesses a [[A0437|Fire from the Heart of the Sun]].  
       
     
 2. Cleans and removes the darkness and evil of souls, of all volumetric beings, cleanses natural and human environments.  
@@ -398,12 +398,12 @@ The Fire from the Heart of the Sun is the energy of God that gives life on the p
       
     
 
-KEYWORD: Consciousness.
+KEYWORD: [[Consciousness]].
 
   
   
 
-7. ### ♁Fire from the Heart of Mother Earth - A0436
+7. ### ♁[[A0436|Fire from the Heart of Mother Earth]] - A0436
     
 
 The Fire from the Heart of the Earth is connected to all the hearts of the volumetric beings that inhabit it. Thanks to her we feel the beating of the hearts of Nature, it is where the heartbeat of the Heart of Mother Earth occurs. This fire makes life happen, it is the place of God on Earth. We are going to describe Three Functions of the Fire from the Heart of the Earth: 
@@ -420,52 +420,52 @@ The Fire from the Heart of the Earth is connected to all the hearts of the volum
 KEYWORD: The Home of the Heart. Genesis of life on Earth.  
   
 
-8. ### ☾ Fire from the Heart of the Moon (Luna) - A0457
+8. ### ☾ [[A0457|Fire from the Heart of the Moon]] (Luna) - A0457
     
 
-It reflects the life force of the Sun next to its light. It balances life growth processes on Mother Earth. The Fire from the Heart of the Moon keeps the [[Memory]] of the Planet,  of Humanity, rules part of Karma, cleanses of dark energies on the Moon and its influence, deeply cleanses the emotions that link the volumetric beings with the demons and wirchos. Let's look at Three Functions of the Fire from the Heart of the Moon: 
+It reflects the [[Life Force|life force]] of the Sun next to its light. It balances life growth processes on [[Mother Earth]]. The [[A0457|Fire from the Heart of the Moon]] keeps the [[Memory]] of the Planet,  of Humanity, rules part of [[Karma]], cleanses of dark energies on the Moon and its influence, deeply cleanses the emotions that link the volumetric beings with the demons and wirchos. Let's look at Three Functions of the [[A0457|Fire from the Heart of the Moon]]: 
 
   
 
-1. It is the feeling of the Heart, cleans emotionality in all relationships, calling it eliminates the contraction of the Heart, and allows the pure feeling to manifest. Sharpen and decontaminate intuition by improving our relationship with others and with Mother Earth. 
+1. It is the feeling of the Heart, cleans emotionality in all relationships, calling it eliminates the contraction of the Heart, and allows the pure feeling to manifest. Sharpen and decontaminate intuition by improving our relationship with others and with [[Mother Earth]]. 
 
   
 
-2. Identify Karma with emphasis on the karma of the maternal line, coming from other lives, help transform it, cleanse the soul from the influence of darkness, and cleanse Mother Earth from acts of spells, magic and any action of evil, it eliminates the magic, the rites, the demons and wirchos linked to the Moon. 
+2. Identify Karma with emphasis on the karma of the maternal line, coming from other lives, help transform it, cleanse the soul from the influence of darkness, and cleanse [[Mother Earth]] from acts of spells, magic and any action of evil, it eliminates the magic, the rites, the demons and wirchos linked to the Moon. 
 
   
 
-3. The Fire from the Heart of the Moon increases the feeling from the heart, helps the balance of natural processes and agricultural production, by calling it stabilizes the waters of the planet, allows the birth, growth, reproduction and evolution of life to be performed optimally. It balances motherhood by freeing it from emotional stress.  
+3. The [[A0457|Fire from the Heart of the Moon]] increases the feeling from the heart, helps the balance of natural processes and agricultural production, by calling it stabilizes the waters of the planet, allows the birth, growth, reproduction and evolution of life to be performed optimally. It balances motherhood by freeing it from emotional stress.  
   
 
 KEYWORD: Feeling of the Heart  
 
   
 
-9. ### ☿ Fire from the Heart of Mercury
+9. ### ☿ [[A0460|Fire from the Heart of Mercury]]
     
 
-Symbolizes the Alchemist. It is the intelligence of life and how it connects. The Fire from the Heart of Mercury is an energy that makes connection from the Heart. If we want to feel the Gifts of Jophiel, we call the Astrology Teacher and the Fire from the Heart of Mercury, it is the [[A0232|facilitator]] for the entrance to the Gifts of Jophiel. Restores the connections between the mind and the heart. We describe below three functions of the Fire from the Heart of Mercury:  
+Symbolizes the Alchemist. It is the intelligence of life and how it connects. The [[A0460|Fire from the Heart of Mercury]] is an energy that makes connection from the Heart. If we want to feel the Gifts of Jophiel, we call the [[The Astrology Wizard|Astrology Teacher]] and the [[A0460|Fire from the Heart of Mercury]], it is the [[A0232|facilitator]] for the entrance to the Gifts of Jophiel. Restores the connections between the mind and the heart. We describe below three functions of the [[A0460|Fire from the Heart of Mercury]]:  
   
 
-1. The Fire from the Heart of Mercury connects us from heart to heart, helps global communication between human beings, increases the ability to apprehend and learn, develops our ability as communicators , order thoughts and speech, use [[A0133|the intelligence of the heart]] to understand and deepen alqvimia, clean the wirchos that dirty intuition and reason. 
+1. The [[A0460|Fire from the Heart of Mercury]] connects us from heart to heart, helps global communication between human beings, increases the ability to apprehend and learn, develops our ability as communicators , order thoughts and speech, use [[A0133|the intelligence of the heart]] to understand and deepen alqvimia, clean the wirchos that dirty intuition and reason. 
 
   
 
-2. The Fire from the Heart of Mercury allows us to purify our mind and its rational processes, it helps us cleanse the demons that produce bipolarity, this energy manages to separate the mental characters that we form with the ego or spiritual possessions that become our personality , of our true being from the Heart. 
+2. The [[A0460|Fire from the Heart of Mercury]] allows us to purify our mind and its rational processes, it helps us cleanse the demons that produce bipolarity, this energy manages to separate the mental characters that we form with the ego or spiritual possessions that become our personality , of our true being from the Heart. 
 
   
 
 3. We can call this energy to connect the mind to the Heart and develop in us the intelligence to see and feel the consciousness (alchemical energies) of people, natural processes and the human spirit.  
   
 
-KEYWORD: The Alchemist. Mind connected to the Heart. Alqvimia.  
+KEYWORD: [[A1441|The Alchemist]]. Mind connected to the Heart. [[Alqvimia]].  
   
 
-10. ### ♂ Fire from the Heart of Mars - A0459
+10. ### ♂ [[A0459|Fire from the Heart of Mars]] - A0459
     
 
-The Fire from the Heart of Mars is the energy to boost the birth of life, of personal, spiritual, social, world processes. It promotes spiritual birth after a profound transformation of being. Let's look at Three Functions of the Fire from the Heart of Mars: 
+The [[A0459|Fire from the Heart of Mars]] is the energy to boost the birth of life, of personal, spiritual, social, world processes. It promotes spiritual birth after a profound transformation of being. Let's look at Three Functions of the [[A0459|Fire from the Heart of Mars]]: 
 
   
 
@@ -480,18 +480,18 @@ The Fire from the Heart of Mars is the energy to boost the birth of life, of per
 3. It helps heal all physical disturbances that impede our emotional balance and mental autonomy. Restores the masculine principle.  
   
 
-KEYWORD: Puja/Force in Life.  
+KEYWORD: [[Puja]]/Force in Life.  
 
   
 
-11. ### ♀ Fire from the Heart of Venus - A0458
+11. ### ♀ [[A0458|Fire from the Heart of Venus]] - A0458
     
 
-The Fire from the Heart of Venus increases the conduction of the energy of life in our volumetric being, on earth, in the fruits of the earth, in sustainable productive processes. It balances the inter-relationships of nature and helps social balance. Let's see Three Functions of this energy: 
+The [[A0458|Fire from the Heart of Venus]] increases the conduction of the energy of life in our volumetric being, on earth, in the fruits of the earth, in sustainable productive processes. It balances the inter-relationships of nature and helps social balance. Let's see Three Functions of this energy: 
 
   
 
-1. The Fire from the Heart of Venus reactivates the processes of natural fertility on earth, in volumetric beings, in productive processes, for abundance and manifestation, executes the divine plan. 
+1. The [[A0458|Fire from the Heart of Venus]] reactivates the processes of natural fertility on earth, in volumetric beings, in productive processes, for abundance and manifestation, executes the divine plan. 
 
   
 
@@ -499,7 +499,7 @@ The Fire from the Heart of Venus increases the conduction of the energy of life 
 
   
 
-3. The Fire from the Heart of Venus helps us eliminate contractions when we face the social world, when we release adolescence and face the real world. It helps us to have balance. It gives us awareness of the wirchos of the ego and helps eliminate them.  
+3. The [[A0458|Fire from the Heart of Venus]] helps us eliminate contractions when we face the social world, when we release adolescence and face the real world. It helps us to have balance. It gives us awareness of the wirchos of the ego and helps eliminate them.  
   
 
 KEYWORD: Beauty and Abundance.  
@@ -533,7 +533,7 @@ KEYWORD: The Divine Plan.
     
 
   
-The Fire from the Heart of Saturn is the energy of the eternal present, of eternal life, it is the Karma of Planet Earth, it allows us to heal the personal karma, of the country, of the planet, liberates and activates the processes of civilizing changes. It is the goal in life, personal and collective, it is the citizenship without religious or patriotic contamination. We are going to describe three functions of this energy: 
+The Fire from the Heart of Saturn is the energy of the eternal present, of eternal life, it is the [[Karma]] of Planet Earth, it allows us to heal the personal karma, of the country, of the planet, liberates and activates the processes of civilizing changes. It is the goal in life, personal and collective, it is the citizenship without religious or patriotic contamination. We are going to describe three functions of this energy: 
 
   
 
@@ -541,38 +541,38 @@ The Fire from the Heart of Saturn is the energy of the eternal present, of etern
 
   
 
-2. The Fire from the Heart of Saturn places us in the space of no time, of the eternal present, where we see the future consequences of what we do, allows us to feel the moment in which we generate Karma, travel to the origin and transform it. The same towards the future. 
+2. The Fire from the Heart of Saturn places us in the space of no time, of the eternal present, where we see the future consequences of what we do, allows us to feel the moment in which we generate [[Karma]], travel to the origin and transform it. The same towards the future. 
 
   
 
-3. It is a transforming fire of our personal and collective history, beyond this existence, it transforms the Karma of the Planet.  
+3. It is a transforming fire of our personal and collective history, beyond this existence, it transforms the [[Karma]] of the Planet.  
   
 
 KEYWORD: The Eternal Present.  
 
   
 
-14. ### ♆ Fire from the Heart of Neptune
+14. ### ♆ [[A0423|Fire from the Heart of Neptune]]
     
 
-It is an energy of deep spiritual cleansing. It shows us the spirit in its essence, it is goodness and service, it shows us the spiritual nature of being, spirituality from the heart at the service of God, makes us recognize God in us. We describe Three Functions of the Fire from the Heart of Neptune: 
+It is an energy of deep spiritual cleansing. It shows us the spirit in its essence, it is goodness and service, it shows us the spiritual nature of being, spirituality from the heart at the service of God, makes us recognize God in us. We describe Three Functions of the [[A0423|Fire from the Heart of Neptune]]: 
 
   
 
-1. The Fire from the Heart of Neptune eliminates bonds and covenants in past lives and the present existence, as well as karmas linked to vices, and addictions of any kind. Discover and expel very old emotions, linked to demons, rooted in the soul from many reincarnations, product of bonds, oaths or spiritual contracts that enslave and avoid spiritual evolution. 
+1. The [[A0423|Fire from the Heart of Neptune]] eliminates bonds and covenants in past lives and the present existence, as well as karmas linked to vices, and addictions of any kind. Discover and expel very old emotions, linked to demons, rooted in the soul from many reincarnations, product of bonds, oaths or spiritual contracts that enslave and avoid spiritual evolution. 
 
 2. Disarms and destroys magic, negative spiritual influences, death attacks, enchantments, eliminates the contamination of places with demons or wirchos, also prevents the emission of magic from our being to other volumetric beings or places. Create a sphere that acts as a shield to prevent the entry of spiritual and psychic attacks. 
 
-3. The Fire from the Heart of Neptune gives us the blessing of connecting with Spirit.  
+3. The [[A0423|Fire from the Heart of Neptune]] gives us the blessing of connecting with Spirit.  
   
 
 KEYWORD: Connection with Spirit.  
   
 
-15. ### ♅ Fire from the Heart of Uranus
+15. ### ♅ [[A0422|Fire from the Heart of Uranus]]
     
 
-The Fire from the Heart of Uranus is alchemy, it is an energy that cleanses great processes of civilizational change, ignites spiritual transitions, which affect national or world political changes. Let's look at Three Functions of this energy: 
+The [[A0422|Fire from the Heart of Uranus]] is alchemy, it is an energy that cleanses great processes of civilizational change, ignites spiritual transitions, which affect national or world political changes. Let's look at Three Functions of this energy: 
 
   
 
@@ -580,7 +580,7 @@ The Fire from the Heart of Uranus is alchemy, it is an energy that cleanses grea
 
   
 
-2. The Fire from the Heart of Uranus connects us with the higher mind, with the hermetic arts, with wisdom. It reveals high thoughts for the spiritual evolution of humanity. Innovation, originality and invention are inspirations of this energy. Correct any mental and emotional anomaly that prevents the spiritual connection with this energy. Evolve communication to unimaginable levels. 
+2. The [[A0422|Fire from the Heart of Uranus]] connects us with the higher mind, with the hermetic arts, with wisdom. It reveals high thoughts for the spiritual evolution of humanity. Innovation, originality and invention are inspirations of this energy. Correct any mental and emotional anomaly that prevents the spiritual connection with this energy. Evolve communication to unimaginable levels. 
 
   
 
@@ -591,10 +591,10 @@ KEYWORD: Alchemy. Freedom
 
   
 
-16. ### ♇  Fire from the Heart of Pluto 
+16. ### ♇  [[A0421|Fire from the Heart of Pluto]] 
     
 
-The Fire from the Heart of Pluto is an energy of transformation, fermentation and cleansing of karma. We are going to describe Three Functions of Fire from the Heart of Pluto: 
+The [[A0421|Fire from the Heart of Pluto]] is an energy of transformation, fermentation and cleansing of karma. We are going to describe Three Functions of Fire from the Heart of Pluto: 
 
   
 
@@ -602,20 +602,20 @@ The Fire from the Heart of Pluto is an energy of transformation, fermentation an
 
   
 
-2. It ignites radical personal change, destroys old structures and evolves them, transforms our darkness into light, eliminates karmic links with magic, magicians and rituals of darkness. It symbolizes the death of the Ego, it transforms the human being, towards the anthroposcosmic being, it is the Renaissance. 
+2. It ignites radical personal change, destroys old structures and evolves them, transforms our darkness into light, eliminates karmic links with magic, magicians and rituals of darkness. It symbolizes the death of the [[Ego]], it transforms the human being, towards the anthroposcosmic being, it is the Renaissance. 
 
   
 
-3. The Fire from the Heart of Pluto allows to change personal, family and collective karma, free from the influence of demons and wirchos. Cleanses the Karma of magic, enchantments, illusions, and transforms tragedy and calamity.  
+3. The [[A0421|Fire from the Heart of Pluto]] allows to change personal, family and collective karma, free from the influence of demons and wirchos. Cleanses the [[Karma]] of magic, enchantments, illusions, and transforms tragedy and calamity.  
   
 
 KEYWORD: Transformation.  
   
 
-17. ### ⚷ Fire from the Heart of Chiron
+17. ### ⚷ [[A0424|Fire from the Heart of Chiron]]
     
 
-"... is the transmutation from darkness to light. Elevation and nutrition." (Jessa)The fire from the Heart of Chiron transmutes karma, when it has its origin in attacks, possessions, bonds with evil, leaks, coming from wirchos or something in the dark. Transmutation is forgiveness, not forgiveness that comes from guilt, it is not forgiveness to relieve emotional contractions, forgiveness here, it is the consciousness of our karma, it is the awareness of our spiritual alienation, of the control of wirchos and demons on us, in many lives in the service of darkness, karma is transmuted when conscience shines and the acts that generated it are seen. Karma consciousness acts in the eternal present, transmutation is a great step to anthroposcosmic consciousness. The Fire from the Heart of Chiron is the Renewal of life.  
+"... is the transmutation from darkness to light. Elevation and nutrition." (Jessa)The fire from the Heart of Chiron transmutes karma, when it has its origin in attacks, possessions, bonds with evil, leaks, coming from wirchos or something in the dark. Transmutation is forgiveness, not forgiveness that comes from guilt, it is not forgiveness to relieve emotional contractions, forgiveness here, it is the consciousness of our karma, it is the awareness of our spiritual alienation, of the control of wirchos and demons on us, in many lives in the service of darkness, karma is transmuted when conscience shines and the acts that generated it are seen. [[Karma]] consciousness acts in the eternal present, transmutation is a great step to anthroposcosmic consciousness. The [[A0424|Fire from the Heart of Chiron]] is the Renewal of life.  
   
 
 KEYWORD: Transmutation. Healing.
@@ -626,7 +626,7 @@ KEYWORD: Transmutation. Healing.
 On The Ecliptic  
 (ARIES) FIRE FROM THE HEART OF HAMAL
 
-Fire from the heart of Hamal, Means Ram, The energy of the fire from the heart of this star gives strength of character, decision, security and determination, is the instinctive life force of being born, endows to the person of spiritual strength to carry out large companies, gives clarity and awareness in the great political and economic decisions.  
+Fire from the heart of Hamal, Means Ram, The energy of the fire from the heart of this star gives strength of character, decision, security and determination, is the instinctive [[Life Force|life force]] of being born, endows to the person of spiritual strength to carry out large companies, gives clarity and awareness in the great political and economic decisions.  
   
 
 KEYWORD: Spiritual Force  
@@ -668,7 +668,7 @@ KEYWORD: The Way
 4. ### (LEO) FIRE FROM THE HEART OF REGULUS (The Heart of the Lion)
     
 
-The Egyptians admired this constellation, because when the Sun was passing in front of Regulus it was time to rise from the waters of the Nile. It was also considered as a real star, It was one of the four directional stars of the sky, 3,000 years AD was identified with the Summer Solstice. The Fire from the Heart of Regulus symbolizes higher consciousness, vitalizing, when the Sun transits in front of this star, its energies are united, thus melting in its light the superior consciousness of the Fire from the Heart of Regulus, by calling this energy we receive direct bluish white light, which increases our consciousness, We can call it as the light of the Pharaohs.  
+The Egyptians admired this constellation, because when the Sun was passing in front of Regulus it was time to rise from the waters of the Nile. It was also considered as a real star, It was one of the four directional stars of the sky, 3,000 years AD was identified with the Summer Solstice. The [[Fire From The Heart Of Regulus|Fire from the Heart of Regulus]] symbolizes higher consciousness, vitalizing, when the Sun transits in front of this star, its energies are united, thus melting in its light the superior consciousness of the [[Fire From The Heart Of Regulus|Fire from the Heart of Regulus]], by calling this energy we receive direct bluish white light, which increases our consciousness, We can call it as the light of the Pharaohs.  
   
 
 KEYWORD: Higher Consciousness  
@@ -677,7 +677,7 @@ KEYWORD: Higher Consciousness
 5. ### (VIRGO) FIRE FROM THE HEART OF SPICA (VIRGINIS)
     
 
-Harvest and splendor, symbolizes the moment of change of what grows and matures, of what changes consciousness, what evolves naturally, is what becomes another and is reorganized into instead, it is the energy of the organic functioning of systems and processes in life. It is the natural processing of primary production. It is the intelligence of process awareness. It is the energy to manifest the divine order in our daily lives. The social reorganization, in the great civilizational changes was first in the spiritual, with the Fire from the Heart of Spica.  
+Harvest and splendor, symbolizes the moment of change of what grows and matures, of what changes consciousness, what evolves naturally, is what becomes another and is reorganized into instead, it is the energy of the organic functioning of systems and processes in life. It is the natural processing of primary production. It is the intelligence of process awareness. It is the energy to manifest the divine order in our daily lives. The social reorganization, in the great civilizational changes was first in the spiritual, with the [[A0430|Fire from the Heart of Spica]].  
   
 
 KEYWORD: Spiritual Organization.  
@@ -689,13 +689,13 @@ KEYWORD: Spiritual Organization.
 This Fire from the Heart is the balance between night and day, when the Sun passes in front of the Constellation of Libra and approaches Alpha Librae it  ponders its energy and gives way to the Autumn equinox, balances emotions, allows the self to manifest itself in society with balance, blocks contractions and dilutes them, shows us the consciousness of the social being, overcoming the confinement of the self. It's time to summarize. It is the soft fire we feel with the sun on the horizon. (The Smile of Horus)  
   
 
-KEYWORD: Consciousness of the Social Being.  
+KEYWORD: [[Consciousness]] of the Social Being.  
   
 
 7. ### (SCORPIO, THE SNAKE) FIRE OF THE HEART OF ANTARES (The Heart of the Scorpion)
     
 
-Called a real star, it was one of the four directional stars of the sky, and more than 3000 years ago marked the Autumn equinox. Antares is the humility of the warrior, it is a red star that remembers the fire of the dawn of Mars, every two years Mars approaches Antares, in that encounter Mars is impregnated with the fire of Antares, renewing its forces, the Fire from the Heart of Antares gives strength of will to change, strengthens the character but with great humility, the force that is felt with that fire inspires respect, born of correctness, kindness, integrity, firmness and rigorousness but with much tenderness. It is the impulse to be reborn after the transformation. It symbolizes armies to liberate nations.  
+Called a real star, it was one of the four directional stars of the sky, and more than 3000 years ago marked the Autumn equinox. Antares is the humility of the warrior, it is a red star that remembers the fire of the dawn of Mars, every two years Mars approaches Antares, in that encounter Mars is impregnated with the fire of Antares, renewing its forces, the [[Fire from the Heart of Antares]] gives strength of will to change, strengthens the character but with great humility, the force that is felt with that fire inspires respect, born of correctness, kindness, integrity, firmness and rigorousness but with much tenderness. It is the impulse to be reborn after the transformation. It symbolizes armies to liberate nations.  
   
 
 KEYWORD: Character with Tenderness.  
@@ -704,10 +704,10 @@ KEYWORD: Character with Tenderness.
 8. ### (SERPENT OPHIUCHUS) FIRE FROM THE HEART OF ALPHA SERPENTIS, FIRE FROM THE HEART OF ALPHA OPHIUCHI: 
     
 
-Fire from the Heart of Αlpha Serpentis, the renewal of life, the healing of diseases by the law of similarity. It is the healing of a disease with the disease itself. Fire from the Heart of Αlpha Ophiuchi, the doctor, who heals the soul and the body, restores harmony in the soul and body, transmutes karmic diseases. It has the power of life after life.  
+[[A0433|Fire from the Heart of Αlpha Serpentis]], the renewal of life, the healing of diseases by the law of similarity. It is the healing of a disease with the disease itself. Fire from the Heart of Αlpha Ophiuchi, the doctor, who heals the soul and the body, restores harmony in the soul and body, transmutes karmic diseases. It has the power of life after life.  
   
 
-KEYWORD: The Doctor Who Cures the Soul.  
+KEYWORD: The Doctor Who Cures the [[Soul]].  
   
 
 9. ### (SAGITTARIUS, THE ARCHER) FIRE FROM THE HEART OF KAUS AUSTRALIS (Epsilon)
@@ -724,10 +724,10 @@ KEYWORD: The Way of Integrity.
 10. ### (CAPRICORN, ANKH) FIRE FROM THE HEART OF DENEB ALGIEDI
     
 
-Submission and service to God, protection and nourishment of the spirit, surrender, perseverance, sacrifice as an act of love. When wealth is generously overflowing, and it is driven towards philanthropy, there is a direct connection with the Fire from the Heart of Deneb Algiedi. This Fire is an anchor for the spirit, gives security and spiritual support.  
+Submission and service to God, protection and nourishment of the spirit, surrender, perseverance, sacrifice as an act of love. When wealth is generously overflowing, and it is driven towards philanthropy, there is a direct connection with the [[Fire From The Heart Of Deneb Algiedi|Fire from the Heart of Deneb Algiedi]]. This Fire is an anchor for the spirit, gives security and spiritual support.  
   
 
-KEYWORD: Sacrifice as an act of Love.  
+KEYWORD: [[Sacrifice]] as an act of Love.  
   
 
 11. ### (AQUARIUS) FIRE FROM THE HEART OF BETA ACUARII
@@ -736,13 +736,13 @@ KEYWORD: Sacrifice as an act of Love.
 This fire is about Freedom, being free till the freedom of the other, the Fire from the Heart of Beta Acuarii, teaches us that freedom is the exercise of love, is the practice of integrity, respect for life, is the Harmony of the Universe, is the beginning of the Guidance of the Heart.  
   
 
-KEYWORD: Freedom, Integrity practice.  
+KEYWORD: Freedom, [[Integrity]] practice.  
   
 
 12. ### (PISCES) FIRE FROM THE HEART OF ALPHA PISCIUM
     
 
-Fire from the Heart of Alpha Piscium, is the thread that unites the spiritual life and the earthly life, it is the link between the mind and the heart that gives awareness of the existence, this fire from the heart is the force to transcend and overcome physical bonds with poisons, drugs and toxic substances. It places us in the space of physical and spiritual integrity. It teaches us the acceptance and understanding of the continuity of life on another level, it teaches us that there is no end.  
+[[Fire From The Heart Of Alpha Piscium|Fire from the Heart of Alpha Piscium]], is the thread that unites the spiritual life and the earthly life, it is the link between the mind and the heart that gives awareness of the existence, this fire from the heart is the force to transcend and overcome physical bonds with poisons, drugs and toxic substances. It places us in the space of physical and spiritual integrity. It teaches us the acceptance and understanding of the continuity of life on another level, it teaches us that there is no end.  
   
 
 KEYWORD: Life after Life.
@@ -763,31 +763,31 @@ KEYWORD: Purification.
 14. ### (CETUS, THE WHALE) FIRE FROM THE HEART OF ALPHA CETIS (Other names: Menkar or Menkab: The Nostril of the Whale)
     
 
-This Fire from the Heart eliminates our internal chaos, destroys the physical diseases caused by psychic attacks, magic, spells, witchcraft, of this and other lives, such as , viruses in general, skin conditions, respiratory allergies among others, teaches us that our weaknesses are the dimensional doors for allergies and viruses. Flashing intense and thunderous light that illuminates the darkest places of our soul and destroys the most hidden demons and wirchos. Clean the Karma of lives in the service of darkness, remove the most hidden evil in our being. It cleans society from lethargy caused by magic and helps us overcome viral epidemics. Discover our most hidden spiritual weaknesses and help us overcome them.  
+This Fire from the Heart eliminates our internal chaos, destroys the physical diseases caused by psychic attacks, magic, spells, witchcraft, of this and other lives, such as , viruses in general, skin conditions, respiratory allergies among others, teaches us that our weaknesses are the dimensional doors for allergies and viruses. Flashing intense and thunderous light that illuminates the darkest places of our soul and destroys the most hidden demons and wirchos. Clean the [[Karma]] of lives in the service of darkness, remove the most hidden evil in our being. It cleans society from lethargy caused by magic and helps us overcome viral epidemics. Discover our most hidden spiritual weaknesses and help us overcome them.  
   
 
-KEYWORD: Intense Light that Cleanses the Soul  
+KEYWORD: Intense Light that Cleanses the [[Soul]]  
   
 
 15. ### (CANIS MAJOR, THE GREAT DOG) FIRE FROM THE HEART OF SIRIUS
     
 
-It is the brightest star after the Sun, it is known as the Sun of the spiritual world, guide of the Neter, origin of the seed of life, had great importance in ancient Egypt since its arrival announced the arrival of the floods of the Nile, at this moment it was given the name of Isis, it was connected with Thoth, and Horus, the burning star that guards the flame of life and the secrets of God. The Fire of Sirius Heart cleans wirchos, spiders, souls or something in the dark that prevents the conduction of energy from life and the material manifestation of abundance, in the astral chart the sign of Cancer and house 2 rules.
+It is the brightest star after the Sun, it is known as the Sun of the spiritual world, guide of [[A0031|the Neter]], origin of the seed of life, had great importance in ancient Egypt since its arrival announced the arrival of the floods of the Nile, at this moment it was given the name of Isis, it was connected with [[Thoth]], and Horus, the burning star that guards the flame of life and the secrets of God. The Fire of Sirius Heart cleans wirchos, spiders, souls or something in the dark that prevents the conduction of energy from life and the material manifestation of abundance, in the astral chart the sign of Cancer and house 2 rules.
 
   
 
 16. ### (DELPHINUS, THE DOLPHIN) FIRE FROM THE HEART OF ROTANEV (SEEKER OF TRUTH) 
     
 
-Forms a pair of stars that belong to the constellation of Delphini or Delfin that reflects the realization of the anthropocosmic being, that star system presents a brighter star that opposes a second less intense star, that shows that there is no possibility of a return to darkness after experiencing realization, where the being is in harmony with the whole.  This fire deals with the realization which is intimately linked with happiness, freedom and the truth of being.  
+[[Form|Forms]] a pair of stars that belong to the constellation of Delphini or Delfin that reflects the realization of the anthropocosmic being, that star system presents a brighter star that opposes a second less intense star, that shows that there is no possibility of a return to darkness after experiencing realization, where the being is in harmony with the whole.  This fire deals with the realization which is intimately linked with happiness, freedom and the truth of being.  
 Because it is known as the star of Caracas and therefore of Venezuela, it offers the opportunity to experience the freedom of this beautiful land where happiness and harmony reign in all its inhabitants thanks to the strength and integrity that is found within them, achieved by a deep transformation process through the fire of Alchemy.  
   
   
 
   
-The use of the Fire of the Heart of the planets eliminates the influence of planetary retrogradation and the effect of eclipses, as well as the spells, demons or any negative energy or stigmas of the planets and their positions. It also eliminates and transforms the effects of dissonant aspects between planets, the fires by calling them transform Karma, connecting with the Fire of the Heart of the Cosmos.  
+The use of the Fire of the Heart of the planets eliminates the influence of planetary retrogradation and the effect of eclipses, as well as the spells, demons or any negative energy or stigmas of the planets and their positions. It also eliminates and transforms the effects of dissonant aspects between planets, the fires by calling them transform [[Karma]], connecting with the Fire of the Heart of the Cosmos.  
   
-We know the Fires from the Hearts thanks to the consciousness of the Alchemist (Arturo Banchs), who felt and received the gifts of Archangel Jophiel, and poured them on the hearts of the Rainbow Warriors. This work is the result of the use of fires, felt under elixir, there are still more functions and effects of the fires to be felt, this work is just the beginning of feeling the greatness of the Gifts of Jophiel.  
+We know the Fires from the Hearts thanks to the consciousness of [[A1441|the Alchemist]] (Arturo Banchs), who felt and received the gifts of [[Archangel Jophiel]], and poured them on the hearts of the [[Rainbow Warrior|Rainbow Warriors]]. This work is the result of the use of fires, felt under elixir, there are still more functions and effects of the fires to be felt, this work is just the beginning of feeling the greatness of the Gifts of Jophiel.  
   
   
 (*) MACRO MUNDO PUJA. This energy deals with physical interaction with the "outside world." This begins with the brain, blood and skin and moves beyond the "I", beyond the astrological planetary influences, helping to purify the negative aspects in the astrological chart.  

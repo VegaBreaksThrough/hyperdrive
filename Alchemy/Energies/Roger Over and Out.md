@@ -1,6 +1,4 @@
 ---
-tags:
-  - TagDelete
 ---
 Through our sexual activity we often get more than we bargain for. We are perhaps fortunate if it is no more than a skin rash, rather than something that can melt our brains, or a plethora of tiny creatures that inhabit and gnaw at our groin. It is our self-seeking, lack of care and our tolerance for non-intimate sexual associations that draws these dreadful bodily possibilities to us.
 

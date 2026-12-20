@@ -10,7 +10,7 @@ What this Bubbler represents is Divine Citation, the reversal of destiny at a gr
 
 An evolutionary step is required for human kind; old structures, old adaptations, old ways must be dissolved and the Divine Current must enter whole bodily the vehicles of man. Time has already run out for the option to even choose. The Divine Current will force submission in an unprecedented way. The Heart will break open and the time is now. 
 
-The passage through to Divine incarnation has been revealed at a cellular level; this portal must be passed through if humankind is to move beyond this present moment of seemingly impossible outcomes. Submission to that which is greater, beyond separative self and egoic desiring is where we stand. This awakening within consciousness is the evolutionary step that must be realised through Grace, rather than being forced to suffer the consequences in our failure to do so. 
+The passage through to Divine incarnation has been revealed at a cellular level; this portal must be passed through if humankind is to move beyond this present moment of seemingly impossible outcomes. Submission to that which is greater, beyond separative self and egoic desiring is where we stand. This awakening within consciousness is the evolutionary step that must be realised through [[Grace]], rather than being forced to suffer the consequences in our failure to do so. 
 
 "Through the Divine Citation Bubbler the Divine current is grounding in an actual way through the gross-physical realm, allowing this new form to come into existence. The Divine current was seen grounding through the twelve golden pyramid buildings - grounding on earth - solid in matter to hold the Divine current as golden manifestation. The pyramids are seen as the 'temple'. Each pyramid holds a diamond; the diamonds representing the absolute splitting of mindedness at the very root level of this earth plane. At this ground level the reverse principle was revealed; where the effect of the weight of the pyramids entering forces enough pressure on mindedness for mind to split into the diamond, thus releasing the contraction of brain-mind. And now instead of us reaching up to find the Divine, the Divine current is an unstoppable force that is now entering from above; an uncompromising force that is grounding and taking hold and solidifying. Out of the subtle and into the gross-physical realm.” 
 
@@ -34,7 +34,7 @@ SPHERE 1 - GOLD 
 
 The vision of this energy directly relates to the Sushumna, or central column and its fibrous light. 
 
-Vision: Gold bar of Light appears from above, liquid current more manifest and actualised, entering the central column and beginning to be felt and seen as solid. A space for the healing of the central column to occur. The vision then moved beyond the central column right out through the extended fibres of light, extending the current infinitely out. 
+Vision: [[Gold]] bar of Light appears from above, liquid current more manifest and actualised, entering the central column and beginning to be felt and seen as solid. A space for the healing of the central column to occur. The vision then moved beyond the central column right out through the extended fibres of light, extending the current infinitely out. 
 
 Arranging 313 becomes more volumetric, allows the moment to penetrate more deeply, the vision moving inside the light fibres themselves. Feels energising and a rush of strength.
 
@@ -177,7 +177,7 @@ Upon receiving and witnessing there was a deep calm and a deep renewal, deep bey
 
 SPHERE 9 - PURPLE 
 
-Whole body relaxation - In the vision, seeing the body in fear and flight response, under the stresses of our ordinary day-to-day demands, we become used to this level of functioning. It becomes our raison d'etre. The chemistry of which can only be seen as a stressful imbalance to spiritual equanimity. This energy is to allow us to feel lifted beyond the fight or flight, to renew vibratory current of freefall, allowing us to understand that after all the hanging on, there is only ever this profound letting go and allowing Grace to enter. 
+Whole body relaxation - In the vision, seeing the body in fear and flight response, under the stresses of our ordinary day-to-day demands, we become used to this level of functioning. It becomes our raison d'etre. The chemistry of which can only be seen as a stressful imbalance to spiritual equanimity. This energy is to allow us to feel lifted beyond the fight or flight, to renew vibratory current of freefall, allowing us to understand that after all the hanging on, there is only ever this profound letting go and allowing [[Grace]] to enter. 
 
 ### [[A0338]]Twelve Month Yogic Resurrection achieved in 12 days 
 
@@ -209,7 +209,7 @@ A flowering in the deepest centre could be seen ignited and a pushing back of al
 
 SPHERE 11 - GOLD 
 
-Thoth's Staff appeared entangled and held within a network of darkness, overgrown. As the intensification of light appears, this disentanglement begins and order begins to return and a feeling of balance from the chaos and then as it intensifies an Octahedron appears and there becomes a more volumetric space created in order to return everything to balance and restoration within. 
+[[Thoth]]'s Staff appeared entangled and held within a network of darkness, overgrown. As the intensification of light appears, this disentanglement begins and order begins to return and a feeling of balance from the chaos and then as it intensifies an [[Octahedron]] appears and there becomes a more volumetric space created in order to return everything to balance and restoration within. 
 
 ### [[A0315]] XIST gene (Female XX Chromosome - tearing ourselves apart. For men it is clearing from the female energetics) 
 
@@ -241,7 +241,7 @@ Switch'em on, swich'off. Better off, better on. 
 
 ## The [[Subtle Body|Central Channel]]
 
-As Above, So Below actualises as 'the body' can be witnessed by the Central Column'. The two inverted fractalisers - As Above, So Below can be seen as [[A0410|the Man of Understanding]] enters. Only now is this true birthing of Cosmic Man allowed. 
+[[As Above, So Below]] actualises as 'the body' can be witnessed by the Central Column'. The two inverted fractalisers - [[As Above, So Below]] can be seen as [[A0410|the Man of Understanding]] enters. Only now is this true birthing of Cosmic Man allowed. 
 
 The arms, being the structure holding the [[Subtle Body|Central Channel]], appeared in the witness as the arms of the Divine holding the space open for the vulnerability of such a transformation. A new adaptation requires the arms of the Divine to hold the space, particularly so the brain-mind doesn't get crushed under the pressure of the flowering of adaptation. The adaptation has always been to the contraction of the brain-mind, thus this awakening to the feeling capacity, feeling mind, is a fragile matter. The elbows of the arms hold diamonds within golden pins, this allows exquisite light to spread across the horizontal plane, with the capstone above being seen as penetrating consciousness, the Divine Presence. 
 
@@ -249,13 +249,13 @@ The arms, being the structure holding the [[Subtle Body|Central Channel]], appea
 
 BASE SPHERE - GOLD 
 
-The Soulfire sphere is placed at the base of the [[Subtle Body|Central Channel]]. Soulfire is the original scission - the flame igniting all Genesis, the point of creation where the Divine Light creating this Cosmos is seen as a current that begins to multiply, one becoming two, igniting the Genesis of creation, igniting the fire of Transformation. At this point of creation, the blueprint for the fulfillment of the mystery of human possibility is immanent. 
+The [[A0168|Soulfire]] sphere is placed at the base of the [[Subtle Body|Central Channel]]. [[A0168|Soulfire]] is the original scission - the flame igniting all Genesis, the point of creation where the Divine Light creating this Cosmos is seen as a current that begins to multiply, one becoming two, igniting the Genesis of creation, igniting the fire of Transformation. At this point of creation, the blueprint for the fulfillment of the mystery of human possibility is immanent. 
 
 ### [[A0337]] The Heart of Understanding 
 
 TOP SPHERE - GOLD 
 
-The Heart of Understanding is the top sphere. In the witness, pure consciousness or the prior disposition of [[A0410|the Man of Understanding]] holds creative control over the entire structure of this Bubbler, abiding above as direct penetrating intelligence, directing the Divine current into the earth plane and allowing the God Man to enter the body. 
+[[A0337|The Heart of Understanding]] is the top sphere. In the witness, pure consciousness or the prior disposition of [[A0410|the Man of Understanding]] holds creative control over the entire structure of this Bubbler, abiding above as direct penetrating intelligence, directing the Divine current into the earth plane and allowing the God Man to enter the body. 
 
 ## Prologue: The Knee Of Listening 
 
@@ -273,6 +273,6 @@ The Heart is that understanding, that true consciousness, that true life that is
 
 There is only the constant knowledge and enjoyment of the Heart, moment to moment, through the instant of all conditions of appearance and disappearance. Of this I am perfectly certain. I am That." 
 
-Adi Da Samraj
+[[Adi Da|Adi Da Samraj]]
 
 **

@@ -17,7 +17,7 @@ Esoteric: Exalted by [[A0460|Mercure]]
 # The Archangels
 ![[EC ARCHANGELS [DESCRIPTIONS].pdf]]
 
-Throughout history, humankind has looked to the heavens for guidance and support. Not only have we sought direct help from the Divine, but also from the realms of beings residing in domains superior to ours – the Angelic Realms. The domain of the Angels has a long history of partnership with humanity which has been well documented in many spiritual traditions. All the great prophets spoke of beings from on high, God’s messengers, whose purpose was to guide humanity, helping to stabilise the [[A0309|balance]] between good and evil.
+Throughout history, humankind has looked to the heavens for guidance and support. Not only have we sought direct help from the Divine, but also from the realms of beings residing in domains superior to ours – the Angelic Realms. The domain of the [[Angels]] has a long history of partnership with humanity which has been well documented in many spiritual traditions. All the great prophets spoke of beings from on high, God’s messengers, whose purpose was to guide humanity, helping to stabilise the [[A0309|balance]] between good and evil.
 
 The Archangels are the communicators of direct support to humankind. They abide close to human form, present to us and work directly with us in this process of awakening and Divine intention. They are the direct link between humankind and God, helping us align to higher levels of growth.
 [[Archangel Michael]] – Strength & Faith  
@@ -29,7 +29,7 @@ The Archangels are the communicators of direct support to humankind. They abide 
 [[Archangel Azrael]] – Death & Ascension  
 [[Archangel Jophiel]] – Radiance & Renewal  
 [[Archangel Jegudiel]] – Justice  
-[[Archangel Haniel]] – Love-bliss & Grace  
+[[Archangel Haniel]] – Love-bliss & [[Grace]]  
 [[Archangel Raziel]] – Manifestation
 
 [[Archangel Raguel]] – Accountability  

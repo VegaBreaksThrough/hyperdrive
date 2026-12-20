@@ -1,7 +1,4 @@
 ---
-tags:
-  - TagDelete/ƒ14
-  - TagDelete
 aliases:
   - The Individuation Process
   - Individuation Process
@@ -15,14 +12,14 @@ aliases:
 **No seeking / No dilemma:**
 _"A state of spiritual realization where there is no longer any search for truth or conflict within the mind. It is the condition of being fully at peace, knowing that all is already complete and perfect in the Divine."_
 
-**Reality /Relisation:**
-_"Reality, in the spiritual sense, refers to the true, unchanging nature of existence, which is God. Realization is the awakening to this truth, where one sees beyond the illusions of the world and recognizes the Divine as the only reality."_ 
+**[[Reality]] /Relisation:**
+_"[[Reality]], in the spiritual sense, refers to the true, unchanging nature of existence, which is God. Realization is the awakening to this truth, where one sees beyond the illusions of the world and recognizes the Divine as the only reality."_ 
 
 [[The Will Of God Is The Obligation To Love|The Will Of God]] - Glossary
 
 # [[Adi Da]]
 
-_"The Truth is Non-separateness. Non-separateness is the Realization, the fact, the Condition, the Bliss, and the Reality. It is already the case and can never be acquired."_
+_"The [[Truth]] is Non-separateness. Non-separateness is the Realization, the fact, the Condition, the Bliss, and the [[Reality]]. It is already the case and can never be acquired."_
 
 
 _"Realization is the necessary and continuous foundation and process of life. It is not the distant goal of life."_

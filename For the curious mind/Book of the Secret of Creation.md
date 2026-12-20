@@ -6,7 +6,7 @@ Source: https://ablibrary.net/#/reading/bookview
 
 **Maqāla I: On the First Cause and the Celestial Spheres**
 
-- **Overview:** This section lays out the cosmological framework. It discusses the First Cause (God) and the subsequent emanation of the higher spiritual world, including the Intellect, the Soul, and the celestial spheres. It describes the nature of the heavens, the fixed stars, and the planets, establishing the macrocosmic structure that governs everything below.
+- **Overview:** This section lays out the cosmological framework. It discusses the First Cause (God) and the subsequent emanation of the higher spiritual world, including the Intellect, the [[Soul]], and the celestial spheres. It describes the nature of the heavens, the fixed stars, and the planets, establishing the macrocosmic structure that governs everything below.
     
 
 **Maqāla II: On the Nature of the Four Elements**
@@ -41,12 +41,12 @@ Source: https://ablibrary.net/#/reading/bookview
 
 **Maqāla VIII: On the Alchemical Art (_San'at_)**
 
-- **Overview:** This is the practical core of the book's alchemy. It describes the principles and some operations of the alchemical work (_al-san'a_), detailing the quest for the elixir. This discourse sets the philosophical stage for the final reveal of the Emerald Tablet. It is here that the narrative of Balinus (Apollonius) discovering the hidden chamber is often placed.
+- **Overview:** This is the practical core of the book's alchemy. It describes the principles and some operations of the alchemical work (_al-san'a_), detailing the quest for the elixir. This discourse sets the philosophical stage for the final reveal of [[A0407|the Emerald Tablet]]. It is here that the narrative of Balinus (Apollonius) discovering the hidden chamber is often placed.
     
 
 **Maqāla IX: [[A0407|The Emerald Tablet]] and Its Commentary**
 
-- **Overview:** The final discourse presents the capstone of the entire work: the text of the Emerald Tablet (_Tabula Smaragdina_) itself. It is presented as the ultimate secret of the art, the key to understanding the relationship between the macrocosm ("the highest") and the microcosm ("the lowest"). The book often concludes with a short commentary explaining the tablet's cryptic verses in the context of the alchemical Great Work.
+- **Overview:** The final discourse presents the capstone of the entire work: the text of [[A0407|the Emerald Tablet]] (_Tabula Smaragdina_) itself. It is presented as the ultimate secret of the art, the key to understanding the relationship between the macrocosm ("the highest") and the microcosm ("the lowest"). The book often concludes with a short commentary explaining the tablet's cryptic verses in the context of the alchemical Great Work.
 ---
 Modified: `= dateformat(this.file.mtime, "yyyy-MM-dd HH:mm")`
 

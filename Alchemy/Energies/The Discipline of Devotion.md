@@ -4,13 +4,13 @@ aliases:
 ---
 What is ours?
 
-Only our devotion to Truth.
+Only our devotion to [[Truth]].
 
 Is that enough?
 
 God is sufficient as our devotion.
 
-Every breath is the discipline of our devotion, to Truth, to God.
+Every breath is the discipline of our devotion, to [[Truth]], to God.
 
 Can we catch an elusive glimpse to where this devotion flies?
 

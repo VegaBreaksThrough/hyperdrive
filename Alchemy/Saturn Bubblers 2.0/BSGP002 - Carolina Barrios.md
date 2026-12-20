@@ -84,8 +84,8 @@ arrangement: "[[A0463]]"
 
 ### 4. Maestros no visibles
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
-- [[P0011]] : Carl Jung
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
+- [[P0011]] : [[Carl Jung]]
 - [[P0013]] : René Adolphe Schwaller De Lubicz
 - [[P0016]] : Chamán Abuelo Bolívar
 - [[P0017]] : Taita Óscar Giovanni Queta
@@ -96,9 +96,9 @@ arrangement: "[[A0463]]"
 - [[P0349]] : Serapis Bey
 - [[P0350]] : Paracelso
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0502]] : Warren Buffett
 - [[P0600]] : Michelangelo Buonarroti
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0678]] : Joseph Greenstein
 - [[P0744]] : Le Corbusier

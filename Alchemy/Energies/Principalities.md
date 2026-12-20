@@ -1,7 +1,7 @@
 ---
 aliases: []
 ---
-3e sceau - [[Principalities]]: Ego / Courage 
+3e sceau - [[Principalities]]: [[Ego]] / Courage 
 
 "Ram"
 
@@ -11,7 +11,7 @@ Exotérique: Mars
 
 [[Angel Of Perseverance]]
 
-Masculin, Féminin, Polarisation
+Masculin, Féminin, [[Polarisation]]
 
 Mejor Fluye
 

@@ -61,7 +61,7 @@ arrangement: "[[A0463]]"
 ### 4. Maestros no visibles
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0016]] : Chamán Abuelo Bolívar
 - [[P0017]] : Taita Óscar Giovanni Queta
@@ -74,9 +74,9 @@ arrangement: "[[A0463]]"
 - [[P0352]] : Kuthumi
 - [[P0355]] : Sanat Kumara
 - [[P0358]] : Hilarion
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0519]] : Vicky Wall
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0678]] : Joseph Greenstein
 - [[P0741]] : Rey Salomón
 - [[P0799]] : Isis

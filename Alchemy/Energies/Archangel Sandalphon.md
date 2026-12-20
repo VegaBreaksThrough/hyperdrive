@@ -1,8 +1,6 @@
 ---
 aliases:
   - Sandalphon
-tags:
-  - TagDelete/Music
 ---
 **
 

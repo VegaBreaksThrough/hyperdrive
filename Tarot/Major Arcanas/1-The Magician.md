@@ -1,6 +1,4 @@
 ---
-tags:
-  - TagDelete
 Biddy Tarot: https://biddytarot.com/tarot-card-meanings/major-arcana/magician/
 Astrology: "[[A0460|Mercury]]"
 ---

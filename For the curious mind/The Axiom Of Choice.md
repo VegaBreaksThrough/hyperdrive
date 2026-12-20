@@ -23,7 +23,7 @@ Consider a donkey standing exactly equidistant between two identical piles of ha
 
 - **The Rational Dilemma:** The donkey is a purely logical creature. To move, it requires a reason—a difference in the hay, a scent, a rule.
     
-- **The Reality:** The piles are identical. There is no external "truth" to tell the donkey which pile is better.
+- **The [[Reality]]:** The piles are identical. There is no external "truth" to tell the donkey which pile is better.
     
 - **The Outcome:** Without a defining rule to guide its action, the donkey remains frozen in the center. It starves to death, not from a lack of food, but from a lack of **reason**.
     

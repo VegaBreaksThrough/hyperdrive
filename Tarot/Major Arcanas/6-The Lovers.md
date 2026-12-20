@@ -1,6 +1,4 @@
 ---
-tags:
-  - TagDelete
 Astrology: "[[Gemini]]"
 Biddy Tarot: https://biddytarot.com/tarot-card-meanings/major-arcana/lovers/
 ---

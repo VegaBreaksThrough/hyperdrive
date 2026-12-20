@@ -62,7 +62,7 @@ arrangement: "[[A0463]]"
 - *(Aucune énergie spécifique répertoriée)*
 
 ### 4. Maestros no visibles
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0014]] : Mikao Usui
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0017]] : Taita Óscar Giovanni Queta
@@ -70,9 +70,9 @@ arrangement: "[[A0463]]"
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
 - [[P0357]] : Lady Nada
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0611]] : Galileo Galilei
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0732]] : Eric Pearl
 - [[P0734]] : Barbara Ann Brennan
 - [[P0735]] : Peter Fraser

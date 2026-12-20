@@ -20,19 +20,19 @@ The lower mental realm corresponds to an “it” intelligence, a reflexive cons
 
 2. **[[The Yawning Gap]]**
 
-Anthropology suggests that Cro-Magnon man suddenly emerged from Neanderthal man, an evolutionary shift that science struggles to explain. Modern science lacks understanding of how far-reaching this development was. This adaptation’s failure is linked to increased self-consciousness, which fosters a fear-of-death drama that contracts the brain-mind. The Yawning Gap Disc aligns with True Blue but relates to the evolutionary event 150,000 years ago. True evolution moves beyond self-consciousness into a fearless, self-sacrificing consciousness—the ultimate aim of evolution.
+Anthropology suggests that Cro-Magnon man suddenly emerged from Neanderthal man, an evolutionary shift that science struggles to explain. Modern science lacks understanding of how far-reaching this development was. This adaptation’s failure is linked to increased self-consciousness, which fosters a fear-of-death drama that contracts the brain-mind. The Yawning Gap Disc aligns with [[True Blue]] but relates to the evolutionary event 150,000 years ago. True evolution moves beyond self-consciousness into a fearless, self-sacrificing consciousness—the ultimate aim of evolution.
 
 3. **[[True Blue]]**
 
-“True Blue” implies reliability and trustworthiness. This Disc involves transforming the lower mental function, currently far from “True Blue.” The lower mental realm is the intellectual domain, mostly driven by “male mind” structures. Its highest, albeit dangerous, achievement is symbolized by the nuclear bomb—a psychic manifestation of the doubt of love. This Disc lifts lower mental functioning to serve the heart, awakening mystical states where the mind bows in humility.
+“[[True Blue]]” implies reliability and trustworthiness. This Disc involves transforming the lower mental function, currently far from “[[True Blue]].” The lower mental realm is the intellectual domain, mostly driven by “male mind” structures. Its highest, albeit dangerous, achievement is symbolized by the nuclear bomb—a psychic manifestation of the doubt of love. This Disc lifts lower mental functioning to serve the heart, awakening mystical states where the mind bows in humility.
 
 4. **[[Bluer than True]]**
 
-Bluer Than True reaches beyond True Blue into higher mental, intuitive, mystical awareness, awakening frontal brain functions for Divine states. This functioning arises from intuitive recognition of Truth, penetrating illusion and dissolving limitations, notably the fear of death. This Energy leads to reclaiming the higher brain functions (clairvoyance, clairaudience, clairsentience), which ultimately dissolve into omnipresence and omniscience, grounded in the Divine power of Love.
+Bluer Than True reaches beyond [[True Blue]] into higher mental, intuitive, mystical awareness, awakening frontal brain functions for Divine states. This functioning arises from intuitive recognition of [[Truth]], penetrating illusion and dissolving limitations, notably the fear of death. This Energy leads to reclaiming the higher brain functions (clairvoyance, clairaudience, clairsentience), which ultimately dissolve into omnipresence and omniscience, grounded in the Divine power of Love.
 
 5. **[[Way Beyond the Blue]]**
 
-Way Beyond The Blue features Alchymeically transformed elements, from hydrogen to a hypothetical element 200, symbolizing transcendent realms. These elements lift consciousness above earthly chaos (around elements 119-120) into mystical states, where powers associated with saints become accessible. However, this ascent is not Truth itself but rather an awakened form of realized consciousness, blissfully immersed in the Divine.
+[[Way Beyond the Blue|Way Beyond The Blue]] features Alchymeically transformed elements, from hydrogen to a hypothetical element 200, symbolizing transcendent realms. These elements lift consciousness above earthly chaos (around elements 119-120) into mystical states, where powers associated with saints become accessible. However, this ascent is not [[Truth]] itself but rather an awakened form of realized consciousness, blissfully immersed in the Divine.
 
 6. [[Closing The Yawning Gap]]
 7. [[Setting Up The Next Yawning Gap]]
@@ -44,7 +44,7 @@ The Clair Wands are designed to awaken psychic capacities.
 
 • **[[A0212|Clairaudience]]**: For hearing beyond conventional levels, connecting to Divine Presence.
 
-• **[[A0214|Clairsentience]]Clairsentience**: For feeling and knowing beyond conventional awareness, encompassing claircognizance.
+• **[[A0214|Clairsentience]][[A0214|Clairsentience]]**: For feeling and knowing beyond conventional awareness, encompassing claircognizance.
 
 • **[[A0213|Clairvoyance]]**: For seeing beyond conventional vision, engaging the mind’s eye.
 
@@ -60,7 +60,7 @@ These capacities are not prerequisites for spiritual awakening but are intended 
 
   
 
-Our “speech” often lacks depth, merely expressing random thoughts. Real communication is heartfelt, focused on truly understanding others rather than political or superficial responses. Allow the heart to communicate, starting from a place of Mystery, where we embrace the unknown in everything.
+Our “speech” often lacks depth, merely expressing random thoughts. Real communication is heartfelt, focused on truly understanding others rather than political or superficial responses. Allow the heart to communicate, starting from a place of [[A0023|Mystery]], where we embrace the unknown in everything.
 
 • **[[Candidly Speaking]]**
 

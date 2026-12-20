@@ -29,11 +29,11 @@
 
 14. [[Celestial Mechanics]]
 
-15. Fire From The Heart Of The [[A0464|Pole Star]]
+15. Fire From The Heart Of The Pole Star
 
 - Mcombination
 - _ƒ__combination__()_
 
-16. Total Clearing (Rainbow Warriors Set; all of the Closing Energies of a Practice from the Universidad De La Alqvimia)
+16. [[Total Clearing()|Total Clearing]] ([[Rainbow Warriors Set]]; all of the Closing Energies of a Practice from the [[Universidad De La Alqvimia]])
 
   

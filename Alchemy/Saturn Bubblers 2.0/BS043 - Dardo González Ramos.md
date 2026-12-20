@@ -70,15 +70,15 @@ arrangement: "[[A0463]]"
 
 ### 4. Maestros no visibles
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0016]] : Chamán Abuelo Bolívar
 - [[P0017]] : Taita Óscar Giovanni Queta
 - [[P0205]] : Elon Musk
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
-- [[P0631]] : Allan Kardec
+- [[P0425]] : [[Aleister Crowley]]
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P1307]] : Dror Poleg
 - [[P1310]] : Coimbatore Krishnarao Prahalad
 - [[P1311]] : Clayton Christensen

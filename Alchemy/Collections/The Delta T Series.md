@@ -31,7 +31,7 @@ Vision: The emergence of the shaped form, under extreme conditions of heat, pres
 Vision: An opening hole began to appear in the centre, it was felt and known as the heart’s  centre. Hence the *Alchymeic* transformation of Love itself. 
 
 **Delta T7 ( )**   
-(Deep Forest) 
+([[Deep Forest]]) 
 
 Vision: Deep below the surface, beyond time and space, the core of primitivism being touched  and released from the earth plane itself. Hence the *Alchymeic* process of movement beyond the  mortal form to the eternal form. 
 

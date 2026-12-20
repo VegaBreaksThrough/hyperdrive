@@ -61,7 +61,7 @@ arrangement: "[[A0463]]"
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0018]] : SPDA Gonzalo De Lara Rojas
 - [[P0609]] : Harlequin O'Heart
 - [[P0886]] : Antoine Béchamp
@@ -79,8 +79,8 @@ arrangement: "[[A0463]]"
 - [[P0203]] : Donald J. Trump
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
-- [[P0631]] : Allan Kardec
+- [[P0425]] : [[Aleister Crowley]]
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0874]] : Bellur Krishnamachar Sundararaja Iyengar
 - [[P0962]] : Hope OHeart
 - [[P0977]] : Aldous Huxley

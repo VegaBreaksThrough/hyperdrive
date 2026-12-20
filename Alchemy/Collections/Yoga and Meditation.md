@@ -1,7 +1,7 @@
 Yoga
 
-Union with the divine. Union of Matter (Salt) and Spirit (Sulfur) through Soul (Mercury)
-Animation of the body by the spirit, dissolving the soul. [[God Don’t Want the Soul]]
+Union with the divine. Union of Matter (Salt) and Spirit (Sulfur) through [[Soul]] (Mercury)
+[[A0017|Animation]] of the body by the spirit, dissolving the soul. [[God Don’t Want the Soul]]
 
 [[Three Finger Duomo Fire|Three Finger Duomo Fire In The Central Channel]]
 [[A0195|The Full Mahamudra Meditation]]

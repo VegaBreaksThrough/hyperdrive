@@ -1,7 +1,3 @@
----
-share_link: https://share.note.sx/fwxn07ph#fP9TNaiKfKOhefqZlM6tUtxRBO5CNxGOFN1XFpE19H8
-share_updated: 2025-01-26T14:53:50-05:00
----
 **Angel of Light Adaptation Pendant  
 **Specification: female – yellow gold charm / male – yellow gold flat pendant.
 

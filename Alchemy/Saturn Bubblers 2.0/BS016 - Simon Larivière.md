@@ -70,7 +70,7 @@ certificat: EC018685
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0013]] : René Adolphe Schwaller De Lubicz
 - [[P0030]] : Hermes Trismegisto
 - [[P0042]] : SPDA Ouroboros O'Heart
@@ -80,8 +80,8 @@ certificat: EC018685
 - [[P0672]] : Tucker Carlson
 
 ### 4. Maestros no visibles
-- [[P0010]] : Rudolf Steiner
-- [[P0011]] : Carl Jung
+- [[P0010]] : [[Rudolf Steiner]]
+- [[P0011]] : [[Carl Jung]]
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0016]] : Chamán Abuelo Bolívar
 - [[P0017]] : Taita Óscar Giovanni Queta
@@ -91,6 +91,6 @@ certificat: EC018685
 - [[P0203]] : Donald J. Trump
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
-- [[P0631]] : Allan Kardec
+- [[P0425]] : [[Aleister Crowley]]
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0673]] : Paulo Coelho

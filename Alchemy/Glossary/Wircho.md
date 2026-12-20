@@ -1,4 +1,4 @@
-Term used by the Universidad De La Alqvimia to identify darkness and its entities. This word was used to include as many forms and manifestations as possible, while not risking limiting it to religious or cultural deﬁnitions.
+Term used by the [[Universidad De La Alqvimia]] to identify darkness and its entities. This word was used to include as many forms and manifestations as possible, while not risking limiting it to religious or cultural deﬁnitions.
 
   
 
@@ -10,7 +10,7 @@ Every time the term “wircho” is used, this includes every satan, seth, devil
 
 # GLOSSARY
 
-The deﬁnition of wircho includes some energy, some function, some being, some deity, some god, some demon, some spirit, some invisible, some entity, some ghost, some mythological character, some microorganism, some image, some sculpture, some object, some artifact, some machine, some geometry, some drawing, some art, some sigil, some graphism, some rite, some prayer, some dance, some music, some rhythm, or some mantra; that responds to some name or any of the names listed in the wirchos glossary; that serves, occupies, affects, knows, feels, links or compromises, directly or indirectly up to the complete and perfect number of degrees of separation, some being, Volumetric Being, object, place, space, Celestial Body, or Mind’s Eye that belongs to the _Rainbow_ _Warrior_ _Set_.
+The deﬁnition of wircho includes some energy, some function, some being, some deity, some god, some demon, some spirit, some invisible, some entity, some ghost, some mythological character, some microorganism, some image, some sculpture, some object, some artifact, some machine, some geometry, some drawing, some art, some sigil, some graphism, some rite, some prayer, some dance, some music, some rhythm, or some mantra; that responds to some name or any of the names listed in the wirchos glossary; that serves, occupies, affects, knows, feels, links or compromises, directly or indirectly up to the complete and perfect number of degrees of separation, some being, [[Volumetric Being]], object, place, space, [[Celestial Bodies|Celestial Body]], or Mind’s Eye that belongs to the _Rainbow_ _Warrior_ _Set_.
 
   
 
@@ -596,7 +596,7 @@ horagalles, horus, hunab ku, hwanin, hwanung, ilmari, ilmatar, indra, inmar, ira
 
 170. Imperio kushán: algún wircho del Imperio kushán, algún wircho de la tierra del Imperio kushán, algún wircho de la tierra del Imperio kushán antes de ser el Imperio kushán.
 
-171. Imperio latino: algún wircho del Imperio latino, algún wircho de la tierra del Imperio latino, algún wircho de la tierra del Imperio latino antes de ser el Imperio latino.
+[[A0011|171]]. Imperio latino: algún wircho del Imperio latino, algún wircho de la tierra del Imperio latino, algún wircho de la tierra del Imperio latino antes de ser el Imperio latino.
 
 172. Imperio macedonio: algún wircho del Imperio macedonio, algún wircho de la tierra del Imperio macedonio, algún wircho de la tierra del Imperio macedonio antes de ser el Imperio macedonio.
 

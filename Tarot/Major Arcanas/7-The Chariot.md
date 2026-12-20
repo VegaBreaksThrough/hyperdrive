@@ -1,6 +1,4 @@
 ---
-tags:
-  - TagDelete
 Astrology: "[[Cancer]]"
 ---
 UPRIGHT: Control, willpower, success, action, determination

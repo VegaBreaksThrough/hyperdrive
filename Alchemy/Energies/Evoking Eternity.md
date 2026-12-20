@@ -1,7 +1,5 @@
 ---
 aliases: 
-tags:
-  - TagDelete
 ---
 Comment on Haiku
 	- It is best that we realise the eternity of the present moment: Haiku is its revelation.

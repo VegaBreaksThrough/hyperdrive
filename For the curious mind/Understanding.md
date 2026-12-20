@@ -5,17 +5,17 @@ Created: 2025-09-23
 # Self-Understanding fundamentals
 ***The basic principle of egoic existence**, the search, which Avatar Adi Da later Communicated in its simplest terms: "You want to feel good—because you feel bad. Therefore, you are seeking—in order to feel good."  
   
-***The essential ego-fault and the means for overcoming it**: (1) Truth cannot be Realized by seeking for it. The seeking itself is the problem. When there is no seeking, Truth (or Reality) is Obvious. (2) Freedom (or Divine Liberation) is not dependent on any objective entity or process. Freedom (or Divine Liberation) Is Always Already the Case.  
+***The essential ego-fault and the means for overcoming it**: (1) [[Truth]] cannot be Realized by seeking for it. The seeking itself is the problem. When there is no seeking, [[Truth]] (or [[Reality]]) is Obvious. (2) Freedom (or Divine Liberation) is not dependent on any objective entity or process. Freedom (or Divine Liberation) Is Always Already the Case.  
   
 ***The single logic of egoic life**: The logic (or process) of separation itself, of enclosure and immunity, informs every function of the living being, every experience, every act, every event.  
   
-***The Grace-Given process of "radical" self-understanding**: (1) Observe your own self-contracting activity. Understand your own self-contracting activity. Transcend your own self-contracting activity.
+***The [[Grace]]-Given process of "radical" self-understanding**: (1) Observe your own self-contracting activity. Understand your own self-contracting activity. Transcend your own self-contracting activity.
 
 # Understanding
 
 ![](https://miro.medium.com/v2/resize:fit:1400/1*DIliqcE-UazbFtgqCdKSLA.jpeg)
 
-_From “Understanding”, a talk given by Adi Da Samraj in 1972, published in_ [_My “Bright” Word_](http://www.dawnhorsepress.com/ProductDetail.aspx?PID=3005)_._
+_From “Understanding”, a talk given by [[Adi Da|Adi Da Samraj]] in 1972, published in_ [_My “Bright” Word_](http://www.dawnhorsepress.com/ProductDetail.aspx?PID=3005)_._
 
 There is a disturbance, a feeling of dissatisfaction, some kind of sensation that motivates a person to go to a teacher, read a book about philosophy, believe something, or do some conventional form of Yoga. What people ordinarily think of as religion or Spirituality is a search to get free of the sensation, the suffering, that is motivating them. All of the usual paths — Yogic methods, philosophical investigations, religious beliefs and observances, Spiritual techniques, and so on — are forms of seeking, grown out of this sensation, this underlying suffering. All the usual paths are, fundamentally, attempts to get free of that sensation. That is the traditional goal. Indeed, all human beings are involved in the search — whether or not they are very sophisticated about it, whether or not they are using specific methods of Yoga, philosophy, religion, and so on.
 
@@ -25,9 +25,9 @@ When you begin to consciously observe that root-motivation, this is what I call 
 
 ![](https://miro.medium.com/v2/resize:fit:1400/1*1IEmU4ikaZruWXjE-Z-Xdw.jpeg)
 
-The religious and Spiritual traditions of humankind variously refer to the Ultimate Enjoyment as the “Self” (with a capital “S”), the “Heart”, “God-Union”, “Enlightenment”, “Nirvana”, “Heaven”, and so on — but, in Reality, the Ultimate Enjoyment is simply Consciousness Itself (or the Divine Conscious Light Itself). There is no “thing” apart from Consciousness Itself. You are not some “piece” of Divinity seated “inside” the body, which must somehow get released from the body and go back to its Spiritual Home and Source. There is no such entity. The Home and Source is also the Very Nature of the presumed “entity”. There Is Consciousness Itself — and the apparent “entity” is arising within Consciousness Itself.
+The religious and Spiritual traditions of humankind variously refer to the Ultimate Enjoyment as the “Self” (with a capital “S”), the “Heart”, “God-Union”, “Enlightenment”, “Nirvana”, “Heaven”, and so on — but, in [[Reality]], the Ultimate Enjoyment is simply Consciousness Itself (or the Divine Conscious Light Itself). There is no “thing” apart from Consciousness Itself. You are not some “piece” of Divinity seated “inside” the body, which must somehow get released from the body and go back to its Spiritual Home and Source. There is no such entity. The Home and Source is also the Very Nature of the presumed “entity”. There Is Consciousness Itself — and the apparent “entity” is arising within Consciousness Itself.
 
-When Consciousness Itself Knows Its Own State (or Real Nature) — even in the midst of conditions, even where there is life — That is most perfect “radical” self-understanding. When (no matter what event appears) there is only the Enjoyment (or Realization) of Consciousness Itself (not transformed or modified by events), when no arising event seems to imply a change in the Nature of Consciousness Itself — That is most perfect “meditation”. When there is Most Perfect Self-Abiding as Consciousness Itself — That is Divine Liberation. Such can be the case only when there is most perfect “radical” self-understanding.
+When Consciousness Itself Knows Its Own State (or Real Nature) — even in the midst of conditions, even where there is life — That is most perfect “radical” self-understanding. When (no matter what event appears) there is only the Enjoyment (or [[Realisation|Realization]]) of Consciousness Itself (not transformed or modified by events), when no arising event seems to imply a change in the Nature of Consciousness Itself — That is most perfect “meditation”. When there is Most Perfect Self-Abiding as Consciousness Itself — That is Divine Liberation. Such can be the case only when there is most perfect “radical” self-understanding.
 
 There is a fundamental self-contraction in the process called “Man” — and that contraction seems to change the quality of Consciousness Itself. The contraction itself creates (or seems to imply) the identification of Consciousness Itself with the self-contracted sense — the sense that you are this form, this body, this mind. And, in making such an act of identification, that form, that body, that mind differentiates itself from other forms, other bodies, other minds — other beings (or selves). Then the rest of life is spent attempting to overcome that self-generated sense of contraction, by exploiting the movement of desire.
 
@@ -51,10 +51,10 @@ Only the Divine Heart Itself Is the Radiant Continuum of Satisfaction, the Unobs
 
 The Great Siddhas are those extremely rare Adept-Realizers (of whatever Real degree) who Function as the True Divine Heart in relation to living beings. And that Function is the unobstructed Flow (or Transmission) of Spirit-Force. The pressure of the Presence of a Great Siddha Awakens and constantly Intensifies the Flow of Spirit-Force in living beings. All obstructions tend to fall away in the Presence of this Spirit-Force. Where the Spirit-Force Moves, either there is devotional surrender in Its Presence or there is the flight from Its Presence. The Great Siddhas Communicate the Living Force of Reality.
 
-They Live It to living beings. They simply Live their State of Enjoyment (or Realization) with other beings. And those who devote themselves (with greatest intensity and profundity) to a Siddha-Guru will tend to Realize that one’s characteristic State.
+They Live It to living beings. They simply Live their State of Enjoyment (or [[Realisation|Realization]]) with other beings. And those who devote themselves (with greatest intensity and profundity) to a Siddha-Guru will tend to Realize that one’s characteristic State.
 
 ---
-_From “Understanding”, a talk given by Adi Da Samraj in 1972, published in_ [_My “Bright” Word_](http://www.dawnhorsepress.com/ProductDetail.aspx?PID=3005)_._
+_From “Understanding”, a talk given by [[Adi Da|Adi Da Samraj]] in 1972, published in_ [_My “Bright” Word_](http://www.dawnhorsepress.com/ProductDetail.aspx?PID=3005)_._
 
 ---
 Modified: `= dateformat(this.file.mtime, "yyyy-MM-dd HH:mm")`

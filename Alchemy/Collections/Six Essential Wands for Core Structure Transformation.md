@@ -4,7 +4,7 @@ A collection of powerful Alchymie Energies given to help unlock the archaeologic
 
 During the period of the last 20 years, a speeding up has occurred. We are at End Time, a time that is the dissolution of the Kali Yuga (the age of darkness). As the Age of Light enters, there is a spiritual crisis on mass being witnessed throughout humanity. This speeding up brings with it a colliding of current that requires human souls to endure a conversion process. Ultimately all identification, differentiation and desire of the egoic individual must be broken open. This transformative process allows the Heart of Love to incarnate through our forms. Lessons are being given across the earth. Beings are being forced to face their own limitations and find a greater way. Everything has sped up.
 
-The Crux and the Key of unlocking the egoic archaeological site that each human form represents literally requires the support of the Alchymie. The Jackdaws, the Doorways, the Crux & Key are all Hermetic Currents that are spiritually transformative tools to provide the support we need for such a transition. 
+[[The Crux]] and [[The Key|the Key]] of unlocking the egoic archaeological site that each human form represents literally requires the support of the [[Alchymie]]. The Jackdaws, the Doorways, [[The Crux|the Crux]] & Key are all Hermetic Currents that are spiritually transformative tools to provide the support we need for such a transition. 
 
 #### Wands:
 

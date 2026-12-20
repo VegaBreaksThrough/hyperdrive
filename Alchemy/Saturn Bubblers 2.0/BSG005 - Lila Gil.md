@@ -91,9 +91,9 @@ arrangement: "[[A0463]]"
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
-- [[P0010]] : Rudolf Steiner
-- [[P0011]] : Carl Jung
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
+- [[P0010]] : [[Rudolf Steiner]]
+- [[P0011]] : [[Carl Jung]]
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0020]] : SPDA Leela O'Heart
 - [[P0030]] : Hermes Trismegisto

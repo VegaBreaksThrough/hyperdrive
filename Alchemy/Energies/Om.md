@@ -1,7 +1,3 @@
----
-share_link: https://share.note.sx/03fqrpqz#BKTvfPE2RMdRCPB8mkuDuPGOeJcsYpkj97OG9BOIrQY
-share_updated: 2025-01-26T14:52:17-05:00
----
 This Energy is a meditation on the Om sound. Om is the sound of the universe. It is harmony and the ultimate peace. Sit with it a while and feel the frequency/sound change as it moves through the being from the base chakra until it is felt above the crown chakra. Among its other attributes, this Energy si also very grounding, for individuals who are avoiding being truly incarnated.
 
 ---

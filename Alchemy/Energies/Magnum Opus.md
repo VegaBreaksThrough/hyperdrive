@@ -27,20 +27,20 @@ Alchemy’s processes and stages—**Nigredo, Albedo, Citrinitas, Rubedo**, and 
 ### How Alchemical Stages and Metallurgical Processes Align:
 - **Calcination** (Nigredo) → **Melting/Smelting**: Breaking down the raw material, burning away impurities.
 - **Dissolution** and **Separation** (Albedo) → **Refining**: Purifying the metal, removing impurities.
-- **Fermentation** and **Distillation** (Citrinitas) → **Alloying**: Enhancing and elevating the qualities of the metal, like the transformation of consciousness.
+- **Fermentation** and **[[Distillation]]** (Citrinitas) → **Alloying**: Enhancing and elevating the qualities of the metal, like the transformation of consciousness.
 - **Coagulation** (Rubedo) → **Perfecting**: Finalizing the process, achieving the stable, perfected metal (gold), symbolizing spiritual enlightenment.
 
 ### The Metallurgical Foundation of Alchemy:
 Alchemists were inspired by the transformative processes they observed in metallurgy, such as melting, refining, and alloying metals. They applied these physical processes as metaphors for inner spiritual transformation:
 - **Lead** (a base metal) symbolized base or unrefined consciousness.
-- **Gold** (the highest metal) symbolized the enlightened, perfected self.
+- **[[Gold]]** (the highest metal) symbolized the enlightened, perfected self.
 - The **Philosopher's Stone**, capable of transforming base metals into gold, represented the final realization of the highest spiritual potential.
 
 ### Symbolism of Metals in Alchemy:
 - **Lead** (Saturn) = the base self, heavy and dark, to be transformed.
 - **Copper** (Venus) = associated with love and balance, a midpoint in transformation.
 - **Silver** (Moon) = purity and reflection, linked to the Albedo stage.
-- **Gold** (Sun) = enlightenment, perfection, the ultimate goal.
+- **[[Gold]]** (Sun) = enlightenment, perfection, the ultimate goal.
 
 ### Conclusion:
 The processes in **metallurgy**—smelting, refining, and alloying—mirror the **alchemical stages** of personal and spiritual refinement. Metallurgy serves as both a practical guide for alchemical experiments and a metaphor for the inner transformation from base consciousness to spiritual enlightenment. The ultimate goal in both is to achieve a perfected, purified state, represented by gold in metallurgy and spiritual wholeness in alchemy.
@@ -110,7 +110,7 @@ The alchemical process is often described in **seven stages**, each representing
 
 ### 6. **Distillation**
    - **Physical Process**: Heating and condensing a liquid to purify it.
-   - **Symbolic Meaning**: Distillation is a refining of consciousness through contemplation or meditation. It's about purifying the mind and spirit, distilling higher truths from personal experiences and realizations.
+   - **Symbolic Meaning**: [[Distillation]] is a refining of consciousness through contemplation or meditation. It's about purifying the mind and spirit, distilling higher truths from personal experiences and realizations.
 
 ### 7. **Coagulation**
    - **Physical Process**: The final stage where the purified substance solidifies or crystallizes.
@@ -138,7 +138,7 @@ The alchemical process is often described in **seven stages**, each representing
 3. **Separation** – Distinguishing pure from impure.
 4. **Conjunction** – Unifying opposites.
 5. **Fermentation** – Spiritual awakening.
-6. **Distillation** – Purifying consciousness.
+6. **[[Distillation]]** – Purifying consciousness.
 7. **Coagulation** – Realizing enlightenment.
 
 # The Stages
@@ -154,7 +154,7 @@ The stages of **Nigredo, Albedo, Citrinitas,** and **Rubedo** represent overarch
    - **Spiritual Aspect**: This stage is associated with spiritual awakening and the "washing" of the soul. It’s about clarity and inner purification, representing the transition from chaos (Nigredo) to order. The mind and spirit are purified, preparing for further transformation.
 
 ### **3. Citrinitas (Yellowness) – The Stage of Spiritual Maturity and Enlightenment**
-   - **Meaning**: Citrinitas is often associated with **Fermentation** and **Distillation**, where deeper spiritual insights begin to emerge. It represents the stage of solar consciousness, where the alchemist (or seeker) begins to gain wisdom and enlightenment.
+   - **Meaning**: Citrinitas is often associated with **Fermentation** and **[[Distillation]]**, where deeper spiritual insights begin to emerge. It represents the stage of solar consciousness, where the alchemist (or seeker) begins to gain wisdom and enlightenment.
    - **Spiritual Aspect**: Citrinitas signifies the dawning of higher awareness, akin to spiritual illumination. The focus shifts to embodying spiritual wisdom and preparing for the final stages of transformation. In some traditions, Citrinitas was later subsumed into Rubedo, but it still represents an important transitional phase.
 
 ### **4. Rubedo (Redness) – The Stage of Integration and Completion**
@@ -164,20 +164,20 @@ The stages of **Nigredo, Albedo, Citrinitas,** and **Rubedo** represent overarch
 ### How These Stages Relate to the Alchemical Steps:
 - **Nigredo** corresponds to **Calcination** and **Dissolution**—the breaking down of the old self and ego.
 - **Albedo** aligns with **Separation** and **Conjunction**—the purification and integration of the purified aspects of the self.
-- **Citrinitas** is connected to **Fermentation** and **Distillation**—the rise of spiritual insight and higher consciousness.
+- **Citrinitas** is connected to **Fermentation** and **[[Distillation]]**—the rise of spiritual insight and higher consciousness.
 - **Rubedo** corresponds to **Coagulation**—the final integration of spirit and matter, representing enlightenment or wholeness.
 
 ### Simplified Summary:
 1. **Nigredo** – Breaking down the ego (Calcination/Dissolution).
 2. **Albedo** – Purifying the soul (Separation/Conjunction).
-3. **Citrinitas** – Gaining spiritual wisdom (Fermentation/Distillation).
+3. **Citrinitas** – Gaining spiritual wisdom (Fermentation/[[Distillation]]).
 4. **Rubedo** – Achieving enlightenment (Coagulation).
 
 1- Nigredo - Œuvre au noir
 
 Choix d'un Metal de Base
 
-Gold-[[A0437|Sol]]
+[[Gold]]-[[A0437|Sol]]
 Mercury-Mercure
 Copper-Vénus
 Silver-[[A0457|Luna]]
@@ -197,6 +197,6 @@ Engagement of the imagination (of which the Elixir of Life can be Made)
 
 4-Rubedo - Oeuvre au Rouge (Expression)
 
-Transmutation to Gold or Alchemical Sulphur (purified and enlightened consciousness)
+Transmutation to [[Gold]] or Alchemical Sulphur (purified and enlightened consciousness)
 The elemental fire of the Philosophical Stone
 The unification of man with the divine will. The infinite.

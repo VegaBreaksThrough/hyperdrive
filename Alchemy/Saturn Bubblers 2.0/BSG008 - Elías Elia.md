@@ -88,7 +88,7 @@ arrangement: "[[A0463]]"
 ### 3. Maestros visibles
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0030]] : Hermes Trismegisto
 - [[P0041]] : SPDA Elias Elia
 - [[P0167]] : Paula Basmagi
@@ -106,7 +106,7 @@ arrangement: "[[A0463]]"
 
 ### 4. Maestros no visibles
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0011]] : Carl Jung
+- [[P0011]] : [[Carl Jung]]
 - [[P0013]] : René Adolphe Schwaller De Lubicz
 - [[P0014]] : Mikao Usui
 - [[P0015]] : Taita Mayor Querubín Queta
@@ -119,8 +119,8 @@ arrangement: "[[A0463]]"
 - [[P0349]] : Serapis Bey
 - [[P0350]] : Paracelso
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
-- [[P0631]] : Allan Kardec
+- [[P0425]] : [[Aleister Crowley]]
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P1081]] : Sun Tzu
 - [[P1085]] : Marco Tulio Cicerón
 - [[P1464]] : Walter Disney

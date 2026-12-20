@@ -40,7 +40,7 @@ This table translates the "Emptiness" concept across the different esoteric lang
 |**Concept**|**Tibetan Dzogchen**|**Advaita Vedanta (Hinduism)**|**Kashmir Shaivism**|**Syncretic View**|
 |---|---|---|---|---|
 |**The "Void"**|**Kadag** (Primordial Purity). The ground is empty of any "thing-ness" or characteristics.|**Nirguna Brahman** (Brahman without attributes). The ultimate reality is beyond all form/name.|**Shiva**. The static, masculine aspect of consciousness; pure void-potential.|**"The Screen"**: The invisible screen on which the movie of life plays.|
-|**The "Fullness"**|**Lhundrup** (Spontaneous Presence). Emptiness is not "blank"; it is full of potential energy (_tsal_).|**Saguna Brahman** (Brahman with attributes). The same reality manifesting as the universe.|**Shakti** / **Spanda**. The dynamic, vibrating energy that _is_ the world.|**"The Light"**: The screen is not just blank; it is self-illuminating and projects the movie.|
+|**The "Fullness"**|**Lhundrup** (Spontaneous Presence). Emptiness is not "blank"; it is full of potential energy (_tsal_).|**Saguna Brahman** (Brahman with attributes). The same reality manifesting as the universe.|**Shakti** / **[[Spanda]]**. The dynamic, vibrating energy that _is_ the world.|**"The Light"**: The screen is not just blank; it is self-illuminating and projects the movie.|
 |**The Illusion**|**Marigpa** (Ignorance). Failing to recognize that appearances are your own mind's energy.|**Maya**. The cosmic illusion that makes the One appear as "many."|**Mala** (Impurity). The contraction that makes the infinite feel finite.|**"The Dream"**: Getting lost in the movie and forgetting you are the screen.|
 |**The Goal**|**Rigpa**. Recognizing your own nature as the unity of Purity (empty) and Presence (full).|**Moksha**. Realizing _Atman_ (Self) is _Brahman_ (Universal). "I am That."|**Pratibhijna** (Recognition). Recognizing that _you_ are Shiva playing a role.|**"Lucidity"**: Becoming lucid in the dream; knowing you are the dreamer.|
 
@@ -61,7 +61,7 @@ The most powerful syncretic concept is **Luminous Emptiness**. This bridges the 
     
 - **Dzogchen** warns against **Eternalism**: "Don't think the 'Self' is a solid, permanent ego-god." (It asserts the _Emptiness_).
     
-- **Together:** Reality is **"Vividly appearing, yet entirely ungraspable."**
+- **Together:** [[Reality]] is **"Vividly appearing, yet entirely ungraspable."**
     
 
 ---

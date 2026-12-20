@@ -2,7 +2,7 @@ I am coming to Know what it is I Love.
 
 I am coming to See
 
-The great tide of the Beloved always rising.
+The great tide of [[The Beloved|the Beloved]] always rising.
 
 I am coming to Know
 
@@ -14,7 +14,7 @@ The Light of all in the eyes of my small friend.
 
 I am coming to Know
 
-The Beloved standing free before the life of all.
+[[The Beloved]] standing free before the life of all.
 
 I am coming to See
 
@@ -22,7 +22,7 @@ His wondrous moving Light unfolding in my Heart.
 
 I am coming to Know
 
-The impeccable Glory of His raining Grace.
+The impeccable Glory of His raining [[Grace]].
 
 I am coming to See
 
@@ -34,7 +34,7 @@ His great flood of joy in my artless surrender.
 
 I am coming to See
 
-The resonant secret fire of the Beloved in the being.
+The resonant secret fire of [[The Beloved|the Beloved]] in the being.
 
 I am coming to Know
 

@@ -5,7 +5,7 @@ aliases:
 ---
 **
 
-his Consciousness can help us to have a greater understanding of the limitations associated with our beliefs and practices, both in this lifetime and in the records of other lifetimes.  He is a support to awaken the hermetic knowledge within us and to realize the God* that dwells in us.
+his [[Consciousness]] can help us to have a greater understanding of the limitations associated with our beliefs and practices, both in this lifetime and in the records of other lifetimes.  He is a support to awaken the hermetic knowledge within us and to realize the God* that dwells in us.
 
 Keywords: beliefs, karma, understanding.
 

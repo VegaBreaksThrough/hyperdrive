@@ -59,7 +59,7 @@ The House sits on a clear base titled 'The Radiance of the Tao House.'
 
 ### The Total Clearing Cards (The Walls)
 
-The four main walls of the House are formed by 'Total Clearing' Alchymeic Cards. These radiate energy 24/7 to return the environment to a 'pristine' state, clearing the influences of moods, emotions, and electronic interference.
+The four main walls of the House are formed by '[[Total Clearing()|Total Clearing]]' Alchymeic Cards. These radiate energy 24/7 to return the environment to a 'pristine' state, clearing the influences of moods, emotions, and electronic interference.
 
 ### The Directional Top Cards (The Roof)
 
@@ -67,11 +67,11 @@ Four cards are placed on the roof, each aligned to a cardinal point:
 
 - **North (Pole Star):** For release and awakening to higher consciousness.
     
-- **South (Asleep In Armageddon):** Sanctuary and sanctuary-finding amidst worldly 'warring circumstances.'
+- **South ([[Asleep In Armageddon]]):** Sanctuary and sanctuary-finding amidst worldly 'warring circumstances.'
     
-- **East (Jack And The Beanstalk):** Representing abundant growth, renewal, and the 'climbing' of the soul.
+- **East ([[Jack and the Beanstalk|Jack And The Beanstalk]]):** Representing abundant growth, renewal, and the 'climbing' of the soul.
     
-- **West (Snowflake-Snowflake):** For powerful clearing and the elimination of negative energetics.
+- **West ([[Snowflake]]-[[Snowflake]]):** For powerful clearing and the elimination of negative energetics.
     
 
 ## 5. The Alchemy: Internal Vial Orchestration
@@ -81,9 +81,9 @@ The House contains a specific arrangement of Alchymeic Vials that structure the 
 |   |   |   |
 |---|---|---|
 |**Position**|**Vial Name**|**Description/Function**|
-|**1 (Center)**|Soulfire Slow Force Field & Tao|The animating principle; merges the fire of transformation with the dissolution of time.|
+|**1 (Center)**|[[Soulfire Slow Force Field]] & Tao|The animating principle; merges the fire of transformation with the dissolution of time.|
 |**2**|Counting (Arr 141)|Releases mental knots and 'uncounts' the linear accumulation of karma.|
-|**3**|Knowledge of the Intelligence of the Heart|Connects the individual to the deep intuitive wisdom of the Heart.|
+|**3**|[[A0147|Knowledge of the Intelligence of the Heart]]|Connects the individual to the deep intuitive wisdom of the Heart.|
 |**4**|Feng Shui Wizard (The Light)|Transmutes 'heavy' environmental energy into Light.|
 |**5**|Feng Shui Wizard (The Water)|Promotes flow and emotional cleansing within the space.|
 |**6**|Feng Shui Wizard (The Wind)|Clears stagnant air and thought patterns.|

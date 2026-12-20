@@ -4,7 +4,7 @@ Fire from the Heart of the Milky Way
 According to Sirius, it has to do with the 8th Seal**
 
 la « huitième sphère » : la région des étoiles fixes, l’identité universelle, l’être [**« soi »**](https://www.jepense.org/difference-moi-soi/), parfaitement stable et abouti, possédant **la science transcendante,** tutoyant Dieu.
-"Thus the soul reaches the Eighth Sphere, the ring of fixed stars, where the Light dwells and the Voice can be heard." (Hermetica)
+"Thus the soul reaches the Eighth Sphere, the ring of fixed stars, where the Light dwells and the Voice can be heard." ([[Hermetica]])
 
 # ChatGPT
   

@@ -47,9 +47,9 @@ arrangement: "[[A0463]]"
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0007]] : SPDA Reina Orden Sagrada Guerreros Del Arcoíris
-- [[P0011]] : Carl Jung
+- [[P0011]] : [[Carl Jung]]
 - [[P0013]] : René Adolphe Schwaller De Lubicz
 - [[P0026]] : SPDA Zen Way O'Heart
 - [[P0030]] : Hermes Trismegisto
@@ -70,6 +70,6 @@ arrangement: "[[A0463]]"
 - [[P0343]] : Leonardo Da Vinci
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
-- [[P0631]] : Allan Kardec
+- [[P0425]] : [[Aleister Crowley]]
+- [[P0631]] : [[P0631|Allan Kardec]]
 

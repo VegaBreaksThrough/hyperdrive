@@ -1,6 +1,4 @@
 ---
-tags:
-  - TagDelete
 Astrology: "[[A0461|Jupiter]]"
 Biddy Tarot: https://biddytarot.com/tarot-card-meanings/major-arcana/wheel-of-fortune/
 ---

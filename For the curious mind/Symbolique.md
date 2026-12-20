@@ -44,7 +44,7 @@ In _The Temple of Man_, Schwaller de Lubicz presents a layered understanding of 
 |---|---|---|---|
 |**Definition**|A true, living symbol that embodies universal principles directly.|A distorted or misleading symbol, often a degraded form of the Pure Symbol.|A symbol that emerges from intellectual synthesis rather than direct perception.|
 |**Nature**|Innate, transcendent, archetypal.|Imitative, misleading, often tied to conditioned responses.|Intellectual, conceptual, a result of rational synthesis.|
-|**Effect on Consciousness**|Awakens higher awareness, reveals fundamental truths, connects directly to spiritual intuition.|Induces action, but often based on illusion, leading to unconscious reactions.|Organizes thought, but does not necessarily lead to direct experiential realization.|
+|**Effect on [[Consciousness]]**|Awakens higher awareness, reveals fundamental truths, connects directly to spiritual intuition.|Induces action, but often based on illusion, leading to unconscious reactions.|Organizes thought, but does not necessarily lead to direct experiential realization.|
 |**Mode of Operation**|Functions through direct resonance with cosmic laws.|Functions through habitual associations and social constructs.|Functions through mental abstraction and analysis.|
 |**Example**|Sacred geometry, hieroglyphs with esoteric meaning, alchemical symbols.|Political or commercial propaganda, pop-culture icons that manipulate emotions.|Philosophical constructs, theoretical frameworks, academic systems.|
 

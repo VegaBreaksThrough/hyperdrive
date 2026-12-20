@@ -92,7 +92,7 @@ arrangement: "[[A0463]]"
 - [[P0002]] : SPDA Santiago
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0008]] : Simón Lamar
-- [[P0011]] : Carl Jung
+- [[P0011]] : [[Carl Jung]]
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0019]] : Arturo Ignacio Banchs Gil
 - [[P0020]] : SPDA Leela O'Heart
@@ -108,7 +108,7 @@ arrangement: "[[A0463]]"
 
 ### 4. Maestros no visibles
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0007]] : SPDA Reina Orden Sagrada Guerreros Del Arcoíris
 - [[P0013]] : René Adolphe Schwaller De Lubicz
 - [[P0016]] : Chamán Abuelo Bolívar
@@ -126,8 +126,8 @@ arrangement: "[[A0463]]"
 - [[P0350]] : Paracelso
 - [[P0355]] : Sanat Kumara
 - [[P0372]] : Hercilia López
-- [[P0425]] : Aleister Crowley
-- [[P0631]] : Allan Kardec
+- [[P0425]] : [[Aleister Crowley]]
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0678]] : Joseph Greenstein
 - [[P0744]] : Le Corbusier
 - [[P0749]] : Ramana Maharshi

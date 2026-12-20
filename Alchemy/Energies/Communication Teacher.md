@@ -2,7 +2,7 @@
 
   
 
-Our “speech” often lacks depth, merely expressing random thoughts. Real communication is heartfelt, focused on truly understanding others rather than political or superficial responses. Allow the heart to communicate, starting from a place of Mystery, where we embrace the unknown in everything.
+Our “speech” often lacks depth, merely expressing random thoughts. Real communication is heartfelt, focused on truly understanding others rather than political or superficial responses. Allow the heart to communicate, starting from a place of [[A0023|Mystery]], where we embrace the unknown in everything.
 
 **[[Candidly Speaking]]**
 **[[Fame]]**

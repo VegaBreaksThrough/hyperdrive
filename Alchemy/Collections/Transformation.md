@@ -73,7 +73,7 @@ To have the strength to deal with the 'shocks and knocks' and the space to respo
 
 This Collection is an introduction to the alchemy of Hermes Far Eastern Shining. It is an invitation to move with greater awareness and to awaken to live in feeling with everything around us. 
 
-In Truth, there is no centre and no boundary. There is Only Unity, Only Energy. Touching Light is to help us feel into the mystery of existence and remember the Divine. 
+In Truth, there is no centre and no boundary. There is Only Unity, Only Energy. [[Touching Light]] is to help us feel into the mystery of existence and remember the Divine. 
 
 ## The Disc 
 

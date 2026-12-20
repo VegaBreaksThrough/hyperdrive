@@ -1,6 +1,4 @@
 ---
-tags:
-  - TagDelete
 Astrology: "[[A0437|Sol]]"
 Biddy Tarot: https://biddytarot.com/tarot-card-meanings/major-arcana/sun/
 ---

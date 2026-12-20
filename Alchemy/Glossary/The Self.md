@@ -1,12 +1,10 @@
 ---
-tags:
-  - TagDelete/ƒ14
 aliases:
   - Atman
   - Brahman
   - Self
 ---
-Here’s a synthesis of **The Self** in the teachings of Adi Da Samraj alongside Carl Jung’s analytical psychology and Hindu traditions:
+Here’s a synthesis of **The Self** in the teachings of [[Adi Da|Adi Da Samraj]] alongside [[Carl Jung]]’s analytical psychology and Hindu traditions:
 
 ### 1. **Carl Jung’s Analytical Psychology**
 
@@ -38,21 +36,21 @@ Here’s a synthesis of **The Self** in the teachings of Adi Da Samraj alongside
 
 ### 3. **Adi Da Samraj**
 
-- **The Self**: In the teachings of Adi Da Samraj, The Self is understood as the transcendent, non-dual reality that is beyond the ego and ordinary experience. It is identified as the true, inherent nature of consciousness and the ultimate reality of existence.
+- **The Self**: In the teachings of [[Adi Da|Adi Da Samraj]], The Self is understood as the transcendent, non-dual reality that is beyond the ego and ordinary experience. It is identified as the true, inherent nature of consciousness and the ultimate reality of existence.
 
-- **The "Bright" and the "Bright Darkness"**: Adi Da describes The Self as both the "Bright" (the pure, radiant nature of reality) and the "Bright Darkness" (the aspect of the unmanifested, absolute reality). This dual aspect emphasizes the ineffable, all-encompassing nature of The Self.
+- **The "Bright" and the "Bright Darkness"**: [[Adi Da]] describes The Self as both the "Bright" (the pure, radiant nature of reality) and the "Bright Darkness" (the aspect of the unmanifested, absolute reality). This dual aspect emphasizes the ineffable, all-encompassing nature of The Self.
 
-- **The "Gift" and the "Reality"**: Adi Da speaks of The Self as a "gift" and a "reality" that one recognizes through direct, experiential understanding rather than intellectual comprehension. The Self is seen as both the source and the [[Realisation|realization]] of all experience.
+- **The "Gift" and the "[[Reality]]"**: [[Adi Da]] speaks of The Self as a "gift" and a "reality" that one recognizes through direct, experiential understanding rather than intellectual comprehension. The Self is seen as both the source and the [[Realisation|realization]] of all experience.
 
 - **The "Radiant Self"**: The Self is perceived as the radiant, self-luminous essence that is beyond all concepts and forms. This "Radiant Self" is the basis of all experience and the ultimate source of consciousness.
 
-- **Transcendence of the Ego**: Adi Da emphasizes the transcendence of the ego as crucial for recognizing The Self. The ego is considered a limitation that obscures the true, non-dual nature of The Self. The process involves overcoming the egoic sense of self to realize the inherent unity and freedom of the true Self.
+- **Transcendence of the [[Ego]]**: [[Adi Da]] emphasizes the transcendence of the ego as crucial for recognizing The Self. The ego is considered a limitation that obscures the true, non-dual nature of The Self. The process involves overcoming the egoic sense of self to realize the inherent unity and freedom of the true Self.
 
-- **The "Way of the Heart"**: Adi Da's path, called the "Way of the Heart," involves practices and teachings aimed at recognizing and abiding in the true Self. This path emphasizes devotional surrender and the direct, experiential [[Realisation|realization]] of The Self.
+- **The "Way of the Heart"**: [[Adi Da]]'s path, called the "Way of the Heart," involves practices and teachings aimed at recognizing and abiding in the true Self. This path emphasizes devotional surrender and the direct, experiential [[Realisation|realization]] of The Self.
 
-- **Non-Duality and Divine Reality**: Adi Da’s teachings stress the non-dual nature of The Self, which transcends the apparent dualities of everyday experience. The Self is not separate from divine reality but is the very essence of it.
+- **Non-Duality and Divine Reality**: [[Adi Da]]’s teachings stress the non-dual nature of The Self, which transcends the apparent dualities of everyday experience. The Self is not separate from divine reality but is the very essence of it.
 
-In summary, Adi Da Samraj’s view of The Self emphasizes its transcendent, non-dual nature, which is seen as both the radiant essence and the ultimate reality beyond the ego. This perspective aligns with but also expands upon concepts in Jungian psychology and Hindu traditions, highlighting a direct, experiential [[Realisation|realization]] of The Self as the foundation of all existence.
+In summary, [[Adi Da|Adi Da Samraj]]’s view of The Self emphasizes its transcendent, non-dual nature, which is seen as both the radiant essence and the ultimate reality beyond the ego. This perspective aligns with but also expands upon concepts in Jungian psychology and Hindu traditions, highlighting a direct, experiential [[Realisation|realization]] of The Self as the foundation of all existence.
 
 
 
@@ -61,17 +59,17 @@ In summary, Adi Da Samraj’s view of The Self emphasizes its transcendent, non-
 
 - **Nature of The Self**: 
   - **Jung**: The Self is an integrative archetype within the psyche, guiding psychological growth and wholeness.
-  - **Adi Da Samraj**: The Self is the transcendent, non-dual reality that encompasses both manifest and unmanifest aspects, emphasizing direct, experiential [[Realisation|realization]].
+  - **[[Adi Da|Adi Da Samraj]]**: The Self is the transcendent, non-dual reality that encompasses both manifest and unmanifest aspects, emphasizing direct, experiential [[Realisation|realization]].
   - **Hindu Traditions**: The Self (Atman) is synonymous with the ultimate reality (Brahman), emphasizing unity and transcendence of the ego.
 
-- **Relation to Ego**: 
+- **Relation to [[Ego]]**: 
   - **Jung**: The Self is distinct from but integrative with the ego, guiding its development and integration.
-  - **Adi Da Samraj**: The ego obscures the true Self, and overcoming it is essential for recognizing the true, non-dual essence of the Self.
+  - **[[Adi Da|Adi Da Samraj]]**: The ego obscures the true Self, and overcoming it is essential for recognizing the true, non-dual essence of the Self.
   - **Hindu Traditions**: The ego is an illusion that must be transcended to realize the unity with the ultimate reality.
 
 - **Goal of Practice**: 
   - **Jung**: Achieve psychological wholeness through individuation and integration of the Self.
-  - **Adi Da Samraj**: Directly experience and abide in the transcendent Self, overcoming the ego.
+  - **[[Adi Da|Adi Da Samraj]]**: Directly experience and abide in the transcendent Self, overcoming the ego.
   - **Hindu Traditions**: Realize the unity of Atman with Brahman to attain liberation.
 
 Each perspective offers a unique view of The Self, reflecting different approaches to understanding and realizing the deeper aspects of human consciousness and existence.

@@ -5,7 +5,7 @@ aliases:
 ![[pack 1 - poèmes de Jessa .pdf]]
 **The Pink Vials**
 
-**Billiard Ball**
+**[[Billiard Ball]]**
 
 Imagine playing billiards
 
@@ -15,29 +15,29 @@ Growing more and more fur.
 
 Roll on!
 
-**Earth Lightning**
+**[[Earth Lightning]]**
 
-**Earth In Upheaval**
+**[[Earth In Upheaval]]**
 
-**Elimination**
+**[[Elimination]]**
 
 **[[Epitaph And Face Are One]]**
 
-**Force Field**
+**[[Force Field]]**
 
-**Funnelling**
+**[[Funnelling]]**
 
-**Fussin’ Some**
+**[[Fussin’ Some]]**
 
-**Golden Needles**
+**[[A0279|Golden Needles]]**
 
-**Hard Turning**
+**[[Hard Turning]]**
 
-**Hatha Yoga
+**[[Hatha Yoga]]
 
 **[[Hinge Teacher|Hinge Wizard]]**
 
-**Hangs Around Somewhere**
+**[[Hangs Around Somewhere]]**
 
 **Horse Whisperer**
 

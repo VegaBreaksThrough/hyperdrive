@@ -1,12 +1,10 @@
 ---
 aliases:
   - What is that what we call darkness?
-tags:
-  - TagDelete
 ---
 Darkness is much more than the absence of light or knowledge. This is how we have discovered it, little by little, in the journey of transforming ourselves.
 
-When we use the term "darkness" in that path of [[Realisation|Realization]], we expand that ordinary definition to refer to any lack of Consciousness in the understanding of the Mechanics of [[Reality]], that is, in the functioning of everything we know.
+When we use the term "darkness" in that path of [[Realisation|Realization]], we expand that ordinary definition to refer to any lack of [[Consciousness]] in the understanding of the Mechanics of [[Reality]], that is, in the functioning of everything we know.
 
 If [[Realisation|Realization]], in a very simplified way, alludes to a state of continuous and perpetual Happiness, a state obviously much higher than that of Peace or Balance, we could infer that darkness is everything that prevents us from remaining in Happiness.
 

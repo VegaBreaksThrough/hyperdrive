@@ -60,7 +60,7 @@ certificat: EC023714
 ### 4. Maestros no visibles
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0007]] : SPDA Reina Orden Sagrada Guerreros Del Arcoíris
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0016]] : Chamán Abuelo Bolívar
@@ -70,5 +70,5 @@ certificat: EC023714
 - [[P0347]] : Pablo Picasso
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
-- [[P0631]] : Allan Kardec
+- [[P0425]] : [[Aleister Crowley]]
+- [[P0631]] : [[P0631|Allan Kardec]]

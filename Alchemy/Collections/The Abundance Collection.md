@@ -7,7 +7,7 @@
 
 This Collection is designed to inspire greater
 consciousness in our relationship to abundance. As our capacity to invite the Infinite Current into our lives is strengthened, we may see this begin to reflect outwards in signs of "True Abundance, which si ultimately a life full of happiness, humour and trust!
-Abundance isn't a dream or an amount of money... it is the Life Force itself.
+Abundance isn't a dream or an amount of money... it is the [[Life Force]] itself.
 
 # The Discs 
 

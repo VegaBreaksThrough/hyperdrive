@@ -7,14 +7,14 @@ Created: 2025-12-21
 **Discs：  
 **Don’t Fence Me In Arranging 231  
 Lifestream Arranging 186  
-Big Black Hole Soak  
+[[Big Black Hole Soak]]  
 Arranging 185  
 Arranging 242
 
 **Wands：  
 **Maha  
 Psychic Field Stress  
-Invasion Wizard – Arranging 260
+[[A0260|Invasion Wizard]] – Arranging 260
 
 
 

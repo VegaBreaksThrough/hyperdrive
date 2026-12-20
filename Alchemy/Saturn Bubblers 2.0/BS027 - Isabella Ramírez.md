@@ -64,7 +64,7 @@ arrangement: "[[A0463]]"
 ### 3. Maestros visibles
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0007]] : SPDA Reina Orden Sagrada Guerreros Del Arcoíris
 - [[P0016]] : Chamán Abuelo Bolívar
 - [[P0040]] : SPDA Medou Néter Guerrero Del Arcoíris
@@ -86,9 +86,9 @@ arrangement: "[[A0463]]"
 - [[P0355]] : Sanat Kumara
 - [[P0364]] : Lao Tsu
 - [[P0411]] : Barachium Hermético
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0514]] : Wolfgang Amadeus Mozart
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0821]] : Xuanyuan Huangdi
 - [[P0863]] : Ezio Bertorelli
 - [[P0870]] : Edgard Alfonso Rodríguez Frías

@@ -1,7 +1,3 @@
----
-share_link: https://share.note.sx/x9rdahid#QXzh8RD2ZLI9kmfR4PJdgNzvCpv1e77c5Y6yV8NrA5A
-share_updated: 2025-01-26T14:53:29-05:00
----
 **SANDALWOOD (Santalum spicatum)**
 
 _Consciousness • Surrender • Detachment_

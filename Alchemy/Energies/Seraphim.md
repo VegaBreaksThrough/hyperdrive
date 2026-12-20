@@ -8,8 +8,6 @@ aliases:
   - 9e sceau
   - 9th seal
   - Neuvième Sceau
-tags:
-  - TagDelete/ƒ9
 ---
 9e sceau - Connection to Divine Source / Higher Consciousness
 
@@ -25,4 +23,4 @@ D'autres rapprochent les seraphim du serpent aquatique des origines, le Léviath
 
 Sphère céleste de l’Univers?
 
-Archangel Chamuel
+[[Archangel Chamuel]]

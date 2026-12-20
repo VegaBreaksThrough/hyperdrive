@@ -7,4 +7,4 @@ The fog is a ubiquitous nano-machinery that can take the form of anything. With 
 ---
 [[Golden Pack of Manifestation]]
 
-Solidifies the vision of what is required in Quantum Manifestation, bringing it into reality. Thus the vision is made solid.
+Solidifies the vision of what is required in [[Quantum Manifestation]], bringing it into reality. Thus the vision is made solid.

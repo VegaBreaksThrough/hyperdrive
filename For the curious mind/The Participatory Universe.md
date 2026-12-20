@@ -27,10 +27,10 @@ In Wheeler’s perspective, the universe is akin to a [[A0042|cosmic consciousne
 
 Implications of the Participatory Universe Theory
 
-1. Reality as a Process: Unlike a static universe with fixed properties, the Participatory Universe implies a reality that is always in process, co-created by conscious entities. Reality is dynamic and influenced by the interactions between the universe and its observers.
+1. [[Reality]] as a Process: Unlike a static universe with fixed properties, the Participatory Universe implies a reality that is always in process, co-created by conscious entities. [[Reality]] is dynamic and influenced by the interactions between the universe and its observers.
 
 
-2. Quantum Mechanics and Consciousness: Wheeler’s theory suggests a direct link between quantum phenomena and consciousness, implying that consciousness is not just a byproduct of the universe but a fundamental ingredient in its formation. This has led to significant debate, as it touches on the "hard problem" of consciousness—how subjective experience relates to physical processes.
+2. Quantum Mechanics and [[Consciousness]]: Wheeler’s theory suggests a direct link between quantum phenomena and consciousness, implying that consciousness is not just a byproduct of the universe but a fundamental ingredient in its formation. This has led to significant debate, as it touches on the "hard problem" of consciousness—how subjective experience relates to physical processes.
 
 
 3. The Role of Information: Wheeler’s "it from bit" concept redefines matter and energy as emerging from information. This aligns with certain interpretations of quantum mechanics and modern digital physics, where information is viewed as the fundamental building block of reality, and physical entities arise from the interactions of bits of information.

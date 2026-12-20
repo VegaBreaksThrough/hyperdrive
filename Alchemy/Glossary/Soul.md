@@ -32,7 +32,7 @@ Three parts:
 	In This context,
 		1. Justice is the state of the whole in which each part fulfills its function
 		2. Temperance is the state of the whole where each part does not attempt to interfere in the functions of the others 
-		3. Injustice is the contrary state of the whole, often taking the specific form in which the spirited are obedient to the appetitive while they together either ignore the logical entirely or employ it in their pursuits of pleasure.
+		3. [[Torment Of Injustice|Injustice]] is the contrary state of the whole, often taking the specific form in which the spirited are obedient to the appetitive while they together either ignore the logical entirely or employ it in their pursuits of pleasure.
 
 The soul is a self-mover.
 Bearer of moral properties

@@ -2,7 +2,7 @@
 
 This collection is about our appropriate relationship to food as a gift for our nourishment.
 
-FOOD IS A GIFT, NOT A RIGHT. The gift of food is clearly a sacrifice for the sake of our survival. It is also very clear that there are vast numbers who are without food. We need to give a great deal of thought to this. We need to give thanks for the blessing that most of us have always had an abundance of food and pray we always will. Saying Grace in terms of this understanding, is acknowledging therefore, that we are receiving a gift from the Divine. The Divine is the source of all things. We also say Grace to ask that the ‘vibration’ of the food be lifted to purify all processes; from picking off trees to crushing with machines.
+FOOD IS A GIFT, NOT A RIGHT. The gift of food is clearly a sacrifice for the sake of our survival. It is also very clear that there are vast numbers who are without food. We need to give a great deal of thought to this. We need to give thanks for the blessing that most of us have always had an abundance of food and pray we always will. Saying Grace in terms of this understanding, is acknowledging therefore, that we are receiving a gift from the Divine. The Divine is the source of all things. We also say [[Grace]] to ask that the ‘vibration’ of the food be lifted to purify all processes; from picking off trees to crushing with machines.
 
 Therefore, let us take each mouthful as we appropriately receive a gift, with gratitude and in total receptivity. At last the _real_ food is bringing _energy and feeling*_ to one another, not being focused in our own survival.
 
@@ -48,9 +48,9 @@ We characterise the good qualities of life, if we know any, with the sugar epith
 
 [[Manna]]
 
-“...Manna... manna... manna is good enough for me...” Manna is the food that fell from heaven to nourish the ancient wanderers of the Old Testament: This manna is a gracious gift of Divine nourishment to all those that wander helplessly and hopelessly in the realm of the ‘hungry ghost’. In this realm, many things appear to be edible, yet when we partake of them, they are not only not nourishing but are typically poisonous.
+“...[[Manna]]... manna... manna is good enough for me...” [[Manna]] is the food that fell from heaven to nourish the ancient wanderers of the Old Testament: This manna is a gracious gift of Divine nourishment to all those that wander helplessly and hopelessly in the realm of the ‘hungry ghost’. In this realm, many things appear to be edible, yet when we partake of them, they are not only not nourishing but are typically poisonous.
 
-Since all of us inhabit this terribly unsatisfying place we are all starving for _real nourishment_ and many of us are at the end of our tether. “...Manna is good enough for me...”
+Since all of us inhabit this terribly unsatisfying place we are all starving for _real nourishment_ and many of us are at the end of our tether. “...[[Manna]] is good enough for me...”
 
 [[Wellspring]]
 
@@ -58,7 +58,7 @@ Like a perpetual mountain spring, which arises pure, fresh and perhaps from mill
 
 [[The Wands]]
 
-The following Wands are all given to use with food and/or drink by tapping the side of the glass or the plate or container that the food is in. We can lift the actual energy of the food to the optimum intensity through saying Grace, so that the food can better combine with a body that is more like light than flesh as we evolve. As we evolve we may also consider the actual types of food that we consume, e.g. minimising and/or1 cutting out candy bars, pastries, red meat...
+The following Wands are all given to use with food and/or drink by tapping the side of the glass or the plate or container that the food is in. We can lift the actual energy of the food to the optimum intensity through saying [[Grace]], so that the food can better combine with a body that is more like light than flesh as we evolve. As we evolve we may also consider the actual types of food that we consume, e.g. minimising and/or1 cutting out candy bars, pastries, red meat...
 
 [[Angel’s Kiss]]
 
@@ -84,7 +84,7 @@ It’s delightful to be in Love in this way.
 
 [[Shake It Shake It]]
 
-Contrary to popular belief, research has shown that cow’s milk may not be good to drink. It’s good for calves, but not for people. Shake It Shake It anyway you make it, transforming and lifting the vibratory current.
+Contrary to popular belief, research has shown that cow’s milk may not be good to drink. It’s good for calves, but not for people. [[Shake It Shake It]] anyway you make it, transforming and lifting the vibratory current.
 
 _*Eden and Bio-Dynamic Wizard are two Wands available in the Garden Collection that can also be useful to engage with our food and drink._
 

@@ -49,9 +49,9 @@ certificat: EC015546
 
 ### 3. Maestros visibles
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0007]] : SPDA Reina Orden Sagrada Guerreros Del Arcoíris
-- [[P0011]] : Carl Jung
+- [[P0011]] : [[Carl Jung]]
 - [[P0013]] : René Adolphe Schwaller De Lubicz
 - [[P0016]] : Chamán Abuelo Bolívar
 - [[P0213]] : Saint Germain
@@ -64,7 +64,7 @@ certificat: EC015546
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0008]] : Simón Lamar
-- [[P0010]] : Rudolf Steiner
+- [[P0010]] : [[Rudolf Steiner]]
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0017]] : Taita Óscar Giovanni Queta
 - [[P0018]] : SPDA Gonzalo De Lara Rojas
@@ -74,5 +74,5 @@ certificat: EC015546
 - [[P0347]] : Pablo Picasso
 - [[P0352]] : Kuthumi
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
-- [[P0631]] : Allan Kardec
+- [[P0425]] : [[Aleister Crowley]]
+- [[P0631]] : [[P0631|Allan Kardec]]

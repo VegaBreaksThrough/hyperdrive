@@ -3,7 +3,7 @@ tags: []
 ---
 Place, structure, burial, machine, artifact, application or portal where spiritual or religious rites of some kind are celebrated.
 
-Activities in altars: rites, prayers, [[Petitions]], requests, intentions, offerings, garments, bonds, sacriﬁces, etc.
+Activities in altars: rites, prayers, Petitions, requests, intentions, offerings, garments, bonds, sacriﬁces, etc.
 
 Altar: place, structure, burial, machine, artifact, application or portal where spiritual or religious rites of some kind are celebrated.
 

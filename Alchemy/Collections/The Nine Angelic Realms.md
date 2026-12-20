@@ -1,6 +1,5 @@
 ---
 tags:
-  - TagDelete
   - Index
 aliases:
   - Chakra
@@ -11,39 +10,39 @@ aliases:
   - Creative Centres
   - Seven Stages of Life
 ---
-Throughout history, humankind has looked to the heavens for guidance and support. Not only have we sought direct help from the Divine, but also from the realms of beings residing in domains superior to ours – the Angelic Realms. The domain of the Angels has a long history of partnership with humanity which has been well documented in many spiritual traditions. All the great prophets spoke of beings from on high, God’s messengers, whose purpose was to guide humanity, helping to stabilise the [[A0309|balance]] between good and evil.
+Throughout history, humankind has looked to the heavens for guidance and support. Not only have we sought direct help from the Divine, but also from the realms of beings residing in domains superior to ours – the Angelic Realms. The domain of the [[Angels]] has a long history of partnership with humanity which has been well documented in many spiritual traditions. All the great prophets spoke of beings from on high, God’s messengers, whose purpose was to guide humanity, helping to stabilise the [[A0309|balance]] between good and evil.
 
-The Archangels are the communicators of direct support to humankind. They abide close to human form, present to us and work directly with us in this process of awakening and Divine intention. They are the direct link between humankind and God, helping us align to higher levels of growth.
+The [[Archangels]] are the communicators of direct support to humankind. They abide close to human form, present to us and work directly with us in this process of awakening and Divine intention. They are the direct link between humankind and God, helping us align to higher levels of growth.
  
-The alchemical tradition proposes that the Alchemist must transmute the seven planetary metals into [[Powers]] of the Soul, since these are dual and contain, within their individual characteristics, both positive and negative elements. From the seven basic metals, first purified and then gathered in secret dye, emerges the Philosopher's Stone, the spiritualized soul. Thus, it ascends through the seven rings of the archons, and in each one presents the former negative forces corresponding to each guardian (sins, weaknesses, challenges), now transmuted into their reverse cardinal virtues. The first level is that of the [[A0457|Moon]], to whom the ability to increase and decrease is returned. The second [[A0460|Mercury]], to which the machinations, deception and cunning are returned. The third is [[A0458|Venus]], to whom lusts and passions are returned. In the fourth ring of the [[A0437|Sun]], the ambitions of the ego are left behind. Fearlessness and violence are left on Mars. To Jupiter, the sixth ring, is returned the accumulation of power and the unmeasurable thirst for riches. In the seventh ring, [[A0446|Saturn]] sits guarding the Gate of Chaos, to whom falsehood and evil conspiracies are returned. Thus the soul reaches the Eighth Sphere [[Fire from the Heart of the Milky Way]], the ring of fixed stars, where the Light dwells and the Voice can be heard. ([[The Next Voice You Hear]])
+The alchemical tradition proposes that [[A1441|the Alchemist]] must transmute the seven planetary metals into [[Powers]] of the [[Soul]], since these are dual and contain, within their individual characteristics, both positive and negative elements. From the seven basic metals, first purified and then gathered in secret dye, emerges [[The Philosopher's Stone|the Philosopher's Stone]], the spiritualized soul. Thus, it ascends through the seven rings of the archons, and in each one presents the former negative forces corresponding to each guardian (sins, weaknesses, challenges), now transmuted into their reverse cardinal virtues. The first level is that of the [[A0457|Moon]], to whom the ability to increase and decrease is returned. The second [[A0460|Mercury]], to which the machinations, deception and cunning are returned. The third is [[Venus]], to whom lusts and passions are returned. In the fourth ring of the [[A0437|Sun]], the ambitions of the ego are left behind. Fearlessness and violence are left on Mars. To Jupiter, the sixth ring, is returned the accumulation of power and the unmeasurable thirst for riches. In the seventh ring, [[A0446|Saturn]] sits guarding the Gate of Chaos, to whom falsehood and evil conspiracies are returned. Thus the soul reaches the Eighth Sphere [[Fire from the Heart of the Milky Way]], the ring of fixed stars, where the Light dwells and the Voice can be heard. ([[The Next Voice You Hear]])
 
-The presence of Angels within the Alchymie has been long standing, since the beginning. But it hasn’t been until the arrival of this new House that the Angel Realms appeared!  Within the layering of realms that make up the cosmic mandala, the higher realms are called the Angelic Realms.
+The presence of [[Angels]] within the [[Alchymie]] has been long standing, since the beginning. But it hasn’t been until the arrival of this new House that the Angel Realms appeared!  Within the layering of realms that make up the cosmic mandala, the higher realms are called the Angelic Realms.
 
 Within these realms, there are nine layers ascending to the God Light. These dimensions exist always and already, and as our attention starts to move upward, they can be known and experienced whilst alive in mortal form. Held in place Eternally for recognition and praise of the Divine, the Angelic Realms are now turning their attention to greater support and assistance for those who are ready to pass through the process of transcendence and awakening.
 
 ### Dans la Hiérarchie Céleste, les 9 sont divisés en 3
 
-Seraphim (The highest order or choir of angels, attendant purely to the Divine throne)
+[[Seraphim]] (The highest order or choir of angels, attendant purely to the Divine throne)
 
-Cherubim (They are known as guardians of God’s Glory)
+[[Cherubim]] (They are known as guardians of God’s Glory)
 
-Thrones (This choir of angels embraces purity, humility, peace, and submission)
+[[Thrones]] (This choir of angels embraces purity, humility, peace, and submission)
 
-Dominions (The regulator of holding the functioning of the angelic realms)
+[[Dominions]] (The regulator of holding the functioning of the angelic realms)
 
-Powers (The warrior angels, standing against all evil)
+[[Powers]] (The warrior angels, standing against all evil)
 
-Virtues (They govern all of nature, controlling our seasons, the stars, the moons)
+[[Virtues]] (They govern all of nature, controlling our seasons, the stars, the moons)
 
-Principalities (Stand directly as service to the Divine as Christ Consciousness)
+[[Principalities]] (Stand directly as service to the Divine as Christ Consciousness)
 
-Archangels (Archangels are the communicators of direct support to humankind)
+[[Archangels]] ([[Archangels]] are the communicators of direct support to humankind)
 
-Angels (The closest in the material world that is accessible by human beings)
+[[Angels]] (The closest in the material world that is accessible by human beings)
 
 ---
 
-Adi Da Samraj, the spiritual teacher and founder of the "Way of the Heart," proposed a model of human and spiritual development called the Seven Stages of Life. These stages represent a holistic vision of individual and collective growth, progressing from biological survival to the ultimate realization of the Divine.
+[[Adi Da|Adi Da Samraj]], the spiritual teacher and founder of the "Way of the Heart," proposed a model of human and spiritual development called the Seven Stages of Life. These stages represent a holistic vision of individual and collective growth, progressing from biological survival to the ultimate realization of the Divine.
 
 Here’s an in-depth explanation of each stage, followed by their synthesis:
 
@@ -122,7 +121,7 @@ Challenges: Avoiding spiritual materialism or egoic distortion of spiritual expe
 
 6. The Stage of Enlightened Awareness
 
-Focus: Realization of unity with the Divine.
+Focus: [[Realisation|Realization]] of unity with the Divine.
 
 This stage represents the advanced phases of spiritual realization. The individual begins to experience non-dual awareness and unity with the Divine. The ego is profoundly transcended, and there is a clear realization of the self as inseparable from the ultimate reality.
 
@@ -134,7 +133,7 @@ Challenges: Maintaining integration with daily life while living from this profo
 
 ---
 
-7. The Stage of Divine Self-Realization
+7. The Stage of Divine Self-[[Realisation|Realization]]
 
 Focus: Absolute transcendence and perfect identification with the Divine.
 
@@ -150,7 +149,7 @@ Challenges: No challenges exist here, as the individual is free of all limitatio
 
 Synthesis of the Seven Stages
 
-The seven stages reflect the journey from the finite to the infinite, from survival to transcendence. Adi Da presents these stages as an evolutionary map that integrates physical, emotional, mental, and spiritual dimensions of life. Each stage builds upon the previous one, creating a progressive deepening of awareness and integration.
+The seven stages reflect the journey from the finite to the infinite, from survival to transcendence. [[Adi Da]] presents these stages as an evolutionary map that integrates physical, emotional, mental, and spiritual dimensions of life. Each stage builds upon the previous one, creating a progressive deepening of awareness and integration.
 
 Unity: The first three stages involve the development of the body-mind-self in relation to the world. These are the preparatory stages for spiritual awakening.
 

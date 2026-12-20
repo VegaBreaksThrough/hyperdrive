@@ -1,6 +1,6 @@
 ###### **Angelic Forms / [[Angels]]:**
 
-Within the [[Cosmic Mandala]], there are angelic realms. *Angels* are fixed forms in this world \- whereas the human being can range from everything from the lowest to the highest states. *Angels* purport to be, in some cases, great help to human beings, but they need to be directed. It is also purported that they live a long, long time, but they are still forms within the cosmic domain and eventually everything put together falls apart. One can imagine they must enjoy *blissful* states all the while, although they can obviously suffer pain for all the loveless condition that is the earth realm. Eventually they’ll be translated to the Divine domain. What gathers that is a mystery.
+Within the [[Cosmic Mandala]], there are angelic realms. *[[Angels]]* are fixed forms in this world \- whereas the human being can range from everything from the lowest to the highest states. *[[Angels]]* purport to be, in some cases, great help to human beings, but they need to be directed. It is also purported that they live a long, long time, but they are still forms within the cosmic domain and eventually everything put together falls apart. One can imagine they must enjoy *blissful* states all the while, although they can obviously suffer pain for all the loveless condition that is the earth realm. Eventually they’ll be translated to the Divine domain. What gathers that is a mystery.
 
 ###### **[[Ascension]]:**
 
@@ -48,7 +48,7 @@ Sitting formally as *happiness*, breathing to and from infinity. At last, this b
 
 ###### **[[Confession]] / Happy Confession:**
 
-Confessing *happiness* as our true state. The truth of us is *happy*, always and forever, even under extreme conditions of life and death. It is our prior condition, before anything arises. *(See the Scribbles: Our True Heart’s Desire, Confession is Not Necessarily Spilling the Beans.)*
+Confessing *happiness* as our true state. The truth of us is *happy*, always and forever, even under extreme conditions of life and death. It is our prior condition, before anything arises. *(See the Scribbles: [[Our True Heart’s Desire]], Confession is Not Necessarily Spilling the Beans.)*
 
 ###### **[[Conscious]] / [[Consciousness]]:**
 
@@ -62,7 +62,7 @@ This is the appropriate flow of the Divine current through the *gross-vital* for
 
 ###### **[[Cosmic Display]]:**
 
-A phase often used by Adi Da Samraj in *The Dawn Horse Testament.* This is the world as it appears to be, the ordinary levels of experience of the earth as well as stars and other astronomical phenomena. We participate in such phenomena and the *subtle dimension*s of the *cosmic display*, however it is not *real*. *Realisation* penetrates the illusion of this life. Ordinary levels of experience are *seeing* and *feeling* things as appearances \- not penetrated \- wherein we fail to *see* the illusion of the *cosmic display*.
+A phase often used by [[Adi Da|Adi Da Samraj]] in *The Dawn Horse Testament.* This is the world as it appears to be, the ordinary levels of experience of the earth as well as stars and other astronomical phenomena. We participate in such phenomena and the *subtle dimension*s of the *cosmic display*, however it is not *real*. *Realisation* penetrates the illusion of this life. Ordinary levels of experience are *seeing* and *feeling* things as appearances \- not penetrated \- wherein we fail to *see* the illusion of the *cosmic display*.
 
 ###### **[[Creative Centres]]:**
 
@@ -80,7 +80,7 @@ Normally we think of control as manipulative, where the dice roll in our favour.
 
 In other words, it is not just ‘when you are dead, you are dead’
 
-\- there is more to the story. There is a whole process that goes on which has been written of in many texts (*Easy Death* by Adi Da and the *Tibetan Book of Living and Dying*). We are released beyond the elements \- earth, fire, air and water.
+\- there is more to the story. There is a whole process that goes on which has been written of in many texts (*Easy Death* by [[Adi Da]] and the *Tibetan Book of Living and Dying*). We are released beyond the elements \- earth, fire, air and water.
 
 ###### **[[Disease]]:**
 
@@ -149,7 +149,7 @@ The form of our relationship in truth is “I love you” always, not miscreant 
 
 ###### **[[1-Definition of a Function|Functional Life]]:**
 
-To function in this life and be effective requires mastery over the early stages of life \- at least the first three, as described by Adi Da. Being functional depends upon maturity in the third stage of life (development of *will and intention*) so you can conceive of something and bring it to fruition. The maturation of the first three stages could be the beginning of awakening to the fourth stage of life, which is the total *[[sacrifice]]* of one’s energy and time for apparent others \- a ‘low grade’ saint at the truly human level of things, or the beginning of true sainthood where we are absorbed and live as love.
+To function in this life and be effective requires mastery over the early stages of life \- at least the first three, as described by [[Adi Da]]. Being functional depends upon maturity in the third stage of life (development of *will and intention*) so you can conceive of something and bring it to fruition. The maturation of the first three stages could be the beginning of awakening to the fourth stage of life, which is the total *[[sacrifice]]* of one’s energy and time for apparent others \- a ‘low grade’ saint at the truly human level of things, or the beginning of true sainthood where we are absorbed and live as love.
 
 ###### **[[Frontal Line]]:**
 
@@ -157,7 +157,7 @@ The front of the *gross-vital* (face forward). This *frontal line* is enlivened 
 
 ###### **[[Grace]]:**
 
-*Grace* suggests that spiritual striving is not real. Spiritual advancement is granted effortlessly and freely by the Divine as *grace*. *(See the Scribble: [[Take Heed Submission to Grace is the Only Way]])*
+*[[Grace]]* suggests that spiritual striving is not real. Spiritual advancement is granted effortlessly and freely by the Divine as *grace*. *(See the Scribble: [[Take Heed Submission to Grace is the Only Way]])*
 
 ###### **Gross / Gross-vital form / Gross-vehicle:**
 
@@ -179,11 +179,11 @@ A matter of love, the presence that is love, is *healing* of all things, of all 
 
 ###### **Heart:**
 
-The *heart* is a volume – the volumetric *feeling centre* that touches all matters, even infinitely. Also see the *Heart of Understanding* by Adi Da in *The Knee of Listening.*
+The *heart* is a volume – the volumetric *feeling centre* that touches all matters, even infinitely. Also see the *Heart of Understanding* by [[Adi Da]] in *[[The Knee Of Listening|The Knee of Listening]].*
 
 ###### **Heat/ Burn / Fire:**
 
-When we discipline an indulgent activity, we are going against our habits. This causes a *heat* or *burn* because the tendency or habit is not indulged despite a desire to do so. This is the *heat* of transformation that is a prime characteristic of the *alchymeic* process. *(See Glossary: Alchymie)*
+When we discipline an indulgent activity, we are going against our habits. This causes a *heat* or *burn* because the tendency or habit is not indulged despite a desire to do so. This is the *heat* of transformation that is a prime characteristic of the *alchymeic* process. *(See Glossary: [[Alchymie]])*
 
 ###### **Hermetic:** *(See Glossary: Alchymie)*
 
@@ -232,7 +232,7 @@ No blemishes of illegal or immoral acts, as yet in this lifetime, is about all w
 
 ###### **[[Intimacy]]:**
 
-*Intimacy* with the Divine is the only true *intimacy* that is possible. We do not enjoy *intimacy* with any apparent others. When two or more people are absorbed in God, this enjoyment of *intimacy* is shared. This is not ‘closeness’, which is really not possible since all of us are like waves on the ocean \- we come to be, we endure for a time and then we are gone from this realm.
+*[[Intimacy]]* with the Divine is the only true *intimacy* that is possible. We do not enjoy *intimacy* with any apparent others. When two or more people are absorbed in God, this enjoyment of *intimacy* is shared. This is not ‘closeness’, which is really not possible since all of us are like waves on the ocean \- we come to be, we endure for a time and then we are gone from this realm.
 
 ###### **[[Just desserts]]:**
 
@@ -243,9 +243,9 @@ Viewing various behaviours from the point of view of the human being, and then p
 ...“we simply *know* and we *know* that we *know*” which is utterly different to the *usual* way of knowing when we think we ‘know stuff’. *(See Glossary: See / Understand / Feel / Know)*
 ###### **[[Karma]] / Karmic Destiny:**
 
-We don’t appear here as bright shining innocents \- we carry with us consequences, from other life-times and from our actions in that lifetime. These consequences are the seeds of our present life circumstance. We call these seeds ‘karma’. Evolution is the way to dissolve *karma* \- evolving from *unconscious* animals to the exquisite states of Divine *consciousness*. *Karma* is dissolved by making it unnecessary.
+We don’t appear here as bright shining innocents \- we carry with us consequences, from other life-times and from our actions in that lifetime. These consequences are the seeds of our present life circumstance. We call these seeds ‘karma’. Evolution is the way to dissolve *karma* \- evolving from *unconscious* animals to the exquisite states of Divine *consciousness*. *[[Karma]]* is dissolved by making it unnecessary.
 
-*Karma’s* are tendencies and tendencies come from the mind \- the mind, driven by fear, seeks pleasure or avoids pain. Even what seems to be pleasurable is ultimately destructive and painful \- “these things that are pleasing you hurt you somehow.”1 Earth is a feedback circumstance, however life can become a mysterious  
+*[[Karma]]’s* are tendencies and tendencies come from the mind \- the mind, driven by fear, seeks pleasure or avoids pain. Even what seems to be pleasurable is ultimately destructive and painful \- “these things that are pleasing you hurt you somehow.”1 Earth is a feedback circumstance, however life can become a mysterious  
 *karma* because you don’t enjoy immediate feedback \- it can occur in another life-time so you can’t connect the dots. What we need is the *grace* of immediate feedback or ‘instant karma’2.
 
 1. Desperado Lyrics by The Eagles
@@ -267,7 +267,7 @@ A flowing current of Divine energy that courses through the *body*. There are ma
 
 ###### **Mad, madness:**
 
-To be *mad* is to be acting as though the world of things as they appear to be (what is commonly called ‘reality’ but is only *actuality*) is all there is. This ‘break’ from *reality* is *mad*, since the world as it appears to be is not fully disclosed. Hence such individuals make so-called choices based on illusions or delusions and *madness* ensues. Sometimes the break with *reality* is florid and they are put away. Sometimes they are just the *usual* neurotic person and left to go on their way, as long as they don’t disturb the ‘common law’ of the land – how we commonly observe what is right and wrong. *(See Glossary: Divine Madness)*
+To be *mad* is to be acting as though the world of things as they appear to be (what is commonly called ‘reality’ but is only *actuality*) is all there is. This ‘break’ from *reality* is *mad*, since the world as it appears to be is not fully disclosed. Hence such individuals make so-called choices based on illusions or delusions and *madness* ensues. Sometimes the break with *reality* is florid and they are put away. Sometimes they are just the *usual* neurotic person and left to go on their way, as long as they don’t disturb the ‘common law’ of the land – how we commonly observe what is right and wrong. *(See Glossary: [[Divine Madness|Divine Madness]])*
 
 ###### **[[Nous|Mind]]:**
 
@@ -275,7 +275,7 @@ To be *mad* is to be acting as though the world of things as they appear to be (
 
 ###### **Male mind / Female mind:**
 
-The point of view of the male is in the upper coil and from this ‘position’, males look down and out upon the world, which is already in a remote position. So they tend to act with casual indifference in relation to many aspects of the world, which often develops into cruelty. *Male mind* seeks to dominate, with blasé disregard of everything. The position of the female is identification with the *gross-vital* and normally would be ‘unconscious – no problem’ (as Adi Da has put it).
+The point of view of the male is in the upper coil and from this ‘position’, males look down and out upon the world, which is already in a remote position. So they tend to act with casual indifference in relation to many aspects of the world, which often develops into cruelty. *Male mind* seeks to dominate, with blasé disregard of everything. The position of the female is identification with the *gross-vital* and normally would be ‘unconscious – no problem’ (as [[Adi Da]] has put it).
 
 From the lofty position of the *male mind*, all things ‘down and out’, including the human female, are simply playthings to be used how they like, which often knows no limits, since usually there is no morality – with only the remnants of ancient religions to bring some level of boundary. In the *usual* case, the position of the *male mind* and the *female mind* is not considered fully, so anything goes. Evolution of those that are sensitive to the spiritual nature of things at last discovers the natural morality of things, the natural identity, that is grounded in the point of view of *Only God*, and not a *minded* response to anything.
 
@@ -293,7 +293,7 @@ Science would have us believe that we are merely this gross physical creature an
 
 ###### **[[Mystery of existence]]:**
 
-Adi Da tells us we cannot know what anything is; we look at common objects around us, and we think we know what they are, for instance a chair, but what actually is it? At last we realise we can’t know what anything is. At last we *see* only the *mystery of existence*, and such a position is Divine ignorance. As we evolve, our relationship to the world becomes Divine disinterest. We are no longer drawn excitedly to the world.
+[[Adi Da]] tells us we cannot know what anything is; we look at common objects around us, and we think we know what they are, for instance a chair, but what actually is it? At last we realise we can’t know what anything is. At last we *see* only the *mystery of existence*, and such a position is Divine ignorance. As we evolve, our relationship to the world becomes Divine disinterest. We are no longer drawn excitedly to the world.
 
 ###### **Mystical states:**
 
@@ -314,7 +314,7 @@ It is not only true that there is God, but also that there is *Only God \-* the 
 
 ###### **[[Pattern of Relations]]:**
 
-‘All that is’, all is ‘one’. As we feel and observe the world, it is a ‘oneness’ of relations. The term used by Adi Da, ‘avoiding relationship?’ refers to separating out from ‘all there is’ – the total *pattern of relations*.
+‘All that is’, all is ‘one’. As we feel and observe the world, it is a ‘oneness’ of relations. The term used by [[Adi Da]], ‘avoiding relationship?’ refers to separating out from ‘all there is’ – the total *pattern of relations*.
 
 ###### **Place:**
 
@@ -322,7 +322,7 @@ In truth, there is no *place* – this is purely a way of speaking because, wher
 
 ###### **Point of View:**
 
-The presumed centre that would have a ‘point of view’ does not, in Truth, exist. Truth, *grace*, *reality* etc is not a ‘point of view’. We have therefore italicised *point of view* in the text to indicate where its use is only ‘so to speak’.
+The presumed centre that would have a ‘point of view’ does not, in [[Truth]], exist. [[Truth]], *grace*, *reality* etc is not a ‘point of view’. We have therefore italicised *point of view* in the text to indicate where its use is only ‘so to speak’.
 
 ###### **Power / Power for:**
 
@@ -330,7 +330,7 @@ Truly, the only power that should exist is *power for (or Divine Power)* not pow
 
 ###### **Prana:**
 
-Prana is a sanskrit word that means ‘life’.
+[[Prana]] is a sanskrit word that means ‘life’.
 
 ###### **Psyche:**
 
@@ -342,7 +342,7 @@ Prana is a sanskrit word that means ‘life’.
 
 ###### **Real / [[Reality]]:**
 
-That which is *real* is eternally unmodified. *Reality* is the immutable *God light* that is revealed only after we have sacrificed everything into this *God light* \- space, time, heart beat and so on. The word *reality* is used to describe that which is immutable and eternal, that which underlies the dream state. Recognising this is what we call *realisation*.
+That which is *real* is eternally unmodified. *[[Reality]]* is the immutable *God light* that is revealed only after we have sacrificed everything into this *God light* \- space, time, heart beat and so on. The word *reality* is used to describe that which is immutable and eternal, that which underlies the dream state. Recognising this is what we call *realisation*.
 
 ###### **Real Existence:**
 
@@ -367,11 +367,11 @@ Our relationship to each other, what we bring to each other is our *real food*�
 
 ###### **Reality of Existence:**
 
-The *reality of existence* is that we are fading away even as we reach for a cup of tea, we are as ghosts or as Adi Da says “everything has already died.”
+The *reality of existence* is that we are fading away even as we reach for a cup of tea, we are as ghosts or as [[Adi Da]] says “everything has already died.”
 
 **Realisers / God-Realisation / Realisation / Enlightenment:** 
 
-Anyone can be ‘enlightened’ by telling them how things are, such as: “*Happiness* is our prior condition”. To *realise* that as the Truth of us requires a vast transformation in *consciousness*. In *realisation*, or *enlightenment*, we ‘stand’ as Truth, as *happiness*, as love, without an atom of doubt. The *realiser* stands as the truth –  the truth and the *realiser* are not different therefore.
+Anyone can be ‘enlightened’ by telling them how things are, such as: “*Happiness* is our prior condition”. To *realise* that as the [[Truth]] of us requires a vast transformation in *consciousness*. In *realisation*, or *enlightenment*, we ‘stand’ as [[Truth]], as *happiness*, as love, without an atom of doubt. The *realiser* stands as the truth –  the truth and the *realiser* are not different therefore.
 
 ###### **[[Real Observation]]:**
 
@@ -386,7 +386,7 @@ That which is not our *real possibility* is drawing us to zero. All pursuits at 
 The breath lets us *know* that we can and must open ourselves to the reception of air, food and water: the things which sustain us. We can intensify this receptive process via the breath whereby we can open ourselves to receive more Divine *light* than the breathless shallow breathers. We can refuse food and water for some time (but not long) but we can not refuse the breath for any length of time at all. We must breathe and the breath must be full \- breathing to and from infinity, unmodified by desire (perfect *receptivity* \- at rest and not agitated).
 ###### **[[Recognition]]:**
 
-‘Seeing again’ or seeing ourselves acting as this ‘ridiculous person’, or “inclusive transforming cognition of experience and seeking” Adi Da Samraj.
+‘Seeing again’ or seeing ourselves acting as this ‘ridiculous person’, or “inclusive transforming cognition of experience and seeking” [[Adi Da|Adi Da Samraj]].
 
 ###### **[[Remembrance]]:**
 
@@ -413,7 +413,7 @@ For example: Things pertaining to [[Memory]] may appear in the environment of ou
 
 ###### **Serve / Service / Serving:**
 
-We appear here as *energy and feeling* and with apparent time on our hands. So to *serve* is to yield up our energy and time and grant these to *other* apparent beings in *service* to them. ‘Ego’ would love to claim all our time and energy for ourselves and not yield it up to anyone or anything else (even floors, walls etc).
+We appear here as *energy and feeling* and with apparent time on our hands. So to *serve* is to yield up our energy and time and grant these to *other* apparent beings in *service* to them. ‘[[Ego]]’ would love to claim all our time and energy for ourselves and not yield it up to anyone or anything else (even floors, walls etc).
 
 *Service* is fundamental, it is not a struggle. All *service* is simply moving in our loving. *Service* is devotion in action, a form of *Divine communion.*
 
@@ -443,7 +443,7 @@ The *mind* is our capacity to reflect things to ourselves. To have no reflection
 
 ###### **Understanding / Perfect Understanding:**
 
-To *understand* is the form of *reality* (see the *[[A0337|The Heart of Understanding]]* in Adi Da’s *[[The Knee Of Listening]]*). In *understanding*, we begin to create in the form and logic of *[[reality]]*. *(See, Know, Understand)*
+To *understand* is the form of *reality* (see the *[[A0337|The Heart of Understanding]]* in [[Adi Da]]’s *[[The Knee Of Listening]]*). In *understanding*, we begin to create in the form and logic of *[[reality]]*. *(See, Know, Understand)*
 
 ###### **Usual / Ordinary / Conventional / Conventional life:**
 
@@ -457,7 +457,7 @@ Just so, all kinds of rational notions are imposed on these figments. These are 
 
 ###### **Very Consciousness:**
 
-*Very Consciousness* is the very [[Reality]] that is God.
+*Very [[Consciousness]]* is the very [[Reality]] that is God.
 
 ###### **Will and Intention:** *(See Glossary: Functional Life)*
 

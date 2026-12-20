@@ -121,7 +121,7 @@ arrangement: "[[A0463]]"
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0007]] : SPDA Reina Orden Sagrada Guerreros Del Arcoíris
 - [[P0008]] : Simón Lamar
 - [[P0016]] : Chamán Abuelo Bolívar
@@ -141,7 +141,7 @@ arrangement: "[[A0463]]"
 ### 4. Maestros no visibles
 - [[P0001]] : Mariana Isabel Banchs Gil
 - [[P0009]] : SPDA Robert Detzler
-- [[P0011]] : Carl Jung
+- [[P0011]] : [[Carl Jung]]
 - [[P0013]] : René Adolphe Schwaller De Lubicz
 - [[P0014]] : Mikao Usui
 - [[P0015]] : Taita Mayor Querubín Queta
@@ -177,7 +177,7 @@ arrangement: "[[A0463]]"
 - [[P0372]] : Hercilia López
 - [[P0374]] : Prisca Dale
 - [[P0392]] : Frederick Matthias Alexander
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0498]] : Livia Drusila
 - [[P0500]] : Isabel I De Castilla
 - [[P0501]] : Rómulo Betancourt
@@ -192,6 +192,6 @@ arrangement: "[[A0463]]"
 - [[P0512]] : Dwight David Eisenhower
 - [[P0513]] : Joseph Hubertus Pilates
 - [[P0515]] : Winston Churchill
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0638]] : Maris Nieve Cedeño
 

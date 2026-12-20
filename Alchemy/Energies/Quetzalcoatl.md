@@ -1,6 +1,5 @@
 ---
 aliases:
-  - "#TagDelete"
 ---
 **
 
@@ -17,7 +16,7 @@ In the creation of this Alchymeic Energy, an esoteric vision appeared...
 
 The end of 2012, the evolutionary leap, saw the end of this period and the beginning of the Age Of Light. Hence, the timing now of the un-plugging and release of the weight of the karma. Thus the Quetzalcoatl Wand is the Alchymeic Energy given in response to un-plug this energetic and allow this new evolutionary possibility.
 
-This Alchymeic Energy is about the unplugging of the whole body-mind to make the vehicle available to the evolutionary possibility of this new Age of Light, (the vehicle has to be made available to allow A-cosmic Man). It is about the restoration and resurrection of Consciousness. It is about the release of the soul to the prior condition of Divine gnosis and allowing the transition of the primitive state of being, to the enlightened soul, or the enlightened man. It appears that we have been trapped in an endless cycle of lifetimes of suffering. This is end time, the beginning of Real Life. The Karma is done".
+This Alchymeic Energy is about the unplugging of the whole body-mind to make the vehicle available to the evolutionary possibility of this new Age of Light, (the vehicle has to be made available to allow A-cosmic Man). It is about the restoration and resurrection of [[Consciousness]]. It is about the release of the soul to the prior condition of Divine gnosis and allowing the transition of the primitive state of being, to the enlightened soul, or the enlightened man. It appears that we have been trapped in an endless cycle of lifetimes of suffering. This is end time, the beginning of Real Life. The [[Karma]] is done".
 
 ### The History Of Quetzalcoatl...
 
@@ -25,6 +24,6 @@ Quetzalcoatl traditionally represents a feathered serpent deity that has been wo
 
 If you're interested in reading more about the history of Quetzalcoatl and what it's specific cultural roots are, here is a recommended link.
 
-However, please bear in mind, that reading these descriptions is not a subsituite to your intuitive awakening of what the Alchymeic Energy is doing. It can help to give you a sense of the energetic that this Alchymeic Energy is addressing, but remember as always, that the Alchymie is about real feeling and awakening to our higher intuitive gnosis. Therefore, always make sure you allow yourself to 'feel' into the Energy, rather than analysing or cultivating a 'notion' of what the Energy is about (which is not 'feeling' but rather 'mind').
+However, please bear in mind, that reading these descriptions is not a subsituite to your intuitive awakening of what the Alchymeic Energy is doing. It can help to give you a sense of the energetic that this Alchymeic Energy is addressing, but remember as always, that the [[Alchymie]] is about real feeling and awakening to our higher intuitive gnosis. Therefore, always make sure you allow yourself to 'feel' into the Energy, rather than analysing or cultivating a 'notion' of what the Energy is about (which is not 'feeling' but rather 'mind').
 
 **

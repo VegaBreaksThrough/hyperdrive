@@ -1,33 +1,313 @@
 @use "./base.scss";
 
-// Mobile-first ergonomics & tactile adjustments
+// HyperDrive — design v8 (inspirations: Co-Star, Frequency Breathwork, Raycast).
+// One strong thing: every page opens on a dark window lit by a pure white light
+// rising from below. Everything else stays quiet: few colours, thin type, space.
+
+:root {
+  --hd-ui: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --hd-night: #07070a;
+  --hd-glass: rgba(255, 255, 255, 0.06);
+  --hd-glass-line: rgba(255, 255, 255, 0.12);
+  --hd-ring: rgba(255, 255, 255, 0.1);
+  --hd-radius: 28px;
+}
+:root[saved-theme="light"] {
+  --hd-glass: rgba(11, 11, 14, 0.035);
+  --hd-glass-line: rgba(11, 11, 14, 0.09);
+}
+
+// ---------- Two voices ----------
+// Serif only where the reader stays: the note itself (title, text, previews of notes).
+// Sans everywhere the reader scans: navigation, search, lists, meta.
+.search, .search *, .search-layout .result-card .card-title, .search-layout .result-card .card-description,
+.toc, .toc *, .backlinks, .backlinks *, .graph h3, .tags, .tags *, .breadcrumb-container *, .page-title, .page-title *,
+.content-meta, .hd-footer, .hd-footer * {
+  font-family: var(--hd-ui);
+}
+.search .preview-container article, .search .preview-container article * { font-family: var(--bodyFont); }
+.search .preview-container article h1, .search .preview-container article h2, .search .preview-container article h3 { font-family: var(--headerFont); }
+.search-layout .result-card .card-title { font-weight: 500; font-size: 0.95rem; letter-spacing: 0; }
+.search-layout .result-card .card-description { font-size: 0.85rem; line-height: 1.45; color: var(--darkgray); }
+.search > .search-container > .search-space > input.search-bar { font-family: var(--hd-ui); font-size: 1.05rem; }
+
+// ---------- Base type ----------
+body {
+  font-feature-settings: "kern", "liga", "onum";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+article {
+  font-size: 1.2rem;
+  line-height: 1.68;
+  max-width: 40rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 400;
+  letter-spacing: 0.005em;
+}
+article h2 { font-size: 2.1rem; line-height: 1.15; margin-top: 3rem; }
+article h3 { font-size: 1.6rem; line-height: 1.2; margin-top: 2.2rem; }
+article h4 { font-size: 1.3rem; }
+
+a.internal,
+article a.external {
+  background: none;
+  font-weight: 400;
+  color: var(--dark);
+  text-decoration: underline;
+  text-decoration-color: var(--lightgray);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  transition: text-decoration-color 0.2s ease;
+  &:hover { color: var(--dark); text-decoration-color: var(--tertiary); }
+}
+a.internal.broken { color: var(--gray); text-decoration-style: dotted; }
+
+hr { border: none; height: 1px; background: var(--lightgray); margin: 3rem 0; }
+
+blockquote {
+  border-left: 1px solid var(--gray);
+  margin-left: 0;
+  padding-left: 1.4rem;
+  font-style: italic;
+}
+
+// ---------- UI text (navigation, meta, small things) ----------
+.page-title,
+.breadcrumb-container,
+.explorer,
+.toc,
+.backlinks,
+.graph,
+.tags,
+.content-meta,
+.hd-footer,
+.search .search-button,
+.popover-hint .breadcrumb-container {
+  font-family: var(--hd-ui);
+}
+
+.page-title {
+  font-family: var(--hd-ui);
+  font-weight: 500;
+  font-size: 1rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  margin: 0.4rem 0 1.6rem;
+  a { color: var(--dark); background: none; }
+}
+
+// Glass bar: search, night/day, reader
+.left .flex-component {
+  padding: 4px;
+  border: 1px solid var(--hd-glass-line);
+  background: var(--hd-glass);
+  border-radius: 999px;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+.search .search-button {
+  background: transparent;
+  border: none;
+  border-radius: 999px;
+  height: 2.2rem;
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+.darkmode, .readermode { border-radius: 999px; width: 2.2rem; height: 2.2rem; }
+.darkmode svg, .readermode svg { fill: var(--gray); }
+
+.search > .search-container > .search-space {
+  border-radius: 20px;
+  border: 1px solid var(--hd-glass-line);
+  box-shadow: 0 40px 120px -20px rgba(0, 0, 0, 0.6);
+}
+
+// Explorer: one typeface, one size; folders only a little stronger than notes
+.explorer {
+  font-family: var(--hd-ui);
+  font-size: 0.9rem;
+  .folder-title, .folder-button, .folder-button span, li > a, .explorer-toggle, .title-button, h2, button {
+    font-family: var(--hd-ui);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    letter-spacing: 0;
+  }
+  .folder-title, .folder-button span { font-weight: 500; color: var(--dark); opacity: 1; }
+  li > a { font-weight: 400; color: var(--darkgray); opacity: 0.85; }
+  li > a:hover, li > a.active { opacity: 1; color: var(--dark); }
+  .folder-icon { color: var(--gray); }
+  .title-button h2, .explorer-toggle h2 { font-size: 0.8rem; font-weight: 500; color: var(--gray); }
+}
+
+// Right column titles in sentence case, small
+.right h3, .toc-header h3, .backlinks h3, .graph h3 {
+  font-family: var(--hd-ui);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--gray);
+  text-transform: none;
+}
+.toc ul li a, .backlinks ul li a { color: var(--darkgray); font-size: 0.86rem; }
+.toc ul li a.in-view { color: var(--dark); }
+
+.graph > .graph-outer {
+  border: 1px solid var(--lightgray);
+  border-radius: 20px;
+  background: radial-gradient(120% 80% at 50% 120%, rgba(255, 255, 255, 0.07), transparent 60%);
+}
+
+// Breadcrumbs: tiny, grey
+.breadcrumb-container {
+  font-size: 0.8rem;
+  margin: 0 0 1rem;
+  color: var(--gray);
+  .breadcrumb-element p { color: var(--gray); margin: 0 0.4rem; }
+  a { color: var(--gray); background: none; }
+  a:hover { color: var(--dark); }
+}
+
+// Tags: plain words
+.tags {
+  margin: 1.4rem 0 0;
+  .tag-link {
+    background: transparent;
+    border: 1px solid var(--lightgray);
+    border-radius: 999px;
+    padding: 0.15rem 0.7rem;
+    font-size: 0.78rem;
+    color: var(--darkgray);
+  }
+}
+
+// ---------- The window of light ----------
+.hd-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin: 0.4rem 0 0;
+  padding: clamp(5rem, 14vh, 9rem) clamp(1.5rem, 5vw, 4rem) clamp(7rem, 20vh, 12rem);
+  border-radius: var(--hd-radius);
+  background: var(--hd-night);
+  color: #f4f4f2;
+  text-align: center;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+.hd-hero__light {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(60% 34% at 50% 104%, #ffffff 0%, #ffffff 22%, rgba(255, 255, 255, 0.7) 38%, rgba(214, 222, 255, 0.28) 58%, transparent 78%),
+    radial-gradient(110% 70% at 50% 110%, rgba(120, 140, 255, 0.22), transparent 70%);
+  transform-origin: 50% 100%;
+  animation: hd-rise 1.6s cubic-bezier(0.2, 0.7, 0.1, 1) both;
+}
+.hd-rings {
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: 50%;
+  width: min(900px, 140%);
+  transform: translate(-50%, -46%);
+  fill: none;
+  stroke: var(--hd-ring);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  circle { vector-effect: non-scaling-stroke; }
+}
+.hd-hero__inner { position: relative; }
+.hd-hero__title.article-title {
+  margin: 0;
+  font-family: var(--headerFont);
+  font-weight: 300;
+  font-size: clamp(2.6rem, 5.4vw, 4.6rem);
+  line-height: 1.02;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-wrap: balance;
+}
+.hd-hero__aka {
+  margin: 1.2rem 0 0;
+  font-family: var(--bodyFont);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: rgba(244, 244, 242, 0.66);
+}
+.hd-hero--home {
+  padding-top: clamp(7rem, 22vh, 13rem);
+  padding-bottom: clamp(10rem, 28vh, 16rem);
+  .hd-hero__title.article-title { font-size: clamp(3rem, 7.5vw, 6.4rem); letter-spacing: 0.12em; }
+}
+
+@keyframes hd-rise {
+  from { opacity: 0; transform: scaleY(0.55); }
+  to { opacity: 1; transform: scaleY(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hd-hero__light { animation: none; }
+}
+
+// Popover previews: a quiet sheet
+.popover > .popover-inner {
+  border-radius: 20px;
+  border: 1px solid var(--hd-glass-line);
+  box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.55);
+  font-size: 0.95rem;
+}
+
+// Callouts: hairline, no fills
+.callout {
+  border-radius: 16px;
+  border: 1px solid var(--lightgray);
+  background: var(--highlight);
+}
+
+// ---------- Footer ----------
+.hd-footer {
+  margin: 6rem 0 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--lightgray);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+  .hd-footer__motto {
+    margin: 0;
+    font-family: var(--hd-ui);
+    font-weight: 500;
+    font-size: 0.75rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--dark);
+  }
+  .hd-footer__links { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.2rem; font-size: 0.8rem; }
+  a { color: var(--gray); background: none; }
+}
+
+// ---------- Mobile ----------
 @media (max-width: 800px) {
-  article {
-    font-size: 1.05rem;
-    line-height: 1.6;
-    padding: 0 0.5rem;
+  article { font-size: 1.08rem; line-height: 1.62; padding: 0 0.25rem; }
+  .hd-hero { border-radius: 22px; padding: 4rem 1.25rem 8rem; }
+  .hd-hero__light {
+    background:
+      radial-gradient(95% 42% at 50% 104%, #ffffff 0%, #ffffff 20%, rgba(255, 255, 255, 0.7) 38%, rgba(214, 222, 255, 0.28) 60%, transparent 80%),
+      radial-gradient(130% 80% at 50% 110%, rgba(120, 140, 255, 0.22), transparent 70%);
   }
-
-  // Enlarge mobile touch targets
-  button, a {
-    min-height: 38px;
-    display: inline-flex;
-    align-items: center;
-  }
-
-  // Smooth mobile scrolling
-  html {
-    scroll-behavior: smooth;
-    -webkit-tap-highlight-color: transparent;
-  }
-
-  // Explorer drawer mobile
-  .explorer {
-    font-size: 0.95rem;
-  }
-
-  // Search input mobile
-  #search-bar {
-    font-size: 16px !important; // Prevent iOS zoom on focus
-  }
+  .left { min-width: 0; }
+  .page-title { font-size: 0.9rem; letter-spacing: 0.26em; margin: 0; }
+  .left .flex-component { backdrop-filter: none; -webkit-backdrop-filter: none; padding: 2px; flex: 0 1 auto; min-width: 0; }
+  .search .search-button { width: 2.2rem; padding: 0; justify-content: center; }
+  .search .search-button p { display: none; }
+  .hd-hero__title.article-title { font-size: clamp(1.9rem, 9vw, 2.6rem); letter-spacing: 0.06em; }
+  .hd-hero--home .hd-hero__title.article-title { font-size: clamp(2.2rem, 11vw, 3rem); }
+  .explorer { font-size: 0.95rem; }
+  #search-bar { font-size: 16px !important; } // prevents iOS zoom on focus
+  html { -webkit-tap-highlight-color: transparent; }
 }

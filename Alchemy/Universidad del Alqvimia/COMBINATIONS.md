@@ -8,12 +8,12 @@ Mcombination: It always include Combination 1, Combination 2, Combination 3, Com
   
 
 ## Combination 1
-Energies assigned to Her Divine Presence Avatar Queen Of The Sacred Order Rainbow Warriors that include: Archangel, Angelic Realm, Integrity Energy, Astrology Energy, Mejunje Her Divine Presence Avatar Queen Of The Sacred Order Rainbow Warriors, My Recovery, and all the Energies that are added according to the practice to be carried out.
+Energies assigned to Her Divine Presence Avatar Queen Of The [[Rainbow Warrior|Sacred Order Rainbow Warriors]] that include: Archangel, Angelic Realm, Integrity Energy, Astrology Energy, Mejunje Her Divine Presence Avatar Queen Of The [[Rainbow Warrior|Sacred Order Rainbow Warriors]], My Recovery, and all the Energies that are added according to the practice to be carried out.
 
   
 
 ## Combination 2
-Energies assigned to Her Divine Presence Avatar Princess Of The Sacred Order Rainbow Warriors that include: Archangel, Angelic Realm, Integrity Energy, Astrology Energy, Mejunje Her Divine Presence Avatar Princess Of The Sacred Order Rainbow Warriors, My Recovery, and all the Energies that are added according to the practice to be carried out.
+Energies assigned to Her Divine Presence Avatar Princess Of The [[Rainbow Warrior|Sacred Order Rainbow Warriors]] that include: Archangel, Angelic Realm, Integrity Energy, Astrology Energy, Mejunje Her Divine Presence Avatar Princess Of The [[Rainbow Warrior|Sacred Order Rainbow Warriors]], My Recovery, and all the Energies that are added according to the practice to be carried out.
 
   
 
@@ -38,7 +38,7 @@ Energies assigned to Her Divine Presence Avatar Leela O’Heart, that include: A
   
 
 ## Combination 7
-Energies assigned to Mother Earth: Archangel, Angelic Realm, Integrity Energy, Astrology Energy, Personal Mejunje, My Recovery and all the Energies that are added according to the practice to be carried out.
+Energies assigned to [[Mother Earth]]: Archangel, Angelic Realm, Integrity Energy, Astrology Energy, Personal Mejunje, My Recovery and all the Energies that are added according to the practice to be carried out.
 
   
 

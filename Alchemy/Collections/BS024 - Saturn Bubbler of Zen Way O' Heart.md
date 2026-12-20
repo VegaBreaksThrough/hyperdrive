@@ -8,11 +8,11 @@ Created: 2025-09-13
 
 [[P0004]] SPDA Jessa O'My Heart
 
-[[P0005]] SPDA Adi Da Samraj
+[[P0005]] SPDA [[Adi Da|Adi Da Samraj]]
 
 [[P0007]] SPDA Reina Orden Sagrada Guerreros Del Arcoíris
 
-[[P0011]] Carl Jung
+[[P0011]] [[Carl Jung]]
 
 [[P0013]] René Adolphe Schwaller De Lubicz
 
@@ -44,9 +44,9 @@ Created: 2025-09-13
 
 [[P0355]] Sanat Kumara
 
-[[P0425]] Aleister Crowley
+[[P0425]] [[Aleister Crowley]]
 
-[[P0631]] Allan Kardec
+[[P0631]] [[P0631|Allan Kardec]]
 
 ---
 Modified: `= dateformat(this.file.mtime, "yyyy-MM-dd HH:mm")`

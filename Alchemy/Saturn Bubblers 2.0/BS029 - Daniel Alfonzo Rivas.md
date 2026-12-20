@@ -66,13 +66,13 @@ arrangement: "[[A0463]]"
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0018]] : SPDA Gonzalo De Lara Rojas
 - [[P0030]] : Hermes Trismegisto
 - [[P0050]] : SPDA Sirius Aor
 - [[P0052]] : SPDA Parcifal Ojar
 - [[P0343]] : Leonardo Da Vinci
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0600]] : Michelangelo Buonarroti
 
 ### 4. Maestros no visibles
@@ -86,7 +86,7 @@ arrangement: "[[A0463]]"
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
 - [[P0580]] : John Coltrane
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0861]] : Chögyal Namkhai Norbu
 - [[P0862]] : Katsushika Hokusai
 - [[P0864]] : Howard Lovecraft

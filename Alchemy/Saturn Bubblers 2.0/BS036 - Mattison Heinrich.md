@@ -62,8 +62,8 @@ arrangement: "[[A0463]]"
 ### 3. Maestros visibles
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
-- [[P0005]] : SPDA Adi Da Samraj
-- [[P0011]] : Carl Jung
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
+- [[P0011]] : [[Carl Jung]]
 - [[P0014]] : Mikao Usui
 - [[P0025]] : SPDA Corazón O'Heart
 - [[P0355]] : Sanat Kumara
@@ -73,7 +73,7 @@ arrangement: "[[A0463]]"
 
 ### 4. Maestros no visibles
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0010]] : Rudolf Steiner
+- [[P0010]] : [[Rudolf Steiner]]
 - [[P0013]] : René Adolphe Schwaller De Lubicz
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0016]] : Chamán Abuelo Bolívar
@@ -85,9 +85,9 @@ arrangement: "[[A0463]]"
 - [[P0203]] : Donald J. Trump
 - [[P0347]] : Pablo Picasso
 - [[P0349]] : Serapis Bey
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0604]] : Fenix
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P1145]] : Claude Debussy
 - [[P1146]] : Robert Kelly Slater
 - [[P1148]] : Peter Alan Levine

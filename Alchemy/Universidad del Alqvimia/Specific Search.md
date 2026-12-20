@@ -2,7 +2,7 @@
 
 This search will help you find the root of some situation.
 
-• Do the following affirmation: I search, mark with the Rainbow Warriors' Logo and inoculate with the Rainbow Warriors' Vaccine to its last cause, root, reason, record, record, [[Memory]], trace, and consequence Everything that prevents, limits or dissipates Realizing the Complete, Perfect, and Eternal Clearing of Everything in (situation or Container).
+• Do the following affirmation: I search, mark with the [[Rainbow Warrior|Rainbow Warriors]]' Logo and inoculate with the [[Rainbow Warrior|Rainbow Warriors]]' Vaccine to its last cause, root, reason, record, record, [[Memory]], trace, and consequence Everything that prevents, limits or dissipates Realizing the Complete, Perfect, and Eternal Clearing of Everything in (situation or Container).
 
 • Do ƒknowledge(Everything that is marked).
 
@@ -13,17 +13,17 @@ This search will help you find the root of some situation.
 
 • Search for the darkness and remove it using the Clearing Method.  Use as a Container: Everything marked.
 
-• Once cleared, do Total Clearing (Everything marked).
+• Once cleared, do [[Total Clearing()|Total Clearing]] (Everything marked).
 
 • Repeat the command without intention.
 
 • Go back to your initial clearing or repeat commands, if you have any.
 
 *If the answer is “Yes”*
-• Do: Total Clearing (everything marked)
+• Do: [[Total Clearing()|Total Clearing]] (everything marked)
 
 • Repeat the command without intention.
 
 • Return to your initial clearing or repeat commands, if you have any.
 
-Universidad De La Alqvimia
+[[Universidad De La Alqvimia]]

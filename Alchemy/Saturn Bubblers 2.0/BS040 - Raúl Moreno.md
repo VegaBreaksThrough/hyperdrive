@@ -51,8 +51,8 @@ arrangement: "[[A0463]]"
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
-- [[P0011]] : Carl Jung
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
+- [[P0011]] : [[Carl Jung]]
 - [[P0078]] : Fiamma
 - [[P0128]] : Galeno Mérida
 - [[P1204]] : Itzel Alvarado Castrellón
@@ -68,6 +68,6 @@ arrangement: "[[A0463]]"
 - [[P0203]] : Donald J. Trump
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
-- [[P0631]] : Allan Kardec
+- [[P0425]] : [[Aleister Crowley]]
+- [[P0631]] : [[P0631|Allan Kardec]]
 

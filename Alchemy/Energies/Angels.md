@@ -6,18 +6,13 @@ aliases:
   - first seal
   - 1st seal
 tags:
-  - TagDelete/ƒ1
   - Lead
-  - TagDelete
-  - TagDelete
-  - TagDelete
-  - TagDelete
   - Index
 ---
 # 1st Seal
 
 **  
-1er sceau - Anges: Connection to Mother Earth / Healing Sexuality / Grounding
+1er sceau - Anges: Connection to [[Mother Earth]] / Healing Sexuality / Grounding
 
 "Lam"
 
@@ -51,9 +46,9 @@ The following Wands are listed below and they are self-explanatory by their name
 9. **Angel of Grief**
 10. **Angel of Guilt**
 11. **Angel of Humility**
-12. **Angel Melchizedek**
+12. **[[Angel Melchizedek]]**
 13. **Angel of Sorrow**
-14. **Angel of Sweet Surrender**
+14. **[[Angel Of Sweet Surrender|Angel of Sweet Surrender]]**
 15. **Angel “[[There's a Kind of hush in the Whole World]]”**
 16. **Angel of Doubt**
 17. **[[Angel of Light Adaptation]]**

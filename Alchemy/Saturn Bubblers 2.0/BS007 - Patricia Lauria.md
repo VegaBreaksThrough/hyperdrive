@@ -52,9 +52,9 @@ arrangement: "[[A0463]]"
 ### 3. Maestros visibles
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0006]] : OC
-- [[P0011]] : Carl Jung
+- [[P0011]] : [[Carl Jung]]
 - [[P0031]] : SPDA Simón Bolívar
 - [[P0179]] : Lionel Messi
 - [[P0239]] : Ignacio Contreras
@@ -69,6 +69,6 @@ arrangement: "[[A0463]]"
 - [[P0203]] : Donald J. Trump
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
-- [[P0631]] : Allan Kardec
+- [[P0425]] : [[Aleister Crowley]]
+- [[P0631]] : [[P0631|Allan Kardec]]
 

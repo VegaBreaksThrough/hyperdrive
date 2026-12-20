@@ -61,10 +61,10 @@ arrangement: "[[A0463]]"
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0007]] : SPDA Reina Orden Sagrada Guerreros Del Arcoíris
-- [[P0010]] : Rudolf Steiner
-- [[P0011]] : Carl Jung
+- [[P0010]] : [[Rudolf Steiner]]
+- [[P0011]] : [[Carl Jung]]
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0016]] : Chamán Abuelo Bolívar
 - [[P0018]] : SPDA Gonzalo De Lara Rojas
@@ -77,9 +77,9 @@ arrangement: "[[A0463]]"
 - [[P0203]] : Donald J. Trump
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0587]] : Peggy Phoenix Dubro
 - [[P0588]] : Mary Temple Grandin
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P1520]] : Abelardo De La Espriella
 

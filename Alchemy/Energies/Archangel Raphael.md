@@ -8,7 +8,7 @@ aliases:
 
 Is the Archangel of healing and good assistance to the sick.  His Consciousness can help us recognize the spiritual root of the problems that cause us illness, even if they have not manifested on the physical plane.
 
-According to Adi Da Samraj, the ego is the only true disease that exists.  Therefore, the Energy of this Archangel invites us to heal the aspects that prevent the manifestation of the complete and perfect health of the Self.
+According to [[Adi Da|Adi Da Samraj]], the ego is the only true disease that exists.  Therefore, the Energy of this Archangel invites us to heal the aspects that prevent the manifestation of the complete and perfect health of [[The Self|the Self]].
 
 Keywords: healing, vitality, knowledge.
 

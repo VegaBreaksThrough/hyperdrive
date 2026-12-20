@@ -63,7 +63,7 @@ arrangement: "[[A0463]]"
 ### 3. Maestros visibles
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0030]] : Hermes Trismegisto
 - [[P0052]] : SPDA Parcifal Ojar
 - [[P0203]] : Donald J. Trump
@@ -73,7 +73,7 @@ arrangement: "[[A0463]]"
 
 ### 4. Maestros no visibles
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0011]] : Carl Jung
+- [[P0011]] : [[Carl Jung]]
 - [[P0013]] : René Adolphe Schwaller De Lubicz
 - [[P0014]] : Mikao Usui
 - [[P0015]] : Taita Mayor Querubín Queta
@@ -85,9 +85,9 @@ arrangement: "[[A0463]]"
 - [[P0213]] : Saint Germain
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0585]] : Hieronymus Bosch
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P1193]] : Mila Villarino Lück
 - [[P1194]] : León Villarino Lück
 - [[P1198]] : Joaquín Villarino Lück

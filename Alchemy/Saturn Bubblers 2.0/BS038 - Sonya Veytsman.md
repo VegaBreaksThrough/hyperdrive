@@ -55,7 +55,7 @@ certificat: EC003543
 ### 3. Maestros visibles
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
-- [[P0011]] : Carl Jung
+- [[P0011]] : [[Carl Jung]]
 - [[P0030]] : Hermes Trismegisto
 - [[P0205]] : Elon Musk
 - [[P0350]] : Paracelso
@@ -66,7 +66,7 @@ certificat: EC003543
 
 ### 4. Maestros no visibles
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0009]] : SPDA Robert Detzler
 - [[P0013]] : René Adolphe Schwaller De Lubicz
 - [[P0015]] : Taita Mayor Querubín Queta
@@ -80,6 +80,6 @@ certificat: EC003543
 - [[P0213]] : Saint Germain
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
-- [[P0631]] : Allan Kardec
+- [[P0425]] : [[Aleister Crowley]]
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P1173]] : Staff Sheehan

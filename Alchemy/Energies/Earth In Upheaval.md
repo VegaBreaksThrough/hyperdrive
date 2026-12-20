@@ -10,4 +10,4 @@ This Energy is about the meeting between discrete energy forms. There is often c
 
 *Plate tectonics*
 
-*Peace on Earth*
+*[[Peace On Earth|Peace on Earth]]*

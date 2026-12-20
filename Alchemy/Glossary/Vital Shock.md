@@ -40,6 +40,6 @@ One who is dramatizing or living this state of vital shock is not truly alive, n
 
 Everyone wants to begin spiritual life as a search. They want to carry on spiritual life as an extension of the same thing they’ve always been doing. They want to be satisfied, they want to be emptied, they want to be free of this cramp. They want to be free of it. Me. But “me” is the center, the core of this contraction.
 
-[[Satsang]] is a paradox. Satsang is an offense to Narcissus, an offense to this contraction, not a satisfaction of it. Only a man who has become sensitive to his own failure can tolerate that offense.
+[[Satsang]] is a paradox. [[Satsang]] is an offense to Narcissus, an offense to this contraction, not a satisfaction of it. Only a man who has become sensitive to his own failure can tolerate that offense.
 
 Every moment there is this curvature being created. Why do you think there are thoughts all of the time? Why one thought after the next? Why doesn’t it come to an end? The light is curving compulsively. Why is there suffering all of the time? This activity is compulsive. It is not life. That’s not the “way it is.” There is compulsive activity, automatic activity, unnecessary activity. There is compulsive curvature, shaping, contraction of the radical force of existence."

@@ -8,9 +8,9 @@ Adi Da Samraj (1939–2008) was an influential spiritual teacher and founder of 
 
 ### **1. The Realization of the True Self**
 
-- **The Self**:
+- **[[The Self]]**:
   - Adi Da Samraj emphasized that the True Self is not a personal ego or individual identity but rather the inherent, unbounded consciousness that transcends personal experience. He referred to this as the “Bright” or the “Divine Self.”
-  - Realization involves the direct experience of this True Self, which is understood to be the fundamental reality behind all phenomena.
+  - [[Realisation|Realization]] involves the direct experience of this True Self, which is understood to be the fundamental reality behind all phenomena.
 
 - **The Practice of the “A Way of Life”**:
   - His approach involves living a life oriented towards the recognition and realization of the Divine Self. This includes both formal practices and a way of being that aligns with divine consciousness.
@@ -25,7 +25,7 @@ Adi Da Samraj (1939–2008) was an influential spiritual teacher and founder of 
 
 ### **3. The Concept of “Radical Understanding”**
 
-- **Immediate Realization**:
+- **Immediate [[Realisation|Realization]]**:
   - Adi Da promoted the idea of “radical understanding,” which involves an immediate and direct realization of the Divine rather than a gradual spiritual development. This understanding is seen as a fundamental shift in perception rather than a progressive achievement.
 
 - **The “Radical” and “Non-Dual” Approach**:

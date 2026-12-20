@@ -1,4 +1,4 @@
-6e sceau - [[Dominions]]: Intuition / Inner Knowing / [[Mind's Eye]]
+6e sceau - [[Dominions]]: [[Intuition]] / Inner Knowing / [[Mind's Eye]]
 
 "Aom"
 
@@ -8,7 +8,7 @@ Exotérique: [[A0457]]
 
 Power: Ange de la Vérité
 
-Archangel Zadkiel
+[[Archangel Zadkiel]]
 
 Cabeza Luminosa
 
@@ -16,7 +16,7 @@ Aqua
 
 La glande endocrine qui y réside est la Pituitaire (hypophyse). Elle gère principalement le système endocrinien et nos émotions. Est associée aux rythmes et cycles de la [[A0457|lune]].
 
-Pituitaire: Selon Manly P. Hall, dans “The Angel Melchizedek and the Mysteries of Fire”, la pituitaire est la glande qui reçoit l'information de la Pinéale (épiphyse) qui rayonne (7e sceau, Exotérique->[[A0437|Sol]]), c'est donc la [[A0457|Lune]] qui reflète la lumière du [[A0437|soleil]].
+Pituitaire: Selon Manly P. Hall, dans “The [[Angel Melchizedek]] and the [[A0023|Mysteries]] of Fire”, la pituitaire est la glande qui reçoit l'information de la Pinéale (épiphyse) qui rayonne (7e sceau, Exotérique->[[A0437|Sol]]), c'est donc la [[A0457|Lune]] qui reflète la lumière du [[A0437|soleil]].
 
 C’est le sceau des disciple de l’Eau (par opposition aux disciples du Feu)
 

@@ -1,6 +1,6 @@
 [[Fire From The Heart Of Rotanev]], The Dolphin
 
-Forms a pair of stars that belong to the constellation of Delphini or Delfin that reflects the realization of the anthropocosmic being, that star system presents a brighter star that opposes a second less intense star, that shows that there is no possibility of a return to darkness after experiencing realization, where the being is in harmony with the whole.  This fire deals with the realization which is intimately linked with happiness, freedom and the truth of being.  
+[[Form|Forms]] a pair of stars that belong to the constellation of Delphini or Delfin that reflects the realization of the anthropocosmic being, that star system presents a brighter star that opposes a second less intense star, that shows that there is no possibility of a return to darkness after experiencing realization, where the being is in harmony with the whole.  This fire deals with the realization which is intimately linked with happiness, freedom and the truth of being.  
 Because it is known as the star of Caracas and therefore of Venezuela, it offers the opportunity to experience the freedom of this beautiful land where happiness and harmony reign in all its inhabitants thanks to the strength and integrity that is found within them, achieved by a deep transformation process through the fire of Alchemy.
 
 ---

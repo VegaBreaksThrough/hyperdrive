@@ -90,11 +90,11 @@
 |**Gardiner No.**|**Hieroglyph**|**Description**|**Details**|
 |C1|###### 𓁚|God with sun-disk and uraeus|Det. and Ideo. Rʿ “Re, sun-god”|
 |C2|###### 𓁜|God with falcon head and sun-disk holding ʿnḫ|Var. C1. Det. and Ideo. Rʿ “Re, sun-god”|
-|C3|###### 𓁟|God with ibis head|Det. or Ideo. ḏḥwty “Thoth”|
+|C3|###### 𓁟|God with ibis head|Det. or Ideo. ḏḥwty “[[Thoth]]”|
 |C4|###### 𓁠|God with ram head|Det. or Ideo. ẖnmw “Khnum”|
 |C5|###### 𓁡|God with ram head holding ʿnḫ|Use as C4.|
 |C6|###### 𓁢|God with jackal head|Det. and Ideo. inpw “Anubis,” wp-w3wt “Wepwawet.”|
-|C7|###### 𓁣|God with Seth head|Det. and Ideo. Stḫ “Seth.”|
+|C7|###### 𓁣|God with [[Seth]] head|Det. and Ideo. Stḫ “[[Seth]].”|
 |C8|###### 𓁤|Min|Det. and Ideo. Mnw “Min.”|
 |C9|###### 𓁥|Goddess with horned sun-disk|Det. and Ideo.|
 |C10|###### 𓁦|God with feather|Det. and Ideo. M3ʿt “Maat”|
@@ -202,8 +202,8 @@
 |E17|###### 𓃥|Jackal|Det. or Ideo. in _s3b_ “jackal” and “dignitary.”|
 |E18|###### 𓃧|Jackal on standard R12|Det. or Ideo. in _Wp-w3wt_ “Opener of ways, Wepwawet.”|
 |E19|###### 𓃨|O.K. form of last|Use as E18|
-|E20|###### 𓃩|Seth animal|Det. or Ideo. in _stẖ_, _stš_ “Seth.” Det. in _ẖnnw_ “turmoil,” _sh3_ “confusion.”|
-|E21|###### 𓃫|Recumbent Seth animal|Det. in _nšni_ “storm, rage.”|
+|E20|###### 𓃩|Seth animal|Det. or Ideo. in _stẖ_, _stš_ “[[Seth]].” Det. in _ẖnnw_ “turmoil,” _sh3_ “confusion.”|
+|E21|###### 𓃫|Recumbent [[Seth]] animal|Det. in _nšni_ “storm, rage.”|
 |E22|###### 𓃬|Lion|Det. or Ideo. in _m3i_ “lion”|
 |E23|###### 𓃭|Recumbent Lion|Phon. _rw_. Det. or Ideo. in _rw_ “lion.”|
 |E24|###### 𓃮|Panther|Det. or Ideo. in _3by_ “panther, leopard.”|
@@ -308,7 +308,7 @@
 |G23|###### 𓅚|Lapwing|Det. and Ideo. in _rḫyt_ “commoners.”|
 |G24|###### 𓅛|Var. of G23|Use as G23.|
 |G25|###### 𓅜|Crested Ibis|Phono. _3ḫ_. In “spirit.”|
-|G26|###### 𓅝|Sacred ibis on standard|Det. in _ḏḥwty_ “Thoth.”|
+|G26|###### 𓅝|Sacred ibis on standard|Det. in _ḏḥwty_ “[[Thoth]].”|
 |G26a|###### 𓅞|Sacred ibis|Use as G26.|
 |G27|###### 𓅟|Flamingo|Phono. _dšr_. In _dšr_ “red,” “flamingo.”|
 |G28|###### 𓅠|Black ibis|Phono. _gm_. In _gmi_ “find.”|
@@ -663,8 +663,8 @@
 |S37|###### 𓋽|Fan|Det. or Ideo. in _ḫw_ “fan.”|
 |S38|###### 𓋾|Crook|Phono. _ḥq3_. In _ḥq3_ “rule,” _ḥq3t_ “scepter.”|
 |S39|###### 𓋿|Crook|Phono _ʿwt_. In _ʿwt_ “flock.”|
-|S40|###### 𓌀|Scepter with Seth animal|Phono. _w3s_. In _w3s_ “w3s-scepter.” Ideo. in _i3tt_ “milk, cream.”|
-|S41|###### 𓌁|Scepter with spiral shaft and Seth animal|Phono. _ḏʿm_. In _ḏʿm_ “fine gold.”|
+|S40|###### 𓌀|Scepter with [[Seth]] animal|Phono. _w3s_. In _w3s_ “w3s-scepter.” Ideo. in _i3tt_ “milk, cream.”|
+|S41|###### 𓌁|Scepter with spiral shaft and [[Seth]] animal|Phono. _ḏʿm_. In _ḏʿm_ “fine gold.”|
 |S42|###### 𓌂|Scepter|Phono. _sḫm_. In _sḫm_ “have power,” _sḫm_ “scepter.” Det. or Ideo. in _ḫrp_ “manage, at head.”|
 |S43|###### 𓌃|Staff|Phono. _md_. In _mdw_ “speak.”|
 |S44|###### 𓌄|Staff with flail|Det. or Ideo. in _3ms_ “staff.”|
@@ -845,7 +845,7 @@
 |---|---|---|---|
 |**Gardiner No.**|**Hieroglyph**|**Description**|**Details**|
 |X1|###### 𓏏|Small bread loaf|Phono. _t_. Ideo. in _t_ “bread.”|
-|X2|###### 𓏐|Tall bread loaf|Det. of bread. In _t_ “bread.” Ideo. in _dḥwty_ “Thoth.”|
+|X2|###### 𓏐|Tall bread loaf|Det. of bread. In _t_ “bread.” Ideo. in _dḥwty_ “[[Thoth]].”|
 |X3|###### 𓏑|Var. of X2|Use as X2|
 |X4|###### 𓏒|Bread roll|Det. in _sni_ “pass by,” _fq3_ “cake.”|
 |X5|###### 𓏕|Var. of X4|Det. in _ʿqw_ “provisions.”|

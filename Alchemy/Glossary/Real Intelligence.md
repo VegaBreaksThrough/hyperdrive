@@ -6,4 +6,4 @@ tags:
 
 ---
 
-"The demand of the Force of Real Intelligence is for a "growth' that is recognised in the obviousness of how 'anything actually is'. Real Intelligence, therefore, is 'awakening' from the 'dream within a dream' into the Light of Understanding, where Happiness is the Only discipline and the 'vision' of Only God awakens the Grace that is the Only Way."
+"The demand of the Force of Real Intelligence is for a "growth' that is recognised in the obviousness of how 'anything actually is'. Real Intelligence, therefore, is 'awakening' from the 'dream within a dream' into the Light of Understanding, where Happiness is the Only discipline and the 'vision' of Only God awakens the [[Grace]] that is the Only Way."

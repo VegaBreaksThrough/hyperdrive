@@ -78,13 +78,13 @@ OF THE UNIVERSITY OF ALCHEMY
 
 ### **INTRODUCTION: ALCHEMICAL DEATH**
 
-Introduce the participants to the process of Alchemical Death, The Great Work, and the Nine Seals.
+Introduce the participants to the process of Alchemical Death, [[Magnum Opus|The Great Work]], and the Nine Seals.
 
-Request the unrestricted support of the Nine Angelic Realms to place everything one wishes to transform into a suitcase.
+Request the unrestricted support of [[The Nine Angelic Realms|the Nine Angelic Realms]] to place everything one wishes to transform into a suitcase.
 
 [[Ancient R'lyeh]]
 
-Guide the participants along the path of [[Ancient R'lyeh]], where they will find a pile of wood prepared for them. They lie down, with their suitcase to one side, on this pile where they will deliver their body and densities to Mother Earth and allow the transformation of this matter through Fire.
+Guide the participants along the path of [[Ancient R'lyeh]], where they will find a pile of wood prepared for them. They lie down, with their suitcase to one side, on this pile where they will deliver their body and densities to [[Mother Earth]] and allow the transformation of this matter through Fire.
 
 [[The Crypt]]
 
@@ -160,7 +160,7 @@ Guide the participants along the path of [[Ancient R'lyeh]], where they will fin
 
 [[Tincture]]
 
-Total Clearing (Rainbow Warriors Set; Tincture of the First Seal)
+[[Total Clearing()|Total Clearing]] ([[Rainbow Warriors Set]]; Tincture of the First Seal)
 
 ---
 
@@ -230,7 +230,7 @@ Total Clearing (Rainbow Warriors Set; Tincture of the First Seal)
 
 [[Tincture]]
 
-Total Clearing (Rainbow Warriors Set; Tincture of the Second Seal)
+[[Total Clearing()|Total Clearing]] ([[Rainbow Warriors Set]]; Tincture of the Second Seal)
 
 ---
 
@@ -302,7 +302,7 @@ Total Clearing (Rainbow Warriors Set; Tincture of the Second Seal)
 
 [[Tincture]]
 
-Total Clearing (Rainbow Warriors Set; Tincture of the Third Seal)
+[[Total Clearing()|Total Clearing]] ([[Rainbow Warriors Set]]; Tincture of the Third Seal)
 
 ---
 
@@ -370,7 +370,7 @@ Total Clearing (Rainbow Warriors Set; Tincture of the Third Seal)
 
 [[Tincture]]
 
-Total Clearing (Rainbow Warriors Set; Tincture of the Fourth Seal)
+[[Total Clearing()|Total Clearing]] ([[Rainbow Warriors Set]]; Tincture of the [[Virtues|Fourth Seal]])
 
 ---
 
@@ -438,7 +438,7 @@ Total Clearing (Rainbow Warriors Set; Tincture of the Fourth Seal)
 
 [[Tincture]]
 
-Total Clearing (Rainbow Warriors Set; Tincture of the Fifth Seal)
+[[Total Clearing()|Total Clearing]] ([[Rainbow Warriors Set]]; Tincture of the Fifth Seal)
 
 ---
 
@@ -474,7 +474,7 @@ Total Clearing (Rainbow Warriors Set; Tincture of the Fifth Seal)
 
 [[A0461|Fire From the Heart of Jupiter]]
 
-[[Blue Series]]
+[[A0454|Blue Series]]
 
 [[A0454|Blue Series]]
 
@@ -506,7 +506,7 @@ Total Clearing (Rainbow Warriors Set; Tincture of the Fifth Seal)
 
 [[Tincture]]
 
-Total Clearing (Rainbow Warriors Set; Tincture of the Sixth Seal)
+[[Total Clearing()|Total Clearing]] ([[Rainbow Warriors Set]]; Tincture of the Sixth Seal)
 
 ---
 
@@ -580,7 +580,7 @@ Total Clearing (Rainbow Warriors Set; Tincture of the Sixth Seal)
 
 [[Tincture]]
 
-Total Clearing (Rainbow Warriors Set; Tincture of the Seventh Seal)
+[[Total Clearing()|Total Clearing]] ([[Rainbow Warriors Set]]; Tincture of the Seventh Seal)
 
 ---
 
@@ -654,7 +654,7 @@ Total Clearing (Rainbow Warriors Set; Tincture of the Seventh Seal)
 
 [[Tincture]]
 
-Total Clearing (Rainbow Warriors Set; Tincture of the Eighth Seal)
+[[Total Clearing()|Total Clearing]] ([[Rainbow Warriors Set]]; Tincture of the Eighth Seal)
 
 ---
 
@@ -730,7 +730,7 @@ Total Clearing (Rainbow Warriors Set; Tincture of the Eighth Seal)
 
 [[Angel of Realization]]
 
-Total Clearing (Practice Set, Rainbow Warriors Set; C07, P0020, P0021, P0079, P0034, A0450, Master of Natural Essences, Aromatic Master, Alqvinergies)
+[[Total Clearing()|Total Clearing]] ([[Practice Set]], [[Rainbow Warriors Set]]; C07, P0020, P0021, P0079, P0034, A0450, Master of Natural Essences, Aromatic Master, Alqvinergies)
 
 #### **Ninth Seal Clearing**
 
@@ -740,7 +740,7 @@ Total Clearing (Practice Set, Rainbow Warriors Set; C07, P0020, P0021, P0079, P0
 
 [[Tincture]]
 
-Total Clearing (Rainbow Warriors Set; Tincture of the Ninth Seal)
+[[Total Clearing()|Total Clearing]] ([[Rainbow Warriors Set]]; Tincture of the Ninth Seal)
 
 ---
 
@@ -810,7 +810,7 @@ Total Clearing (Rainbow Warriors Set; Tincture of the Ninth Seal)
 
 [[Beyond The Realms Never Before Dreamed]]
 
-Total Clearing (Rainbow Warriors Set; All the Energies of a Practice of the Nine Seals of the Athenor of the University of Alchemy)
+[[Total Clearing()|Total Clearing]] ([[Rainbow Warriors Set]]; All the Energies of a Practice of the Nine Seals of the Athenor of the University of Alchemy)
 
 ---
 Modified: `= dateformat(this.file.mtime, "yyyy-MM-dd HH:mm")`

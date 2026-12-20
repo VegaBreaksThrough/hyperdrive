@@ -1,7 +1,3 @@
----
-share_link: https://share.note.sx/g2s36yew#eadPdEALnzHk12/yfmeMNP60OCNUxg0j9HiTO44gC4g
-share_updated: 2025-01-09T21:00:47-05:00
----
 ![[Pasted image 20241221110811.png]]
 
 This *Bubbler* is named on the basis of the Zoroastrian religion that used black and white pieces on a chessboard to create configurations. These configurations, based upon what they saw represented in nature, would produce symbols, to bring balance between the dark and the light. It was about the relationship and the interaction between good and evil.
@@ -18,9 +14,9 @@ It was felt to produce a *Bubbler* that would begin to overwhelm the darkness of
 
 Its intention holds the prayer for greater *Unity of Heart Awakening*, a current of equanimity and balance to touch the land, to bring *Divine Heart* to those who may be holding power and to be released as nations of the stress that has divided humanity. 
 
-One of the intentions is that this *Bubbler* will hold the current of the Hermetic Art eternally, not only through the earth plane, but the universe itself. Bringing the living Heart, alive, to be felt and known and held as a sacred Alchymie - for all time.
+One of the intentions is that this *Bubbler* will hold the current of the Hermetic Art eternally, not only through the earth plane, but the universe itself. Bringing the living Heart, alive, to be felt and known and held as a sacred [[Alchymie]] - for all time.
 
-To allow the Divine to be felt alive as the present moment, where all history does not exist – where there is only this present arising and the illusion of separation dissolves, *As Above, So Below*.
+To allow the Divine to be felt alive as the present moment, where all history does not exist – where there is only this present arising and the illusion of separation dissolves, *[[As Above, So Below]]*.
 
 It is a profoundly spiritual, prayerful, Unity Consciousness that this Bubbler holds within its intention.
 
@@ -30,7 +26,7 @@ Ultimately negativity will be washed away.
 
 # The Spheres on the Zoroastrian Bubbler
 
-These individual energies (fractions of the unity) that appear on each individual sphere are fractions that are at last Realised as the Absolute Unity that is the _Zoroastrian Bubbler_. The Unity that is the Zoroastrian Bubbler comes together with the final top Sphere, “The Next Voice You Hear”.
+These individual energies (fractions of the unity) that appear on each individual sphere are fractions that are at last [[Realisation|Realised]] as the Absolute Unity that is the _Zoroastrian Bubbler_. The Unity that is the Zoroastrian Bubbler comes together with the final top Sphere, “[[The Next Voice You Hear]]”.
 
 ![[Screenshot 2024-12-21 at 11.32.10 AM.png]]
 The _Zoroastrian Bubbler_ is headed on the path of infinite return, dragging everything with it.
@@ -175,7 +171,7 @@ human error in the recording of all sacred matters.
 
 Vision: The Transcendental Sun appears in the vision, the Holy Spirit initiates the form and brings it to life. The right
 
-side of the Heart brings volume to ‘mental’ life. That Intelligence is the volume of life itself. Adi Da says it initiates
+side of the Heart brings volume to ‘mental’ life. That Intelligence is the volume of life itself. [[Adi Da]] says it initiates
 
 at around the age of two, subtle to gross.
 
@@ -228,11 +224,11 @@ The Conscious male presence is required to stand forward.
 
 This Energy moves to awaken in men some feeling for what is ‘manly’ and what is not ‘manly’, activating their
 
-Real destiny, which is living as a Consciously creative being serving as this Consciousness and creating Relationship
+Real destiny, which is living as a Consciously creative being serving as this [[Consciousness]] and creating Relationship
 
 wherein God is sufficient.
 
-Vision: The felt current was moving to ground and incarnate and allow the ‘Upper Coil’ to penetrate the earth plane
+Vision: The felt current was moving to ground and incarnate and allow the ‘[[Upper And Lower Coil|Upper Coil]]’ to penetrate the earth plane
 
 in _feeling_. Incarnation of the whole body, enlightenment of the whole body, which includes the head submitted to the
 
@@ -364,7 +360,7 @@ account, uncompromising.
 
 **RR Arranging 214 – RR [[A0214|Clairsentience]]**
 
-Clairsentience and claircognisance is ‘knowing beyond the present conventional configuration.’
+[[A0214|Clairsentience]] and claircognisance is ‘knowing beyond the present conventional configuration.’
 
 As an Arranging, this is an enlightening current, even the brain felt lighter and there is simply a knowing - and you
 
@@ -408,7 +404,7 @@ fire and initiates the Alchymeic process through the form. This Energy relates t
 
 ## 13.White Sphere
 
-**RR Arranging 9 – RR The Akashic Record**
+**RR Arranging 9 – RR [[A0009|The Akashic Record]]**
 
 The vision and place given could be described as The Hall of Scrolls; an infinite space appearing as a library of
 
@@ -424,7 +420,7 @@ As an Arranging, the felt current intensifies and this Energy allows attention t
 
 Vision: A Fractaliser appeared over the body. The body appeared dead, as though exhausted after psychic attack
 
-- Miranda Rays coming directly at the body over a period had exhausted the forms capacity to continue to live. In
+- [[Miranda Ray|Miranda Rays]] coming directly at the body over a period had exhausted the forms capacity to continue to live. In
 
 receiving the Energy it entered the form and the Fractaliser appeared. The structure of the Fractalised Energetics
 
@@ -436,9 +432,9 @@ the Fractaliser everything appeared red as though the angular attacking rays bec
 
 of furnace of empowerment. The fire was enlivening, the body was resurrected, the negativity was transmuted
 
-and used as a force of Light - it became useable power. Thus creative control was gained in such an Alchymie. The
+and used as a force of Light - it became useable power. Thus creative control was gained in such an [[Alchymie]]. The
 
-word Salamander refers to fire dragon. This Energy of the Hermetic Salamander is here to help us in a world that is
+word Salamander refers to fire dragon. This Energy of the [[A0027|Hermetic Salamander]] is here to help us in a world that is
 
 growing in the mounting violence.
 
@@ -454,7 +450,7 @@ _Soulfire_ is the original scission- the point of creation where the Divine Ligh
 
 that begins to multiply: one becoming two, igniting the Genesis of Creation, igniting the fire of transformation_._
 
-At this point of creation, the blueprint for the fulfilment of the Mystery of the human possibility is immanent.
+At this point of creation, the blueprint for the fulfilment of the [[A0023|Mystery]] of the human possibility is immanent.
 
 _Soulfire_ is the flame igniting all Genesis, it has been seen to bring the intensity and transformation required.
 
@@ -480,7 +476,7 @@ Action of **Ø** + 1 (Concentration) - geometrical representation - all energy c
 
 **RR Arranging 146 – RR [[A0146|The Royal Pharaonic Throne]]**
 
-The Royal Pharonic Throne (The Throne of the World).
+The Royal Pharonic Throne ([[A0146|The Throne of the World]]).
 
 Vision: Fractaliser of Divine Radiance appears. Throne appears as a doorway of Light entering the world, the apex as
 
@@ -488,7 +484,7 @@ the Crown - “A point of Light meets a defining touch.”
 
 **RR Arranging 171 – RR [[A0171|Osirian Seed]]**
 
-Osirian Seed - Seminal - crude but capable of growth - seed from which something can be given (Osirian Seed gives
+[[A0171|Osirian Seed]] - Seminal - crude but capable of growth - seed from which something can be given ([[A0171|Osirian Seed]] gives
 
 rise to Christianity). Revealed a formula - in Readiness, actualising process, what is Revealed, embryo of Cosmic man,
 
@@ -522,7 +518,7 @@ Vision: Lower coil, opening navel, legs. Tunnel of Light below.
 
 ## 17. White Sphere
 
-**RR Arranging 142 – RR [[A0142|The First Scission]] (Polarisation of Energy)**
+**RR Arranging 142 – RR [[A0142|The First Scission]] ([[A0142|Polarisation of Energy]])**
 
 Absolute Unity - there exists no polarisation in one becoming two.
 
@@ -614,7 +610,7 @@ _I have concealed for a future world_
 
 _that may seek our sacred wisdom.”_
 
-_(The Emerald Tablet)_
+_([[A0407|The Emerald Tablet]])_
 
 ## 19.White Sphere
 
@@ -640,7 +636,7 @@ Burn for the Eternal Light, vigilance.
 
 Twin flames: Cold /Hot, Male /Female, White /Red.
 
-There is an Eternal Space that can be participated in (the present moment) - Resurrection of Amrita Nadi, the form
+There is an Eternal Space that can be participated in (the present moment) - Resurrection of [[Amrita Nadi]], the form
 
 fit for the Eternal Domain.
 
@@ -648,9 +644,9 @@ Effect: Allowing that space to be known, abiding as identification with Eternal 
 
 trivial).
 
-**RR Arranging 157 - RR The Solid Cosmic Heart**
+**RR Arranging 157 - RR [[A0157|The Solid Cosmic Heart]]**
 
-_The Solid Cosmic Heart_ is the Octahedron, is the seed of Mineral Life.
+_The Solid Cosmic Heart_ is the [[Octahedron]], is the seed of Mineral Life.
 
 Effect: Makes feeling of current of Love a possibility. Vibratory current - horizontally.
 
@@ -691,7 +687,7 @@ that sits at the base centre of the nose. The central column of the brain was pi
 
 spiritualising the lower coil (that which is below this point) and grounding this current.
 
-Lower Coil – begins at below the Root of the Nose
+[[Upper And Lower Coil|Lower Coil]] – begins at below the Root of the Nose
 
 Seat of Consciousness – Root of the Nose (upper coil)
 

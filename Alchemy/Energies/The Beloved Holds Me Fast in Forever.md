@@ -29,7 +29,7 @@ To the core of its
 Dreaming, awakening bolt upright, Dazed and unknowing.
 
 When I come riding in a crash up the waiting shore 
-The Beloved will rush and hold me fast, forever 
+[[The Beloved]] will rush and hold me fast, forever 
 Beyond any reach,
 
 In the Eternity of His fierce embrace.

@@ -13,4 +13,4 @@ The ‘Path’… an elusive search by the intrepid seeker is filled with pitfal
 
 The ‘Path’... an elusive search for the intrepid seeker filled with pitfalls and dead-ends, karmic fascination and binding illusions. This can leave one deluded or lost in mantras and tradition...
 
-The ‘Truth’... an enigmatic prize obscured with dust from ages past eludes the present moment break the cycle and ‘Awaken’ live in the present, Feeling connection with the Infinite Divine.
+The ‘[[Truth]]’... an enigmatic prize obscured with dust from ages past eludes the present moment break the cycle and ‘Awaken’ live in the present, Feeling connection with the Infinite Divine.

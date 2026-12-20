@@ -1,4 +1,4 @@
-This Energy relates to reactions and dramatisation and at times treating our sensitivities like pets, hence Fussin' Some. The reminder with this Vial is to become greater than reaction. Our reaction to the 'Life Process' and our poor relationship to the 'Life Force' signifies a need for change.
+This Energy relates to reactions and dramatisation and at times treating our sensitivities like pets, hence Fussin' Some. The reminder with this Vial is to become greater than reaction. Our reaction to the 'Life Process' and our poor relationship to the '[[Life Force]]' signifies a need for change.
 
 This Vial can also be a useful reminder for a person who is self-obsessed and therefore defining themselves more as a reactive process.
 

@@ -29,7 +29,8 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: jackyzha0/quartz
-          ref: v4
+          # Pinned to the Quartz commit the HyperDrive theme was built and tested on (2026-12-10).
+          ref: d25a6eabf96751ffca56f8a8139272def7a65041
           path: quartz
 
       - name: Setup Node
@@ -46,11 +47,13 @@ jobs:
           [ -f ../notes/quartz.config.ts ] && cp ../notes/quartz.config.ts quartz.config.ts
           [ -f ../notes/quartz.layout.ts ] && cp ../notes/quartz.layout.ts quartz.layout.ts
           [ -f ../notes/custom.scss ] && cp ../notes/custom.scss quartz/styles/custom.scss
-          
+          # HyperDrive's own components (window of light, footer)
+          [ -d ../notes/quartz-theme/hd ] && mkdir -p quartz/components/hd && cp ../notes/quartz-theme/hd/*.tsx quartz/components/hd/
+
           # Clean and populate content
           rm -rf content/*
           cp -r ../notes/* content/
-          rm -rf content/quartz content/notes content/.git content/.github content/quartz.config.ts content/quartz.layout.ts content/custom.scss
+          rm -rf content/quartz content/notes content/.git content/.github content/quartz.config.ts content/quartz.layout.ts content/custom.scss content/quartz-theme
           
           # Build with expanded memory for large vault
           NODE_OPTIONS="--max-old-space-size=8192" npx quartz build

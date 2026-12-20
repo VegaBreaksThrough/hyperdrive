@@ -11,4 +11,4 @@ Limpiar,  sanar  y  liberar  el  tema  y  reto  de  control  y  poder:  [[A0437]
 
 Apoyar  las  intenciones  de  la  función:  [[A0031]],  [[Angel Of Guilt]], [[The Statue Of Liberty Mythos]],  [[Power Spider]],  [[A0449]],  Mago  de  la  Universidad  de  la  Alqvimia,  Mejunje Patty,  Mejunje Banchs  Gil, Mejunje Banchs Roncayolo, Mejunje Su Presencia Divina Avatar Palisade  Vital  Movement  Mon  Dieu.
 
-fpalisade() fpalisade (c1,c2, .,cn) = Limpieza  Total (c1,c2, .,cn,  mi  Ser  Volumétrico,  Palisade  Vital Movement Mon Dieu, Lista, Familia, Conjunto Guerreros del Arcoíris, Madre Tierra; Mpalisade) Palisade Vital Movement Mon Dieu 29.07.2020
+ƒpalisade() ƒpalisade (c1,c2, .,cn) = Limpieza  Total (c1,c2, .,cn,  mi  Ser  Volumétrico,  Palisade  Vital Movement Mon Dieu, Lista, Familia, Conjunto Guerreros del Arcoíris, Madre Tierra; Mpalisade) Palisade Vital Movement Mon Dieu 29.07.2020

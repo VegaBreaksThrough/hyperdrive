@@ -1,6 +1,4 @@
 ---
-tags:
-  - TagDelete
 Astrology: "[[Scorpio]]"
 Biddy Tarot: https://biddytarot.com/tarot-card-meanings/major-arcana/death/
 ---

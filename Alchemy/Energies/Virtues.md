@@ -11,15 +11,15 @@ aliases:
 
 "Yam"
 
-Viens au Coeur - Come To The Heart
+Viens au Coeur - [[Come to the Heart|Come To The Heart]]
 
-Doux Foyer (Sweet Home)
+Doux Foyer ([[Sweet Home]])
 
 Ésotérique: exalté par [[A0437|Sol]]
 
-Archange Raphaël
+[[Archangel Raphael|Archange Raphaël]]
 
-Ange de la Justice
+[[Angel Of Justice|Ange de la Justice]]
 
 -Plexus Cardiaque
 

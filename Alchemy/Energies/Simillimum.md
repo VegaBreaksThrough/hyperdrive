@@ -1,4 +1,4 @@
-It is said that eccentric movement is the source of disease. The original impetus came from a Homeopathic remedy but has now been lifted to its highest, use this energy and get to the source of dis-ease quickly. This energy stops the wobbling energy that brings on dis-ease and allows people to be more receptive. Use before Radical Diagnosis.
+It is said that eccentric movement is the source of disease. The original impetus came from a Homeopathic remedy but has now been lifted to its highest, use this energy and get to the source of dis-ease quickly. This energy stops the wobbling energy that brings on dis-ease and allows people to be more receptive. Use before [[A0323|Radical Diagnosis]].
 
 ---
 

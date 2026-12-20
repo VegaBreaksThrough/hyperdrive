@@ -3,7 +3,7 @@ In the rain, we are held for a moment beyond much of the obligation of our world
 
 _The rain is an ending
 It closes the rhyme of our lives
-It gathers the beats down the choosing ways And within this enfolding Grace
+It gathers the beats down the choosing ways And within this enfolding [[Grace]]
 Weaves an end to the castles of hours. There in the falling, the other is dying Their hopeful days ended with solace.
 There in the joy of seasons ending This final harvest reaps
 The lonely trysting place
@@ -23,7 +23,7 @@ Soon we will belong to all the pain
 That comes to burst our narrow spaces.
 Soon all the elements of the moving being will end In the One of the knowing that comes.
 Now we belong to the ‘waking ache That leads to the pulse of our dying.
-We belong to this Grace and The call of its ‘waking.
+We belong to this [[Grace]] and The call of its ‘waking.
 It will never cease We belong to its singing
 Pray not let it cease
 For Eternal joy is nigh in its ending.

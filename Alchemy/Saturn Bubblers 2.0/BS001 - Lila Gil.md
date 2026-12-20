@@ -65,7 +65,7 @@ certificat: EC002632
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0012]] : Sigmund Freud
 - [[P0030]] : Hermes Trismegisto
 - [[P0213]] : Saint Germain
@@ -73,7 +73,7 @@ certificat: EC002632
 
 ### 4. Maestros no visibles
 - [[P0001]] : Mariana Isabel Banchs Gil
-- [[P0011]] : Carl Jung
+- [[P0011]] : [[Carl Jung]]
 - [[P0014]] : Mikao Usui
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0016]] : Chamán Abuelo Bolívar
@@ -86,7 +86,7 @@ certificat: EC002632
 - [[P0203]] : Donald J. Trump
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0513]] : Joseph Hubertus Pilates
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0681]] : Howard Sasportas

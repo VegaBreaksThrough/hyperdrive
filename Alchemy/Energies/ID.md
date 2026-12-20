@@ -18,7 +18,7 @@ Key Characteristics of the Id
 Example
 
 - An infant's demand for food or comfort, or the urge to grab another child's toy for immediate possession, are classic id behaviors, as they prioritize desire over consequences or social norms.
-Relation to Ego & Superego
+Relation to [[Ego]] & Superego
 
 - The [[Ego]] develops to manage the id's demands realistically, using reason. 
 

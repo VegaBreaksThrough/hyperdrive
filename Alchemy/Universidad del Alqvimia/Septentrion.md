@@ -56,7 +56,7 @@ The term _septentrion_ originates from Latin _septentriōnēs_, referring to “
 
 • In mythology and spirituality, the north often symbolizes constancy, truth, or higher wisdom, partly due to the North Star (Polaris) and the Big Dipper’s role in celestial navigation.
 
-2. **Mystery and Isolation**:
+2. **[[A0023|Mystery]] and Isolation**:
 
 • As a descriptor of the north, _septentrion_ can imply remoteness, wildness, or an untouched quality, often idealized or romanticized in artistic works.
 

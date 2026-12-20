@@ -66,8 +66,8 @@ certificat: EC017853
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
-- [[P0011]] : Carl Jung
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
+- [[P0011]] : [[Carl Jung]]
 - [[P0013]] : René Adolphe Schwaller De Lubicz
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0018]] : SPDA Gonzalo De Lara Rojas
@@ -87,12 +87,12 @@ certificat: EC017853
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
 - [[P0364]] : Lao Tsu
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0581]] : Hayao Miyazaki
 - [[P0582]] : Shigeru Miyamoto
 - [[P0583]] : Manly Palmer Hall
 - [[P0584]] : Ram Dass
 - [[P0585]] : Hieronymus Bosch
 - [[P0586]] : Drunvalo Melchizedek
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0791]] : Carlos Raúl Villanueva

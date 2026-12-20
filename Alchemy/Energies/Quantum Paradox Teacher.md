@@ -14,7 +14,7 @@ A _quantum paradox_ arises when predictions or interpretations of quantum mechan
     
     - _Problem:_ Light and matter behave as both particles and waves.
         
-    - _Implication:_ Reality cannot be fully understood through classical categories; nature is context-dependent.
+    - _Implication:_ [[Reality]] cannot be fully understood through classical categories; nature is context-dependent.
         
     
 2. **Double-Slit Experiment**
@@ -42,7 +42,7 @@ A _quantum paradox_ arises when predictions or interpretations of quantum mechan
     
     - _Problem:_ Experiments violate classical statistical limits.
         
-    - _Implication:_ Reality is non-local or lacks objective properties independent of measurement. Local hidden variables cannot explain quantum outcomes.
+    - _Implication:_ [[Reality]] is non-local or lacks objective properties independent of measurement. Local hidden variables cannot explain quantum outcomes.
         
     
 6. **Quantum Zeno Paradox**
@@ -63,7 +63,7 @@ A _quantum paradox_ arises when predictions or interpretations of quantum mechan
     
     - _Problem:_ Two particles interact in a way that leads to contradictory outcomes if both are treated classically.
         
-    - _Implication:_ Reality may not be consistently describable without contradictions unless quantum logic is accepted.
+    - _Implication:_ [[Reality]] may not be consistently describable without contradictions unless quantum logic is accepted.
         
     
 9. **Elitzur–Vaidman Bomb Tester**

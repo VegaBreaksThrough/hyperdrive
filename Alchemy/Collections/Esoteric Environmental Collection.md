@@ -58,7 +58,7 @@ Holds the Essences of Nourishment. Verdant is green, like Chlorophyll in plants,
 
   
 
-Energetically this Vial is to do with all phenomena that can be observed about the sun; sun spots, sun gases, sun forces, solar rotation etc. The Alchymie of using these, an energetic resource, is held within the intention of this Disc. Energetically lifting the effects of the Sun, it’s gravity, the rotation, and how it is the major influence to life on earth are all aspects of this energy.
+Energetically this Vial is to do with all phenomena that can be observed about the sun; sun spots, sun gases, sun forces, solar rotation etc. The [[Alchymie]] of using these, an energetic resource, is held within the intention of this Disc. Energetically lifting the effects of the Sun, it’s gravity, the rotation, and how it is the major influence to life on earth are all aspects of this energy.
 
   
 
@@ -82,7 +82,7 @@ The rain brings a blessing of coolness, relief and nourishment as it cleanses th
 
   
 
-Earth Works
+[[Earth Works]]
 
   
 

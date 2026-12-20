@@ -30,9 +30,9 @@ Power. See free from temporal bondage. What is always is and
 
 always was, tells you that the Universe is eternal and is a unity,  
 
-and that there is only Consciousness. 
+and that there is only [[Consciousness]]. 
 
-Pouring of Fire – vital Energy, moving energy. Hermetic Science splitting the atom of Consciousness. 
+Pouring of Fire – vital Energy, moving energy. Hermetic Science splitting the atom of [[Consciousness]]. 
 
 **Radiant Realm (RR. 5.3) Genesis Within Regeneration** 
 
@@ -56,9 +56,9 @@ This Energy took me to them, several fires burning, smells, all done in the Dark
 
 Dark, Dark, far away from sunlight, all great things grow in the dark (embryos). Fires \= Athenors. Fires have  to be kept going for years, for ever (that these books arrive \= fires are still burning). Starts the fire within us, makes us the athenor – clay pot burning 
 
-**Radiant Realm (RR. 5.5) Osirian Seed** 
+**Radiant Realm (RR. 5.5) [[A0171|Osirian Seed]]** 
 
-Seminal – crude but capable of growth \- seed from which something can be given (Osirian Seed gives rise to 
+Seminal – crude but capable of growth \- seed from which something can be given ([[A0171|Osirian Seed]] gives rise to 
 
 1   
 Christianity) 
@@ -71,11 +71,11 @@ Revealed a formula – in Readiness, actualizing process what is Revealed, embry
 
 Returns from whence it came – Horus taught to the Elite of the Palace, Osiris taught to the masses. 
 
-**Radiant Realm (RR. 5.6) Horian Philosophy** 
+**Radiant Realm (RR. 5.6) [[A0030|Horian Philosophy]]** 
 
-Sunlight breaking through clouds of Darkness. Universe is a projection of human Consciousness. Light  breaking through. 
+Sunlight breaking through clouds of Darkness. Universe is a projection of human [[Consciousness]]. Light  breaking through. 
 
-**Radiant Realm (RR. 5.7) Cosmic Genesis** 
+**Radiant Realm (RR. 5.7) [[A0172|Cosmic Genesis]]** 
 
 (anthropocosmos temple of Luxor – Universe of Man) 
 
@@ -87,7 +87,7 @@ In-formation: When asked to witness more specifically, Light shot from a Light P
 
 ![][image1]Hits and Refracts thus incarnates, creates corporeal. You can ask anything of this, holds all specifications. 
 
-**Radiant Realm (RR. 5.8) The Law of Genesis** 
+**Radiant Realm (RR. 5.8) The [[A0173|Law of Genesis]]** 
 
 Gives rise to the Architecture, that which makes manifest – can unmanifest. 
 
@@ -108,7 +108,7 @@ Presently will be, presently was, always will be
 (What is is, what was and what will always be, was and is Eternal, so beginning or end)
 
 2   
-**Radiant Realm (RR. 5.9) Symbolique** 
+**Radiant Realm (RR. 5.9) [[Symbolique]]** 
 
 Saw the Holy Spirit or Current of Energy.  
 
@@ -134,7 +134,7 @@ clinging to desperation, fear etc.
 
 Shadow existed as a complement of the Light – wouldn’t see  
 
-the Light without the Shadow. The point of Spirit would be  
+the Light without [[The Shadow|the Shadow]]. The point of Spirit would be  
 
 to see and allow Light to flood and completely overwhelm  
 
@@ -144,7 +144,7 @@ Shadow.
 
 Presently incarnating present moment, seeing, penetrating \- seeing creating seeing its is-ness. 
 
-**Radiant Realm (RR. 5.13) The Verb in Action** 
+**Radiant Realm (RR. 5.13) [[A0053|The Verb in Action]]** 
 
 Will of motion, the inside intelligence of motion – apparent in the action or gesture – imminence of motion  – imminence (the inside impulse of imbuement of action). 
 
@@ -170,14 +170,14 @@ Symbol is alive, carving is alive , the living thing.
 
 Hearing a sound – 1st octave, 1st tone, drawing through sand , drawing to enter. 
 
-**Radiant Realm (RR. 5.18) Function Power: The Neter** 
+**Radiant Realm (RR. 5.18) [[A0031|Function Power]]: [[A0031|The Neter]]** 
 
 The inside becomes the outside. Networks awaken deep within the brain and to the surface, activation of an  evolutionary current. Expanding Consciousness. Three-dimensional, opening the passageways. Brain felt to  be opening from fixity
 
 3   
 … Not alive as the Limitation of form, not Rendered in what appears but it is the Living One who  appears as all of this, but remaining Eternally the Same… 
 
-**Radiant Realm (RR. 5.19) Will of the Human Being** 
+**Radiant Realm (RR. 5.19) [[A0032|Will of the Human Being]]** 
 
 Will seen and felt as a force from the inside, the actual impulse. 
 
@@ -217,9 +217,9 @@ The principle point of Activation of the points or symbols. Atom is the active l
 
 **Radiant Realm (RR. 5.25) The Law, The Hierarchy of Stages** 
 
-Vision appears of the soul prior to birth in the etheric, happy and ready to be passed through the process  of Rebirth. Giant machine of Energy appears where the Soul is Pressed – impressed print of person  into substance. This process appears to then mix with the teardrop of the Divine to come through to  Corpification. Incarnating process – making the verdant into corporeal. Animating principle, genesis  of microcosm. Divine Current is the machine. Dissolving the imprint – making the Repetitive Cycle  Redundant, Karma Released, Dissolving the Karma Law making it unnecessary \- Confession of Happiness. 
+Vision appears of the soul prior to birth in the etheric, happy and ready to be passed through the process  of Rebirth. Giant machine of Energy appears where the [[Soul]] is Pressed – impressed print of person  into substance. This process appears to then mix with the teardrop of the Divine to come through to  Corpification. Incarnating process – making the verdant into corporeal. Animating principle, genesis  of microcosm. Divine Current is the machine. Dissolving the imprint – making the Repetitive Cycle  Redundant, Karma Released, Dissolving the Karma Law making it unnecessary \- Confession of Happiness. 
 
-**Radiant Realm (5.26) The Origin of Becoming** 
+**Radiant Realm (5.26) [[A0038|The Origin of Becoming]]** 
 
 Sequence of fixations, perfectly articulated. Vision: Holy Spirit as bird shape enters from above from the  transcendental into the world liquid. Same as the process of fertilization, procreation. 
 
@@ -260,19 +260,19 @@ Instantly seen as the activation of Current as a living process through the chem
 
 Vision appears of Diamond \- Divine Diamond. Hand of God appears in Transcendental Realm. Diamond  Resting in the Palm of the Hand, held up as though intensifying the Current and directing it. Almost appears  at that point on the hand as fractilising the current. Becomes a defined Ray of Creative Current.  Effect: Point of Fractalised Current spreads a Spectrum of Colour and Vibration. Spectrum of Colour and  Energy Vibration activating and purifying layers of Colour, very different effects of colour on different areas  \- head, nerves, glands etc. 
 
-**Radiant Realm (RR. 5.31) Cosmic Consciousness** 
+**Radiant Realm (RR. 5.31) [[A0042|Cosmic Consciousness]]** 
 
 Realigning to the Real Capacity of Brain Mind. Infinitely above the Brain Mind has a wonderful height and  capacity of Real Alignment, not contracted. 
 
-**Radiant Realm (RR. 5.32) Qualitative Evolution** 
+**Radiant Realm (RR. 5.32) [[A0043|Qualitative Evolution]]** 
 
 Following of Expansion of Consciousness, following Brain Mind. Extending the Brain, lifting out of the  cramp. Liberation of the Cramp of Doubt. Growing a Cosmic Brain – evolutionary. 
 
 **Radiant Realm (RR. 5.33) The Volatile Principle** 
 
-Explosion behind the face, behind the third eye, exploding the fixity of a Black Head. Black Head locked  inside \- doubt. Mortality face. Root of the nose – explosion, the seat of Consciousness. The failure to grow  in the Cosmic Brain leads to growth of Black Mortal form (everything’s died), brain or head inside. 
+Explosion behind the face, behind the third eye, exploding the fixity of a Black Head. Black Head locked  inside \- doubt. Mortality face. Root of the nose – explosion, the seat of [[Consciousness]]. The failure to grow  in the Cosmic Brain leads to growth of Black Mortal form (everything’s died), brain or head inside. 
 
-**Radiant Realm (RR. 5.34) Archangels Suns of Primordial Nature** 
+**Radiant Realm (RR. 5.34) [[A0045|Archangels Suns of Primordial Nature]]** 
 
 Circles of Red Radiance felt as a Doorway \- enter into a  
 
@@ -285,7 +285,7 @@ attention from primordial matter. Matter \-death and decay.
 Serves of fixations are burnt away. Effect \+ cause 
 
 5   
-**Radiant Realm (RR. 5.35) The Odour of the Neter** 
+**Radiant Realm (RR. 5.35) [[A0046|The Odour of the Neter]]** 
 
 “A Point of Light spreads a defining touch.” 
 
@@ -303,7 +303,7 @@ Body appears in lotus position, then the lighted pattern or circulatory network 
 
 Felt as everything brought into a plane of thought \> swirling colour (volume) liquid shining presently  creating living process. Synthesising effect of thought can advance manifestation of thought. 
 
-**Radiant Realm (RR. 5.39) The Present Moment is an Absolute Eternity** 
+**Radiant Realm (RR. 5.39) [[A0050|The Present Moment is an Absolute Eternity]]** 
 
 Divine Light Radiance floods in as though all fixity dissolves, all past all future all time, creating a new  shifting Dimension, Conscious Manifestation force, movement into the Age of Light, no Darkness can  withstand it. 
 
@@ -334,13 +334,13 @@ occurs. (Da – human embryonic form – getting to cry is shaped like a seahors
 
 Creation of form is the action of φ \= Creation of 1st Volume. 
 
-This energy is a continuation of Genesis – everything is always only becoming – appearance of form. Effect:  Creative Control. 
+This energy is a continuation of Genesis – everything is always only becoming – appearance of form. Effect:  [[Creative Control]]. 
 
 Vision: Source of Light. Radiant Light throwing Rings of Light that through mathematical shapes were  formed into different angles. Form creator – created forms 
 
 φ – mystical number  
 
-(√5 \+ 1)/ 2 is some aspect of what φ is plus unity (one part of process of manifesting current) **Radiant Realm (RR. 5.45) The Principle of Redemption** 
+(√5 \+ 1)/ 2 is some aspect of what φ is plus unity (one part of process of manifesting current) **Radiant Realm (RR. 5.45) [[A0055|The Principle of Redemption]]** 
 
 Point of entrance spherical Radiant Circles of Light – a  
 
@@ -350,7 +350,7 @@ and mortal identification. Into the Light.
 
 If there is a readiness in Redemption there is a shift as a way out, a way into the dimensional Light shift is  opened and intuited. Forward and sideways, upward. 
 
-**Radiant Realm (RR. 5.46) Innate Consciousness Within The Forms** 
+**Radiant Realm (RR. 5.46) Innate Consciousness Within The [[Form|Forms]]** 
 
 Innate flame in all things all Beings – Genesis 
 
@@ -403,15 +403,15 @@ inversion is the knowing, must awaken. Reverse the reverse to
 
 get back to Real. Reverse Consciousness to get back to very  
 
-Consciousness. Awakens to know very Consciousness. The  
+[[Consciousness]]. Awakens to know very [[Consciousness]]. The  
 
 reflection (pyramid) \= Higher Mind. 
 
 **Radiant Realm (RR. 5.56) The Archaeus** 
 
-Our origin as Human. Ape appears and Hand of Nurturing around the small head of a chimp. Hand  was what was being revealed. Hand \- nurturing \- heart \- feeling. Outcome of this is about Feeling. The  potentiality exists in all (not Realised). 
+Our origin as Human. Ape appears and Hand of Nurturing around the small head of a chimp. Hand  was what was being revealed. Hand \- nurturing \- heart \- feeling. Outcome of this is about Feeling. The  potentiality exists in all (not [[Realisation|Realised]]). 
 
-**Radiant Realm (RR. 5.57) The Verb is the Root of Heaven** 
+**Radiant Realm (RR. 5.57) [[A0113|The Verb is the Root of Heaven]]** 
 
 When the root of action is Radiance \= Love. Root comes out of the Living Current of Radiance – Action is  Love – Love is Action.  
 
@@ -446,13 +446,13 @@ Radiant Realm (RR. 5.63) Verdant Function
 Holds the Essences of Nourishment. Verdant – green photo synthesis, turns sunlight into food. Essences of  Nourishment, verdant becomes the function. Chlorophyll in plants, blood in people, same essences. Helps us  absorb the sunlight – Drink.
 
 8   
-**Radiant Realm (RR. 5.64) Cosmic Genesis** 
+**Radiant Realm (RR. 5.64) [[A0172|Cosmic Genesis]]** 
 
-Projection of Human Consciousness is a contraction – expands from Mind of Man. Basis of scission,  original part of Cosmic Genesis innate within Cosmic Genesis / a separation of Heaven from Earth – gives  rise to Cosmic imprinted in original genesis. 
+Projection of Human Consciousness is a contraction – expands from Mind of Man. Basis of scission,  original part of [[A0172|Cosmic Genesis]] innate within [[A0172|Cosmic Genesis]] / a separation of Heaven from Earth – gives  rise to Cosmic imprinted in original genesis. 
 
-Because of Greeks – we have a linear description – planar intelligences, syllogistic (major statement/minor  statement/conclusion) instead of Symbolique – not alive, dead corpse of science due to Greeks. Wrong turn. 
+Because of Greeks – we have a linear description – planar intelligences, syllogistic (major statement/minor  statement/conclusion) instead of [[Symbolique]] – not alive, dead corpse of science due to Greeks. Wrong turn. 
 
-**Radiant Realm (RR. 5.65) Osirian Nature** 
+**Radiant Realm (RR. 5.65) [[A0071|Osirian Nature]]** 
 
 Functional, concrete thought vision – a lineage of soldiers in format one after the other metal shining. 
 
@@ -460,7 +460,7 @@ Functional, concrete thought vision – a lineage of soldiers in format one afte
 
 Mystical thought 
 
-**Radiant Realm (RR. 5.67) Neter of Neters** 
+**Radiant Realm (RR. 5.67) [[A0073|Neter of Neters]]** 
 
 (Principle of Principles \= Only God) 
 
@@ -472,7 +472,7 @@ it a Ring appears. Receive and stone – Bright of Consciousness
 
 Ring base \= Circle of Life 
 
-Embodied and held. Embodiment of Conscious Life – marriage of Heaven and Earth. Principle of Nature \=  dissolves the original scission in conscious human being. (This energy refers to Consciousness in Relation to  Bodily Life: the Order of Nature) 
+Embodied and held. Embodiment of Conscious Life – marriage of Heaven and Earth. Principle of Nature \=  dissolves the original scission in conscious human being. (This energy refers to [[Consciousness]] in Relation to  Bodily Life: the Order of Nature) 
 
 Only God – refers to Divine Realm 
 
@@ -482,7 +482,7 @@ Uplifting, Restorative, Resurrecting
 
 **Radiant Realm (RR. 5.69) Genesis of Immortality** 
 
-Establishing Amrita Nadi. Resurrection of Amrita Nadi, Very Consciousness. We should only Contemplate  this and only this, abide as this. We must identify with this – not a lesser idol. Blissful Current to Abide in  and as. 
+Establishing [[Amrita Nadi]]. Resurrection of [[Amrita Nadi]], Very Consciousness. We should only Contemplate  this and only this, abide as this. We must identify with this – not a lesser idol. Blissful Current to Abide in  and as. 
 
 **Radiant Realm (RR. 5.71) Genesis of Tangible Nature** 
 
@@ -490,11 +490,11 @@ Is-ness of plants, pouring forward in a Current of Presentness and the essence o
 
 Leafy tree \= breath. Use: Green, balance, nurturing food. 
 
-**Radiant Realm (RR. 5.72) Shock of Evocation** 
+**Radiant Realm (RR. 5.72) [[A0076|Shock of Evocation]]** 
 
 Symbols that have an impactualable current \- sends out shock wave. 
 
-Shock of Evocation. Symbol of 1st Evocation is a sphere – is  
+[[A0076|Shock of Evocation]]. Symbol of 1st Evocation is a sphere – is  
 
 round, revealed through vision of a ring. 
 
@@ -503,7 +503,7 @@ Effect: Radiating Living Radiant Life, Pulse of Radiant Light \= Life Current. S
 9   
 **Radiant Realm (RR. 5.75) Glands of Encephalon ** 
 
-The Golden Current appears to stimulate glandular centers – shifting to a higher vibration. Centres of Life – Points at which Light \- Chemistry of Enlightenment, cosmic mind is activated – secretion  – nerve nectar of Amrita Nadi. 
+The Golden Current appears to stimulate glandular centers – shifting to a higher vibration. Centres of Life – Points at which Light \- Chemistry of Enlightenment, cosmic mind is activated – secretion  – nerve nectar of [[Amrita Nadi]]. 
 
 **Radiant Realm (RR. 5.76) The Fractions of the Absolute Unity** 
 
@@ -528,13 +528,13 @@ Absolute activity is absolute movement, which is absolute duration, which is Ete
 
 Impulse of Light (Genesis involves impulse – goal – product) to Matter of Revelation \- Seen deep in Brain,  impulse of Light like a flash, an aha\! Everything in Revelation not a matter of raking through the head. 
 
-Stages of gestation – potential, not fully Realised in present state of humanity, across all things that can grow  – mineral, plant, animal, human. 
+Stages of gestation – potential, not fully [[Realisation|Realised]] in present state of humanity, across all things that can grow  – mineral, plant, animal, human. 
 
 **Radiant Realm (RR. 5.78) The Hieroglyph** 
 
 Shock Evocation of the present manifesting current. 
 
-Potentiality is imminent in the original Genesis – that potentiality still to be Realised. Human \-\> Cosmic  Man. 
+Potentiality is imminent in the original Genesis – that potentiality still to be [[Realisation|Realised]]. Human \-\> Cosmic  Man. 
 
 **Radiant Realm (RR. 5.79) Abstract Principles (Neters)** 
 
@@ -559,7 +559,7 @@ Intensification of Current. Vision: Current
 
 **Radiant Realm (RR. 5.84) Energetic Complementation** 
 
-One bounces off the other, one energises the other. Polarisation – one enhances the other (neutrons protons/  protons electrons). Warm active positive male / cold passive negative female 
+One bounces off the other, one energises the other. [[Polarisation]] – one enhances the other (neutrons protons/  protons electrons). Warm active positive male / cold passive negative female 
 
 Effect: is the effect of the polarization of 2 (north south magnetic poles): Strengthen, balance, intense  current. 
 
@@ -569,7 +569,7 @@ Effect: is the effect of the polarization of 2 (north south magnetic poles): Str
 
 One on its own certain force – intensifies current, more space 
 
-Geometric magnification (keeps building) more space as energy, more Heart of Space. 
+Geometric magnification (keeps building) more space as energy, more [[A0012|Heart of Space]]. 
 
 **Radiant Realm (RR. 5.86) Annulling Definitions** 
 
@@ -620,13 +620,13 @@ Creates a fixation and ultimately a series of fixations, comes to a finality, ev
 
 **Radiant Realm (RR. 5.97) State of Functional Consciousness** 
 
-Waking up the form to present Reality. 
+Waking up the form to present [[Reality]]. 
 
 **Radiant Realm (RR. 5.98) Function the Nature of an Activity** 
 
 Animating principle, current of action – action is energy, animating principle. 
 
-**Radiant Realm (RR. 5.99) Amun and the Universal Ramification** 
+**Radiant Realm (RR. 5.99) [[A0100|Amun and the Universal Ramification]]** 
 
 Vision was: mummy appears, painted and ornate and jeweled \-\>doorway.  
 
@@ -646,10 +646,10 @@ Burn for the Eternal Light, vigilance.
 
 Twin flames: Cold /Hot, Male /Female, White /Red. 
 
-There is an Eternal Space that can be participated in (the present moment) \- Resurrection of Amrita Nadi,  the form fit for the Eternal Domain. Effect: allowing that space to be known, abiding as identification with  Eternal Form. (The tangible and visible are trivial).
+There is an Eternal Space that can be participated in (the present moment) \- Resurrection of [[Amrita Nadi]],  the form fit for the Eternal Domain. Effect: allowing that space to be known, abiding as identification with  Eternal Form. (The tangible and visible are trivial).
 
 12   
-**Radiant Realm (RR. 5.112) Central Coagulating Activity** 
+**Radiant Realm (RR. 5.112) [[Central Coagulating Activity]]** 
 
 Spirit current formed into substance – the coagulating factor φ. Original schism – the one becomes two  – everything defines and is part of unity. 
 
@@ -659,9 +659,9 @@ Egyptian pharaonics
 
 Esoteric  
 
-Symbolique  
+[[Symbolique]]  
 
-Reality  
+[[Reality]]  
 
 Feeling  
 
@@ -716,13 +716,13 @@ Contraction – deals with contractions
 
 Brings itself to an end (e.g. production of wine fermentation produces alcohol. Stops at a certain point when  alcohol is at certain levels, still more sugar left – creates wine, brings an end to activity.) Effect of action becomes its own Resistance. 
 
-**Radiant Realm (RR. 5.117) The Neter Two** 
+**Radiant Realm (RR. 5.117) [[A0107|The Neter Two]]** 
 
 Complements. Every number has a complement. Every light – dark. Effect: the two are brought into  harmony, not opposing, not warring. Harmony between complementary aspects. Releases the objectification  that has arisen through separation and rational mind. This energy allows complements to exist without  warring. E.g. men and women. 
 
-**Radiant Realm (RR. 5.118) The First Limitation – The Ternary Axle system.** 
+**Radiant Realm (RR. 5.118) [[A0108|The First Limitation]] – The Ternary Axle system.** 
 
-The first limitation is a sphere – governs the whole of Celestial Mechanics.  
+The first limitation is a sphere – governs the whole of [[Celestial Mechanics]].  
 
 As the Divine Light enters at a point, three spokes on the  
 
@@ -734,23 +734,23 @@ A way of support Current as a Radiance rather than a concentration. Concentratio
 
 Effect: Support the structure to effuse Radiance; without this current would be destructive, with it spread  – more useful. 
 
-**Radiant Realm (RR. 5.119) Consciousness of Multiplication** 
+**Radiant Realm (RR. 5.119) [[Consciousness]] of Multiplication** 
 
 Radiant current created a force field that brought concentration of seedpod to activate process of growth  – germination. Seed potential: Seed seminal \- that which can grow. Held within all seeds is the imprint of  replication and growth (procreation the one going to two and all the fractions on their way going to two: 1 \+  1 \= 3\) 
 
 Effect of using: Cell replication, re-stimulation of cell product; enlivening, everything gets fixed in this  place, gravity. 
 
-**Radiant Realm (RR. 5.121) The Neter Thoth** 
+**Radiant Realm (RR. 5.121) [[A0110|The Neter Thoth]]** 
 
 Vision: Energy current experienced at the seat of the nose, behind and backward. Forces a Current of  attention backwards and in.  
 
 Two fractalisers covered brain mind apexes at the Seat of  
 
-Consciousness. The chamber opens in Blue Light forcing  
+[[Consciousness]]. The chamber opens in Blue Light forcing  
 
 attention in a chamber (temple), current felt to loop. 
 
-Amrita Nadi partial 
+[[Amrita Nadi]] partial 
 
 Effect: evolving Cosmic Mind, potential of human being. Anthropocosmos \-\> Cosmic Man is the ultimate  potential of Man \-\> human \-\> cosmic 
 
@@ -761,7 +761,7 @@ Everything is done through sound or vibration. Different numbers create differen
 14   
 creates a different thing, number machine appeared in vision – Creation itself – not of this world.  Effect of using this: Allows the Being to come alive as the Current, not as fixity – mantras OM etc Felt body  opening and living. 
 
-**Radiant Realm (RR. 5.123) The Functional Character of Number** 
+**Radiant Realm (RR. 5.123) [[A0112|The Functional Character of Number]]** 
 
 Like a Rainbow of Sounds everything awakens as a vibration of current.  
 
@@ -783,19 +783,19 @@ Seen and felt as a force of Current coming from behind. Creative force of all. S
 
 Effect: forcing creation/ forcing forward movement – overwhelms any inertia. Pushing through the blocks. 
 
-**Radiant Realm (RR. 5.127) The Revelation of Heliopolis** 
+**Radiant Realm (RR. 5.127) [[A0117|The Revelation of Heliopolis]]** 
 
 Vision of a place was given where a shaft of Light was given and Beings one by one would come and kneel  before it and Receive initiational Current – a dissolution of the duality of mind, mind as separation would  dissolve, opening the Mind Current, third eye. 
 
-**Radiant Realm (RR. 5.128) The Revelation of Memphis** 
+**Radiant Realm (RR. 5.128) [[A0118|The Revelation of Memphis]]** 
 
 Opens the Heart Centre. Tunnel of Light Forward and to the Right. Right Side Heart Current, awakening the  feeling dimension. 
 
-**Radiant Realm (RR. 5.129) The Revelation of Hermopolis** 
+**Radiant Realm (RR. 5.129) [[A0119|The Revelation of Hermopolis]]** 
 
-Lower Coil opening, navel, legs. Tunnel of Light below. 
+[[Upper And Lower Coil|Lower Coil]] opening, navel, legs. Tunnel of Light below. 
 
-**Radiant Realm (RR. 5.131) The Theban Revelation** 
+**Radiant Realm (RR. 5.131) [[A0120|The Theban Revelation]]** 
 
 Initiating or turning on switches (clicking noise) as flesh is turned on to flicking nadis or new circulatory,  enjoy a higher vibration, energizing subtle nervous feeling dimension. Electrifying – ganglia nerves. 
 
@@ -858,7 +858,7 @@ Rod splinters into individual species. Each rod has its own
 
 outcome of manifestation, genesis and finality. (1/φ2 is 3\) 
 
-**Radiant Realm (RR. 5.137) The Function of Crossing** 
+**Radiant Realm (RR. 5.137) [[A0128|The Function of Crossing]]** 
 
 Is multiplying a fraction by its inverse. Crossing is a particular point (point of closing scissors, point moves  along line – faster than the Speed of Light) 
 
@@ -909,7 +909,7 @@ Enlightening current of creation grounding through our bodies
 17   
 **Radiant Realm (RR. 5.142) The Transcendental Square 1/**φ**2 (Son)** 
 
-Transcendental Current Reveals its combining within this world and Revealing manifestation within the Son. **Radiant Realm (RR. 5.143) Intelligence of the Heart** 
+Transcendental Current Reveals its combining within this world and Revealing manifestation within the Son. **Radiant Realm (RR. 5.143) [[A0133|Intelligence of the Heart]]** 
 
  Transcendental Sun 
 
@@ -932,7 +932,7 @@ Light fractiates into Own Radiance. Light is fraction of Unity of the One. All i
 
  Light Fractiated into all the other things of Creation. 
 
-**Radiant Realm (RR. 5.145) The Human Genesis** 
+**Radiant Realm (RR. 5.145) The [[A0135|Human Genesis]]** 
 
 Vision: Tree of Life 
 
@@ -975,7 +975,7 @@ Concentration \-\> Gram
 
 **Radiant Realm (RR. 5.149) Genesis of** φ **\+ 1** 
 
-Active concentration of Current of Creative Force felt in the Base centre (creative centre: Hara). The force  is seen and felt as a genesis of bubbling up balls, all balls appear to hold different creative possibilities or  species. 
+Active concentration of Current of Creative Force felt in the Base centre (creative centre: [[Archangels|Hara]]). The force  is seen and felt as a genesis of bubbling up balls, all balls appear to hold different creative possibilities or  species. 
 
 Bubbling Current 
 
@@ -983,7 +983,7 @@ Bubbling Current
 
 **Radiant Realm (RR. 5.151) Counting: First Innate Form of Consciousness** 
 
-Vision: Radiance of Consciousness from the Action of φ \+ 1\. Begins to now divide into Shafts of Light:  
+Vision: Radiance of Consciousness from the [[A0134|Action of φ]] \+ 1\. Begins to now divide into Shafts of Light:  
 
 Shafts of Conscious Light \-\> Fractionates into particular forms.  
 
@@ -991,7 +991,7 @@ Fractions of the Unity \-\> become Volumes.
 
 Effect: Releases the tangles and knots held within the brain mind – assists in the development of Penetrating  Consciousness. Lifts the weight of Concrete mind. 
 
-**Radiant Realm (RR. 5.152) The Original Scission (Polarisation of Energy)** 
+**Radiant Realm (RR. 5.152) [[A0142|The Original Scission]] ([[A0142|Polarisation of Energy]])** 
 
 Absolute Unity – there exists no polarization in one becoming two. Complementation \-\>  (The Unique Unity is the Source of the original schism) 
 
@@ -1021,21 +1021,21 @@ Vision:
 
 All dissected by schisms of fractionated Light 
 
-**Radiant Realm (RR. 5.155) The Pharaonic Throne (The Throne of the World)** Vision: Fractaliser of Divine Radiance appears  
+**Radiant Realm (RR. 5.155) The Pharaonic Throne ([[A0146|The Throne of the World]])** Vision: Fractaliser of Divine Radiance appears  
 
 Throne appears as a Doorway of Light entering the world, the apex as the Crown \- a point of Light meets a  defining touch.
 
 20   
-\[excerpt from ‘The Temple of Man’, R.A. Schwaller De Lubivz, page 94\)
+\[excerpt from ‘[[The Temple Of Man|The Temple of Man]]’, R.A. Schwaller De Lubivz, page 94\)
 
 21   
-**Radiant Realm (RR. 5.156) The Knowledge of the Intelligence of the Heart** 
+**Radiant Realm (RR. 5.156) [[A0147|The Knowledge of the Intelligence of the Heart]]** 
 
 Within the point on the Right Side of the Heart. Entry to the Temple is through perfect dissolutionment,  enter the Kingdom of Heaven. The Doorway Entrance allows down – back to birth and God Birth (down and  up). Knowledge is held on the Right Side of the Heart Doorway. 
 
 Effect: Awakens us to the True form, the Truly Human Possibility \-\> Cosmic Man. Renewal. Allows Real  Connection. 
 
-**Radiant Realm (RR. 5.157) The Verb Acting In God** 
+**Radiant Realm (RR. 5.157) [[A0148|The Verb Acting In God]]** 
 
 Vision: Omnipresent Form appeared – shape but no definition – held within it was the current of pulse that  worked the world, was the action as though the blood and muscles created the Current of Life. 
 
@@ -1055,13 +1055,13 @@ Like the manifestation following the shattering of Light down in the nitty gritt
 
 **Radiant Realm (RR. 5.161) The Activity of** φ **is Universal and Uniform** 
 
-The Sacrifice of God is constantly happening through this gesture, all of this is. 
+The [[Sacrifice]] of God is constantly happening through this gesture, all of this is. 
 
-Vision: Burning Cross constantly falling again and again through the number 4, all is manifest. Action of φ through the universal and uniform Father – Son (3). Number 4 allows this manifestation of form. 4 \= power  of 2\. 1st surface (section through a volume). Volume is 23 
+Vision: Burning Cross constantly falling again and again through the number 4, all is manifest. [[A0134|Action of φ]] through the universal and uniform Father – Son (3). Number 4 allows this manifestation of form. 4 \= power  of 2\. 1st surface (section through a volume). Volume is 23 
 
 Effect of using this: Constantly bringing the Current of Humility. Constantly bringing the action of Creation  – evolution all at Once. 
 
-**Radiant Realm (RR. 5.162) The Things Contained in the Human Genesis** 
+**Radiant Realm (RR. 5.162) The Things Contained in the [[A0135|Human Genesis]]** 
 
 Image of Divine \= Likeness of God 
 
@@ -1159,7 +1159,7 @@ Vision:
 
 Effect: Forcing Divine Vision to incarnation without aberration, without Deviation \- no motivations. 
 
-**Radiant Realm (RR. 5.171) The Solid Cosmic Heart** 
+**Radiant Realm (RR. 5.[[A0011|171]]) [[A0157|The Solid Cosmic Heart]]** 
 
 Is the Octohedron 
 
@@ -1185,6 +1185,6 @@ Effect: Impulse to new form
 
 Physical form
 
-**Radiant Realm (RR. 5.174) The Great Book of Nature** 
+**Radiant Realm (RR. 5.174) [[A0163|The Great Book of Nature]]** 
 
 **Radiant Realm (RR. 5.175) The Function of Intelligence Through the Crossing** Head – new anthropocosmic Brain mind, whole bodily

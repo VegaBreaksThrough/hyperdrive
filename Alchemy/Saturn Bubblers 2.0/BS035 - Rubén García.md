@@ -65,14 +65,14 @@ arrangement: "[[A0463]]"
 ### 3. Maestros visibles
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0007]] : SPDA Reina Orden Sagrada Guerreros Del Arcoíris
-- [[P0011]] : Carl Jung
+- [[P0011]] : [[Carl Jung]]
 - [[P0012]] : Sigmund Freud
 - [[P0018]] : SPDA Gonzalo De Lara Rojas
 - [[P0030]] : Hermes Trismegisto
 - [[P0044]] : SPDA Galahad GA
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P1121]] : Gábor Maté
 
 ### 4. Maestros no visibles
@@ -93,7 +93,7 @@ arrangement: "[[A0463]]"
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
 - [[P0374]] : Prisca Dale
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P1112]] : María Luisa Urbina Briceño
 - [[P1123]] : Maynard James Keenan
 

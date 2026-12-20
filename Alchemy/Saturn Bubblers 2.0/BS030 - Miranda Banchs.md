@@ -73,14 +73,14 @@ arrangement: "[[A0463]]"
 - [[P0021]] : SPDA Miranda O'Heart
 - [[P0030]] : Hermes Trismegisto
 - [[P0214]] : Hilma Af Klint
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0681]] : Howard Sasportas
 
 ### 4. Maestros no visibles
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0007]] : SPDA Reina Orden Sagrada Guerreros Del Arcoíris
-- [[P0011]] : Carl Jung
+- [[P0011]] : [[Carl Jung]]
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0016]] : Chamán Abuelo Bolívar
 - [[P0017]] : Taita Óscar Giovanni Queta
@@ -90,7 +90,7 @@ arrangement: "[[A0463]]"
 - [[P0347]] : Pablo Picasso
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P1023]] : Jonathan William Anderson
 - [[P1022]] : Sarah Margaret Qualley
 

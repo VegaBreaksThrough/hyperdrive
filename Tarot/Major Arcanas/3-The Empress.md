@@ -1,9 +1,6 @@
 ---
-tags:
-  - TagDelete
-  - TagDelete
 Biddy Tarot: https://biddytarot.com/tarot-card-meanings/major-arcana/empress/
-Astrology: "[[A0458|Venus]]"
+Astrology: "[[Venus]]"
 ---
 UPRIGHT: Femininity, beauty, nature, nurturing, abundance
 

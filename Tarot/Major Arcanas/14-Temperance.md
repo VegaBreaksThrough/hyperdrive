@@ -1,6 +1,4 @@
 ---
-tags:
-  - TagDelete
 Astrology: "[[Sagittarius]]"
 Biddy Tarot: https://www.youtube.com/watch?v=BDgCneYbTLo
 ---

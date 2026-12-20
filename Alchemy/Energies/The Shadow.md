@@ -31,9 +31,9 @@ encroached on this place. The _water_ _The Shadow_ is one aspect of bringing the
 2. Our shadow is in our dreams too.
 3. We need to intimately know our shadow.
 4. Analysis of dreams reveals the unconscious.
-5. Realization of the Shadow: observe our shadow outwardly by watching our emotional reactions and being honest about our relationships with others. Observe it inwardly by exploring dreams.
+5. [[Realisation|Realization]] of the Shadow: observe our shadow outwardly by watching our emotional reactions and being honest about our relationships with others. Observe it inwardly by exploring dreams.
 6. We reduce the adverse effect of the Shadow not by waging war, but by bringing darkness to the light and the light to darkness. The chemistry of enlightenment.
-7. Truth brings relief. That is the process of authenticity.
+7. [[Truth]] brings relief. That is the process of authenticity.
 8. Practice being radically honest with yourself. Look for synchronicities that provide insights.
 
 ### The Collective Shadow

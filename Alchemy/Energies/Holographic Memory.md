@@ -1,4 +1,4 @@
-“Holographic [[Memory]]” is an extension of the holographic brain concept, suggesting that [[Memory]] is not stored in specific locations but is instead encoded in patterns of interactions across the brain, like a hologram.
+“[[Holographic Memory]]” is an extension of the holographic brain concept, suggesting that [[Memory]] is not stored in specific locations but is instead encoded in patterns of interactions across the brain, like a hologram.
 
 1. **Key Features**:
 

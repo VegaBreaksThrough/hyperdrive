@@ -65,7 +65,7 @@ certificat: EC028372
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0016]] : Chamán Abuelo Bolívar
 - [[P0030]] : Hermes Trismegisto
 - [[P0100]] : Diego De Jesús Cisneros Bermúdez
@@ -85,9 +85,9 @@ certificat: EC028372
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
 - [[P0358]] : Hilarion
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0502]] : Warren Buffett
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0800]] : Pedro Heilbron
 - [[P0801]] : Steve Jobs
 - [[P0802]] : Stefano Casiraghi

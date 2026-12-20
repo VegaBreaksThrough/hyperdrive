@@ -4,7 +4,7 @@
 The Stargate Box can be purchased on it's own and used with Wand Energies or it is received with the first Threshold Pack and used with any of the Threshold Pack Vial Energies.
   
 
-The Stargate Box offers infinite possibilities. It holds the Alchymeic intention of allowing us to work with combinations of Energies for our own transformation or to intentionalise these Energies anywhere we choose, which may include to other people, places, animals, circumstances and situations. The Threshold Pack vials reach their full intensity when they are placed on the Stargate Box.
+The Stargate Box offers infinite possibilities. It holds the Alchymeic intention of allowing us to work with combinations of Energies for our own transformation or to intentionalise these Energies anywhere we choose, which may include to other people, places, animals, circumstances and situations. [[The Threshold Pack]] vials reach their full intensity when they are placed on the Stargate Box.
 
   
 

@@ -58,9 +58,9 @@ certificat: EC002103
 ### 3. Maestros visibles
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0008]] : Simón Lamar
-- [[P0011]] : Carl Jung
+- [[P0011]] : [[Carl Jung]]
 - [[P0013]] : René Adolphe Schwaller De Lubicz
 - [[P0205]] : Elon Musk
 - [[P0213]] : Saint Germain
@@ -83,7 +83,7 @@ certificat: EC002103
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
 - [[P0392]] : Frederick Matthias Alexander
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0502]] : Warren Buffett
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P1042]] : Publius Aelius Hadrianus

@@ -1,36 +1,32 @@
----
-share_link: https://share.note.sx/nu6xt38v#HZFH9AeI1bCHznzWTsta9oik1OI/shEeBU5QUa5qdHY
-share_updated: 2024-12-08T19:43:23-05:00
----
 # Hermes Far Eastern Shining and the Transformative Way of Life
 
-In order truly to appreciate the gift of the Alchymeic Tools we need to have a brief introduction to Alchymie and its role in real transformation. Our work isn't formally based on Ancient Alchymeic processes, and it isn't entirely essential for you to have a 'complete' understanding about Ancient Alchymie, however, it is important for you to understand the difference and to be able to answer any questions that people may ask you about your life and what you are doing.
+In order truly to appreciate the gift of the Alchymeic Tools we need to have a brief introduction to [[Alchymie]] and its role in real transformation. Our work isn't formally based on Ancient Alchymeic processes, and it isn't entirely essential for you to have a 'complete' understanding about Ancient Alchymie, however, it is important for you to understand the difference and to be able to answer any questions that people may ask you about your life and what you are doing.
 
-The following articles may not make immediate or perfect sense. Don't be concerned, take your time and return to them as a basis of your study of Alchymie and Transformation. Remember to allow yourself to 'feel' rather than 'think' about them.
+The following articles may not make immediate or perfect sense. Don't be concerned, take your time and return to them as a basis of your study of [[Alchymie]] and Transformation. Remember to allow yourself to 'feel' rather than 'think' about them.
 ## What Is Hermetic? What is Alchymie?
 
 Alchemy is commonly known as the transmutation of base metal into gold. Considering this as an early form of chemistry is fallacious. In our understanding, this statement is a metaphor, being that it is the person that is the base metal. So it is about enlightenment - the gold of enlightenment.
 
-The Products of Hermes Far Eastern Shining are a supreme mystery and essentially manifest as a display of pre-cosmic energy organized for the sake of human beings. There is no physical chemistry involved. To differentiate the Hermes Products from the association of alchemy with early chemistry, we spell the word as it was in the old language - Alchymie - and call the Products Alchymeic. This reflects our understanding of Alchymie as real spiritual transformation.
+The Products of Hermes Far Eastern Shining are a supreme mystery and essentially manifest as a display of pre-cosmic energy organized for the sake of human beings. There is no physical chemistry involved. To differentiate the Hermes Products from the association of alchemy with early chemistry, we spell the word as it was in the old language - [[Alchymie]] - and call the Products Alchymeic. This reflects our understanding of [[Alchymie]] as real spiritual transformation.
 
 
-> [!QUOTE] Alchymie
-> "Alchymie is a mystical transformation of celestial proportions that is characterized by slow and steady heat. Alchymie is constantly tended through steady discipline to enact what is truly a miraculous transformation of mankind into God."
+> [!QUOTE] [[Alchymie]]
+> "[[Alchymie]] is a mystical transformation of celestial proportions that is characterized by slow and steady heat. [[Alchymie]] is constantly tended through steady discipline to enact what is truly a miraculous transformation of mankind into God."
 > -Jessa O'My Heart
 
-The origins of Alchymie are ancient and mysterious. The legendary Egyptian philosopher and Alchymist, Hermes Trismegistus (also known as Thoth), developed the alchymeic process known as Hermetic or Hermetic Science and wrote the Emerald Tablet. Upon this Emerald Tablet, Hermes inscribed his famous observation "As Above, So Below", as well as a description and language of the process of creation. Most, if not al, historical evidence of Hermes Trismegistus, including the Emerald Tablet, has been destroyed, hidden or lost over time. There are now only channeled or intuited versions available. (The Hermetic Emerald Tablet pendant is modeled on all that the original Emerald Tablet was when it was extant.)
+The origins of [[Alchymie]] are ancient and mysterious. The legendary Egyptian philosopher and Alchymist, [[P0030|Hermes Trismegistus]] (also known as [[Thoth]]), developed the alchymeic process known as Hermetic or Hermetic Science and wrote [[A0407|the Emerald Tablet]]. Upon this [[A0407|Emerald Tablet]], Hermes inscribed his famous observation "[[As Above, So Below]]", as well as a description and language of the process of creation. Most, if not al, historical evidence of [[P0030|Hermes Trismegistus]], including [[A0407|the Emerald Tablet]], has been destroyed, hidden or lost over time. There are now only channeled or intuited versions available. (The Hermetic Emerald Tablet pendant is modeled on all that the original [[A0407|Emerald Tablet]] was when it was extant.)
 
-The possibility that any serious statement of Hermetic Science exists with any authority is most unlikely. Commonplace descriptions may exist in the world of the "puffers" and those willing to make exorbitant statements. (Puffers are dilettantes with respect to Alchymie, huffing and puffing and getting no-where, because they take it all so literally!) We have to separate myth from actuality;
+The possibility that any serious statement of Hermetic Science exists with any authority is most unlikely. Commonplace descriptions may exist in the world of the "puffers" and those willing to make exorbitant statements. (Puffers are dilettantes with respect to [[Alchymie]], huffing and puffing and getting no-where, because they take it all so literally!) We have to separate myth from actuality;
 
-- Gold as a metal is normally made in stars (through nuclear fusion). Imagine trying to transmute it from base metals in a little pot on earth! The process of turning lead into gold has to be metaphorical or allegorical. Turning us into enlightened beings itself takes a huge amount of energy and is remarkably difficult - practically impossible for most people. Spiritual transformation has all the elements of Alchymie - it requires a huge amount of heat applied steadily over years to make a difference to the usual consciousness, which is dense, karmic and lead-like. Gold is the symbol of enlightenment.
+- [[Gold]] as a metal is normally made in stars (through nuclear fusion). Imagine trying to transmute it from base metals in a little pot on earth! The process of turning lead into gold has to be metaphorical or allegorical. Turning us into enlightened beings itself takes a huge amount of energy and is remarkably difficult - practically impossible for most people. Spiritual transformation has all the elements of [[Alchymie]] - it requires a huge amount of heat applied steadily over years to make a difference to the usual consciousness, which is dense, karmic and lead-like. [[Gold]] is the symbol of enlightenment.
 
   
 
 A further point of note:
 
-Alchymie is a preternatural human art, it is not something that simply occurs in the realm of nature (despite popular language which often suggests it is).
+[[Alchymie]] is a preternatural human art, it is not something that simply occurs in the realm of nature (despite popular language which often suggests it is).
 
-There is scant information on Pharaonic Alchymie, but it can be surmised that Hermetic Alchymie is a development upon Pharaonic Alchymie. The scarcity of historic information leaves us little else to say. Thus, the Alchymie of Hermes Far Eastern Shining is part of the Hermetic tradition, although it is utterly different from the commonplace understanding - it is not even historical, it is a new expression of it, a renewed vision, through Divine inspiration and the Hermetic spirit.
+There is scant information on Pharaonic Alchymie, but it can be surmised that Hermetic Alchymie is a development upon Pharaonic Alchymie. The scarcity of historic information leaves us little else to say. Thus, the [[Alchymie]] of Hermes Far Eastern Shining is part of the Hermetic tradition, although it is utterly different from the commonplace understanding - it is not even historical, it is a new expression of it, a renewed vision, through Divine inspiration and the Hermetic spirit.
 
 
 > [!QUOTE] Jessa O' My Heart
@@ -49,7 +45,7 @@ There is scant information on Pharaonic Alchymie, but it can be surmised that He
 
 In approaching the work of Hermes Far Eastern Shining we are faced with Alchymeic Energies that are esoteric in form and hence not able to be defined, bound or fixed to one point through language. The activity of 'mind' seeks to analyse and to be told the precise meaning of everything.
 
-However, these energies invite a different relationship: one of openness, humility, sensitivity and 'feeling into the Mystery', beyond labels and beyond reactions. It is simply learning to feel what is.
+However, these energies invite a different relationship: one of openness, humility, sensitivity and 'feeling into the [[A0023|Mystery]]', beyond labels and beyond reactions. It is simply learning to feel what is.
 
 The writings and descriptions of the Products are intended to help us along our way. They are not definitive, they do not explain or promise anything. They are not seeking to offer a "logical explanation" for what is truly an esoteric matter of your own Divinely inspired awakening in God.
 
@@ -59,16 +55,16 @@ The writings may assist us in finding a deeper appreciation of the Alchymeic Ene
 The following aspects will become a foundation for your understanding of the Transformative process. Please take time to feel into and consider them carefully.
 ### 1. Are You Ready For Change?
 
-Firstly, this Transformation is about you! There is no way to negate the responsibility for growth and change - each and every one of us must awaken to this responsibility over time. Contemplating this change is necessary and a great leap for some, for others, it comes as a sudden flash. Change is the basis of all of the work of Hermes and therefore we must be ready to allow this growth when it arises. Remember also, real change is change that is forever, arising spontaneously as something that we can't just ignore and put off for another time. Herein lies the Alchymie of Real Transformation.
+Firstly, this Transformation is about you! There is no way to negate the responsibility for growth and change - each and every one of us must awaken to this responsibility over time. Contemplating this change is necessary and a great leap for some, for others, it comes as a sudden flash. Change is the basis of all of the work of Hermes and therefore we must be ready to allow this growth when it arises. Remember also, real change is change that is forever, arising spontaneously as something that we can't just ignore and put off for another time. Herein lies the [[Alchymie]] of Real Transformation.
 
 > [!QUOTE] Showme Showers Heaven's Bliss
 > "Our learning of allowing ourselves to become an agency for the Divine, rather than developing a persona in the face of the Divine is the profound matter that you are being invited to."
 ### 2. The Fire of Transformation
 
-Alchymie is about fire - 'steady transformation through the heat of self reflection'. It is an active principle (not passive). Through this process of 'self discovery' you are going to come across all kinds of things about yourself that you never knew, both positive and negative. As well as allowing you to feel a level of freedom and space, the process of engaging the Energies will  begin to reveal tendencies and limitations that you are presently living. In other words you will inevitably encounter your own 'daemons'. This can be a fiery process at times and it is the function of the Products to help you transform these aspects of your life. You must begin to know that you are able to face these limitations and be greater, and you will discover this capacity more over time.
+[[Alchymie]] is about fire - 'steady transformation through the heat of self reflection'. It is an active principle (not passive). Through this process of 'self discovery' you are going to come across all kinds of things about yourself that you never knew, both positive and negative. As well as allowing you to feel a level of freedom and space, the process of engaging the Energies will  begin to reveal tendencies and limitations that you are presently living. In other words you will inevitably encounter your own 'daemons'. This can be a fiery process at times and it is the function of the Products to help you transform these aspects of your life. You must begin to know that you are able to face these limitations and be greater, and you will discover this capacity more over time.
 
 > [!QUOTE] Showme Showers Heaven's Bliss
-> "You cannot be strategic and live this process - remember it is a Fire. One must learn this yielding and Submission to Grace and thus be rightly aligned to what is arising. Ultimately, all will be revealed and seen in right relationship. One can endlessly point the finger, but ultimately, you will have to face this matter of 'self' and its Transformation. I highly recommend you move beyond your childish and adolescent reactions and engage the Real Process (read 'Take Head [[A0019|Submission to Grace Is the Only Way]]'). Be confessed at the Heart, make every action, every word, every moment of engaging this great matter a moment of undoing at the Heart and thus be restored to the wonder and liberation of Reality itself. Avoiding the Fire is avoiding the growth. No matter how many lions may appear at the gate, it must always be seen as the Fire of your Transformation. Avoiding this intimacy and being either childishly or adolescently reactive must be recognized as a failure of growth on your part. Allow it, see your own reflection - then take a breath and be restored to the Truth of who you are and know yourself as Only God, beyond mind, beyond separation." 
+> "You cannot be strategic and live this process - remember it is a Fire. One must learn this yielding and Submission to [[Grace]] and thus be rightly aligned to what is arising. Ultimately, all will be revealed and seen in right relationship. One can endlessly point the finger, but ultimately, you will have to face this matter of 'self' and its Transformation. I highly recommend you move beyond your childish and adolescent reactions and engage the Real Process (read 'Take Head [[A0019|Submission to Grace Is the Only Way]]'). Be confessed at the Heart, make every action, every word, every moment of engaging this great matter a moment of undoing at the Heart and thus be restored to the wonder and liberation of [[Reality]] itself. Avoiding the Fire is avoiding the growth. No matter how many lions may appear at the gate, it must always be seen as the Fire of your Transformation. Avoiding this intimacy and being either childishly or adolescently reactive must be recognized as a failure of growth on your part. Allow it, see your own reflection - then take a breath and be restored to the [[Truth]] of who you are and know yourself as Only God, beyond mind, beyond separation." 
 
 ### 3. The Release Of Old Ways
 
@@ -82,32 +78,32 @@ in addition to observing these 'things' arise, you may find that certain aspects
 
 ### 4. Being Aware Of Those Around You
 
-Engaging these Alchymeic energies should become part of your everyday life, an ongoing growth and adaptation - a living Alchymie. Life-changing shifts often occur and others in your immediate energy field may be touched, even unconsciously, by the presence of the energies and the shifts that are taking place for you. Be aware of this and sensitive to what is going on around you.
+Engaging these Alchymeic energies should become part of your everyday life, an ongoing growth and adaptation - a living [[Alchymie]]. Life-changing shifts often occur and others in your immediate energy field may be touched, even unconsciously, by the presence of the energies and the shifts that are taking place for you. Be aware of this and sensitive to what is going on around you.
 
 Children are often more receptive or sensitive than adults. If you have children, recognise that the presence of the energies will be an adaptation for them also. Invite them to sit and feel the energies, show them the appropriate and respectful relationship to them. Reading the Children's Collection booklet will help you to understand this more.
 
 # The 'Hermetic Essentials' for Conscious Living
 
 
-Discipline, Sacrifice, Service and Practice have been at the core of all the great spiritual pursuits for thousands of years. It goes without saying that in order to achieve anything great we must be willing to let go of those things that are limiting us and transform those aspects of our lives that are no longer supportive.
+Discipline, [[Sacrifice]], Service and Practice have been at the core of all the great spiritual pursuits for thousands of years. It goes without saying that in order to achieve anything great we must be willing to let go of those things that are limiting us and transform those aspects of our lives that are no longer supportive.
 
 The 'Hermetic Essentials' are simple practices that we have selected, created and modified from many years of teaching, practicing and participating in the Alchymeic process.
 
 The following is a passage from Showme Showers Heaven's Bliss about the creation of these 'Practices' and why we engage them.
 
 > [!QUOTE] Showme Showers Heaven's Bliss
-> "The beginning of Real Practice as a way of 'Remembrance' is the literal gift of the flowering of Real Life. The prototype of this as a living demonstration within community has been our work in Australia over the past several years. The 'practices' or 'Hermetic Essentials' outlined are the ways of developing a means of liberating attention from the conventional bind of the usual life. Ultimately, the disciplines are secondary, merely an adi ni the awakening of true conductivity. This is essential if we are able to make real use of the Alchymeic Gifts for our 'True Awakening'
+> "The beginning of Real Practice as a way of '[[Remembrance]]' is the literal gift of the flowering of Real Life. The prototype of this as a living demonstration within community has been our work in Australia over the past several years. The 'practices' or 'Hermetic Essentials' outlined are the ways of developing a means of liberating attention from the conventional bind of the usual life. Ultimately, the disciplines are secondary, merely an adi ni the awakening of true conductivity. This is essential if we are able to make real use of the Alchymeic Gifts for our 'True Awakening'
 > 
-> The practice of open-faced, confessed life is inherently understood as a matter of agreement between us - a covenant amongst all who would live this matter. it gives us the freedom to demand energy, humour and a willingness to be reminded that we are here together because we want the fire of Transformation. We want to Remember the Truth of who we are and be able to live it." 
+> The practice of open-faced, confessed life is inherently understood as a matter of agreement between us - a covenant amongst all who would live this matter. it gives us the freedom to demand energy, humour and a willingness to be reminded that we are here together because we want the fire of Transformation. We want to Remember the [[Truth]] of who we are and be able to live it." 
 
 ## Receptivity of the Life-Force
 
 Our first practice is called 'conductivity' which you will begin to understand over time. It basically means to receive the life-force 'whole bodily', as if you were breathing all the way to your toes and feeling the unobstructed current of 'life' flowing all the way through you. The energies are designed to touch every level of the being, and our capacity to 'conduct' this current moment to moment is a fundamental conscious exercise.
 
-> [!TO DO] Conductivity
+> [!TO DO] [[Conductivity]]
 > "To allow true receptivity of the Hermetic touch, the following practice of conductivity of the life- force should be engaged:
 > 
-> • Feel into the Mystery of existence, which is beyond all knowledge. In feeling into the Mystery knowledge is suspended allowing greater receptivity.
+> • Feel into the [[Mystery of existence]], which is beyond all knowledge. In feeling into the [[A0023|Mystery]] knowledge is suspended allowing greater receptivity.
 > 
 > • Receptivity is enhanced by breathing to and from the 'vital' (or navel).
 > 
@@ -121,20 +117,20 @@ Our first practice is called 'conductivity' which you will begin to understand o
 When we enter into the real process of transformation we begin to awaken to real breath. Breathing is not simply a matter of 'in and out', it is awakening to the fact that every in breath is equivalent to real reception. When we breathe 'In' properly we are receiving life-force and allowing this current to enter down through the entire being. As we breathe 'Out', we are allowing that nourishing current ot permeate and release through the entire form all the way to the toes. Reception of the infinite current and release of that current infinitely is the key and that is the practice of learning to allow these bodies to come alive via the breath.
 
 > [!QUOTE] Jessa O' My Heart
-> *"Breath is an aspect of mind. For example if you suddenly become frightened, you hold your breath and it may also become fitful. Our connection to the Divine is discovered by yielding the breath to and from infinity. Our whole life needs to be sacrificed via the breath in this way, until at last we are identified with the Divine as the absolute one.*
+> *"[[Breath]] is an aspect of mind. For example if you suddenly become frightened, you hold your breath and it may also become fitful. Our connection to the Divine is discovered by yielding the breath to and from infinity. Our whole life needs to be sacrificed via the breath in this way, until at last we are identified with the Divine as the absolute one.*
 > 
-> *When breathing 'in' we are inviting the descending force, down the [[Frontal Line]], every out' breath is up the spinal line. We must fully participate in this as reception and release. Breath is about the capacity to let life in and eliminate all that is, anything less than this causes congestion. The breath reveals our dependent nature on that which is beyond and greater than us, the Infinite Divine."*
+> *When breathing 'in' we are inviting the descending force, down the [[Frontal Line]], every out' breath is up the spinal line. We must fully participate in this as reception and release. [[Breath]] is about the capacity to let life in and eliminate all that is, anything less than this causes congestion. The breath reveals our dependent nature on that which is beyond and greater than us, the Infinite Divine."*
 ## The Body Puja
 
-The Body Puja is an activity to enliven the body to support conductivity. Doing a body puja is simply a practice to remind us to wake up every cell to feel and conduct the Divine Current - whether to be in the toes, the spine, the fingertips, the pelvis, the neck, the forehead, the shoulders, the chest or heart center - coming alive whole-bodily. Allow yourself to come ‘alive’ with the practice of the Body - Puja. With every in-breath, receiving the current and going through each part of the body and reminding it to be engaged, to come alive. With every out-breath, releasing, letting go of the day and all that may have accumulated. 
+The Body Puja is an activity to enliven the body to support conductivity. Doing a body puja is simply a practice to remind us to wake up every cell to feel and conduct the Divine Current - whether to be in the toes, the spine, the fingertips, the pelvis, the neck, the forehead, the shoulders, the chest or heart center - coming alive whole-bodily. Allow yourself to come ‘alive’ with the practice of the Body - [[Puja]]. With every in-breath, receiving the current and going through each part of the body and reminding it to be engaged, to come alive. With every out-breath, releasing, letting go of the day and all that may have accumulated. 
 
 Here is a detailed description of a Body Puja.
 
 > [!QUOTE] Jessa O' My Heart
-> *"The body is a vegetative function. it is not alive, it must be animated through conductivity; yielding everything via the breath to and from infinity. Puja is an Eastern term meaning 'clearing the build up of negative energy'. The Body Puja, therefore, is a supportive activity of [[A0017|animation]] of the gross-vital form."*
+> *"The body is a vegetative function. it is not alive, it must be animated through conductivity; yielding everything via the breath to and from infinity. [[Puja]] is an Eastern term meaning 'clearing the build up of negative energy'. The Body Puja, therefore, is a supportive activity of [[A0017|animation]] of the gross-vital form."*
 #### Body Puja Exercise:
 
-Begin with a clearing drink, for example the Psychic Clearing Collection or the Energy House, and place a prayer of intention for yourself on the Stargate Box with some 'puja' vials. Begin the Body Puja by reaching "infinitely above" with both arms, extending and stretching, allowing yourself to feel and seeing in the mind's eye the [[A0007|Divine Star]] or Light above, breathing and allowing this light to enter and wash over the auric field. Continue to feel your prayer or intention on the Stargate Box and be conscious of your breath. Feel the infinite space and infinite energy beginning to be received by your gross-vital form.
+Begin with a clearing drink, for example the [[Psychic Clearing Collection]] or the Energy House, and place a prayer of intention for yourself on [[The Stargate Box|the Stargate Box]] with some 'puja' vials. Begin the Body Puja by reaching "infinitely above" with both arms, extending and stretching, allowing yourself to feel and seeing in the mind's eye the [[A0007|Divine Star]] or Light above, breathing and allowing this light to enter and wash over the auric field. Continue to feel your prayer or intention on [[The Stargate Box|the Stargate Box]] and be conscious of your breath. Feel the infinite space and infinite energy beginning to be received by your gross-vital form.
 
 Massage the top of the head, the Crown Chakra and the entire head - allowing the brainmind to expand from the cramped position. Continue to breathe deeply and allow the release of all stress and head-pressure that we suffer day-to-day.
 
@@ -168,7 +164,7 @@ It is important to consider a healthy lifestyle involving diet and conscious exe
 And remember... you aren't going to eat your way to Heaven, so don't be fanatical about it! Simply understand that these things are essential to a life of awakening and growth.
 
 > [!QUOTE] Jessa O'My Heart
-> "Eventually most of us die of enervation and toxicity if we live long enough, this is when the gross vital is no longer animated by the etheric dimension. We can shorten our time to such an event or we can probably lengthen it some bit if we have right living habits that minimise toxic intake; e.g. eating organic fresh food and drink and wearing organic, all of which do not contain chemical residue and can go a long way to minimizing toxicity. Enervation takes place when people constantly throw off energy down the [[Frontal Line]]. Enervation can be limited by consciously finding ways to refresh ourselves during the day and not being given to constantly throwing energy off through our hands and feet and keeping our tongues pressed to the roof of the mouth and minimizing our speech. (Refer to: ' [[Are You Talking To Me?]]' in "The Will of God is the Obligation to Love",) Being in public places can be costly, often these untransformed environments suck the energy out of our feet. Going into strange places can 'corrupt' our energy. (Useful to use the Psychic Clearing Collection and when dealing specifically with different homes the 'Wooden Indian' Disc.) So try not to over extend our visit to public spaces. Take note when we suddenly feel 'whacked out' and our bright lively condition is no longer supported, this is when we must retreat to sanctuary for recovery and renewal. Also engaging appropriate exercise can be essential for establishing the flow of current through the gross vital form, through the conductivity that the exercise represents.
+> "Eventually most of us die of enervation and toxicity if we live long enough, this is when the gross vital is no longer animated by the etheric dimension. We can shorten our time to such an event or we can probably lengthen it some bit if we have right living habits that minimise toxic intake; e.g. eating organic fresh food and drink and wearing organic, all of which do not contain chemical residue and can go a long way to minimizing toxicity. Enervation takes place when people constantly throw off energy down the [[Frontal Line]]. Enervation can be limited by consciously finding ways to refresh ourselves during the day and not being given to constantly throwing energy off through our hands and feet and keeping our tongues pressed to the roof of the mouth and minimizing our speech. (Refer to: ' [[Are You Talking To Me?]]' in "[[The Will Of God Is The Obligation To Love|The Will of God]] is the Obligation to Love",) Being in public places can be costly, often these untransformed environments suck the energy out of our feet. Going into strange places can 'corrupt' our energy. (Useful to use the [[Psychic Clearing Collection]] and when dealing specifically with different homes the 'Wooden Indian' Disc.) So try not to over extend our visit to public spaces. Take note when we suddenly feel 'whacked out' and our bright lively condition is no longer supported, this is when we must retreat to sanctuary for recovery and renewal. Also engaging appropriate exercise can be essential for establishing the flow of current through the gross vital form, through the conductivity that the exercise represents.
 > 
 > We do all of this right living to limit enervation and toxicity and those truly engaged in transcending the 'dream of existence' require a long and healthy life."
 ### Conscious Space at Home and at Work
@@ -182,7 +178,7 @@ compromise our 'feeling capacity' and receptivity. For example, trying to drink 
 > [!QUOTE] Jessa O' My Heart
 > “A conscious space is one that has been tended to, it shows the aspect of care in terms of dusted surfaces, clear of clutter and other such qualities. A conscious space is not merely clean and tidy, which can appear quite stark of human involvement, it just must show that the environment has been tended to with 'feeling' and 'energy'. There is a level of inspiration emanating from such a space. This is then a sanctuary space, free of the 'downtown' noise and chaos; calm, peacefulness and renewal pervade the conscious space. The conscious space is a radiant field of energy, everything glows within that mentality.
 > 
-> Create a conscious space that is set aside for 'meditation' practices: 'Meditation' meaning sitting down formally and enjoying the bliss (not trying to get anywhere) that is 'happiness' as an exercise. This could be called 'sacred space'. For formal meditation, obviously time needs to be set aside for this and other enjoyments, we can't always be engaged in 'business' matters. We need to daily make use of Arranging 192 to clear us and make us ready for receptivity; sitting within the radiant field of the Product. The engagement with the Product cannot be merely perfunctory (going through some facile process). We must be "drifting in a deeper land" (Adi Da statement) than simply the downtown politics of everyday life, then we maybe connecting to the deep profundity of Only God". 
+> Create a conscious space that is set aside for 'meditation' practices: 'Meditation' meaning sitting down formally and enjoying the bliss (not trying to get anywhere) that is 'happiness' as an exercise. This could be called 'sacred space'. For formal meditation, obviously time needs to be set aside for this and other enjoyments, we can't always be engaged in 'business' matters. We need to daily make use of Arranging 192 to clear us and make us ready for receptivity; sitting within the radiant field of the Product. The engagement with the Product cannot be merely perfunctory (going through some facile process). We must be "drifting in a deeper land" ([[Adi Da]] statement) than simply the downtown politics of everyday life, then we maybe connecting to the deep profundity of Only God". 
 
 So create a space or area where you can receive the energies and share them with others, away from the 'commotions' of daily life. Enhance this space by including flowers, perhaps a candle, beautiful pictures, comfortable seating, light colours and of course a clean and pristine environment both physically and psychically!
 ### Conscious Sleep
@@ -206,7 +202,7 @@ The point of working to develop this is not to become fascinated in the realms o
 
 The 'Clair' Energies are found as pink vials in the First Threshold Pack, in the Second Threshold Pack as blue vials and in The Sixth Sense Collection as Radiant Realm blue wands.
 
-As you work with the Clair Energies, you may begin to notice the capacity of [[Real Intelligence]] flowing freely through you, to inform you, to move you - simply awakening to Grace as the motivating current. As identification is lifted from the mortal form, these inherent intuitive capabilities are awakened.
+As you work with the Clair Energies, you may begin to notice the capacity of [[Real Intelligence]] flowing freely through you, to inform you, to move you - simply awakening to [[Grace]] as the motivating current. As identification is lifted from the mortal form, these inherent intuitive capabilities are awakened.
 
 Often you may find that one of these psychic capacities will be stronger than another. Therefore, don't be disheartened if you don't seem to have clear 'visions', instead you may have a stronger 'intuitive knowing' or perhaps you literally 'hear what to say'. Either way, remember to trust and allow the way through to be revealed.
 
@@ -244,7 +240,7 @@ We may also find it useful to share a moment discovering the Energies with other
 
 ##### The Total Pattern Of Relations
 
-There is the total pattern of relations, of which we are part of this total pattern. We need to engage life as this total pattern and not ever create the illusion that we can disengage. This is what Adi Da calls, "avoiding relationship?" An attempt to disengage from the total pattern. All that is, all is 'one'.. As we feel and observe the world, it is a 'oneness' of relations. We only know ourselves as this total pattern, apart from this, there is no such thing as a relationship.
+There is the total pattern of relations, of which we are part of this total pattern. We need to engage life as this total pattern and not ever create the illusion that we can disengage. This is what [[Adi Da]] calls, "avoiding relationship?" An attempt to disengage from the total pattern. All that is, all is 'one'.. As we feel and observe the world, it is a 'oneness' of relations. We only know ourselves as this total pattern, apart from this, there is no such thing as a relationship.
 
 ##### Holding Attention At The Root Of The Nose
 
@@ -254,7 +250,7 @@ Then, the seat of consciousness relative to the body is at the root of the nose,
 
 - 'Clearing' from the day, or after you've been involved in some activities. Eg. shopping, phone calls, computer work, movies etc...Literally "stay bright" and take 5 minutes to call through your clearing waters or receive a few wand energies. It doesn't take much!
 
-- Put things on the Stargate Box, both to 'clear the way' for whatever you are involved in and to support your own transformation. If you witness something about yourself then put it on the Stargate Box to help you penetrate that karmic limitation and remember something greater!
+- Put things on [[The Stargate Box|the Stargate Box]], both to 'clear the way' for whatever you are involved in and to support your own transformation. If you witness something about yourself then put it on [[The Stargate Box|the Stargate Box]] to help you penetrate that karmic limitation and remember something greater!
 
 - Have a drink of your Energy House (or other large products if you have them) as soon as you come into the House. Treat your home as 'sanctuary'.
 
@@ -262,7 +258,7 @@ Then, the seat of consciousness relative to the body is at the root of the nose,
 
 - Read Ecstatic Literature. Take 'moments' to include prayer, a short reading or poem, or simply take 5 minutes out and read a passage.
 
-- Say 'Grace'. A simple breath in feeling and gratitude before you eat. Include a water or reading if in appropriate company. Remember also to 'bless' the food with the relevant energies.
+- Say '[[Grace]]'. A simple breath in feeling and gratitude before you eat. Include a water or reading if in appropriate company. Remember also to 'bless' the food with the relevant energies.
 
 - 'The Voice of Praise'. Practice and observe 'right speech'. Feel the difference when you bring 'positive', heartfelt communication.
 
@@ -270,7 +266,7 @@ Then, the seat of consciousness relative to the body is at the root of the nose,
 
 From the different practices supportive of this Hermetic Art that are written about here, the intention is for you to begin to 'inspect' your own relationship to this process of 'Real Life' and be inspired to live from a greater point of view.
 
-Therefore, consider your own practice and consider ways that you can bring more consciousness of your way of life, including the 'Mystery', this practice of 'Hermetic Living' more and more.
+Therefore, consider your own practice and consider ways that you can bring more consciousness of your way of life, including the '[[A0023|Mystery]]', this practice of 'Hermetic Living' more and more.
 
 Remember also, as you begin to awaken in this process, people will begin to notice. You have a responsibility to be a living demonstration and inspiration to others of a greater possibility! You must walk your talk.
 
@@ -284,7 +280,7 @@ Everyone of us is 'alone in God' and ultimately we have to find our own relation
 > 
 > The different Energies are not remedies, therefore, the relationship to them is not one of 'let's take an aspirin and it'll take away the problem'. We need to understand that the products are awakening us to Real Feeling and Real Responsibility as human beings. In actual fact, we begin to realise that nothing is 'outside of us' and therefore, no one or no circumstance is to blame for our unhappiness.
 > 
-> Engaging the Products becomes a matter of restoring our feeling connection to the prior condition, the mystery, or the Divine, and not about negating our responsibility and dealing with a supposed problem by simply 'taking it away'. This restoration to our True Condition is the Gift that then allows us to pass through whatever is arising without the usual responses of fear, doubt or panic etc. We discover an unwavering strength as we align to Consciousness rather than the childish disposition that simply cries out for whatever 'difficulty' is arising to be magically taken away.
+> Engaging the Products becomes a matter of restoring our feeling connection to the prior condition, the mystery, or the Divine, and not about negating our responsibility and dealing with a supposed problem by simply 'taking it away'. This restoration to our True Condition is the Gift that then allows us to pass through whatever is arising without the usual responses of fear, doubt or panic etc. We discover an unwavering strength as we align to [[Consciousness]] rather than the childish disposition that simply cries out for whatever 'difficulty' is arising to be magically taken away.
 > 
 > Jessa O'My Heart
 

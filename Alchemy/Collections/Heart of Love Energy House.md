@@ -12,7 +12,7 @@ The heart in its awakened state is the prior gnosis - the true awakening to the 
 
 - **A Time of Change**: We are entering the dawn of the Age of Light, a time of global change where old structures dissolve and the mind surrenders to the Feeling of the Heart. Everything may seem to be accelerating to force this transformation.
     
-- **Purpose**: The House of the Energy of the Heart of Love infuses our lives with a current of life to support us in meeting this intensity. It allows us to recover from the demands placed upon us and helps us participate in the spirit of this change in Consciousness.
+- **Purpose**: The House of the Energy of the Heart of Love infuses our lives with a current of life to support us in meeting this intensity. It allows us to recover from the demands placed upon us and helps us participate in the spirit of this change in [[Consciousness]].
     
 - **Placement**:
     
@@ -105,7 +105,7 @@ There are four upper directional cards placed on the roof of the Energy House. T
     
     - The magic beans grew vigorously overnight to reach the heavens and are a symbol of abundant growth. The East also represents growth and renewal.
         
-- **WEST: Snowflake - Snowflake**
+- **WEST: [[Snowflake]] - [[Snowflake]]**
     
     - This energy is intended as a powerful cleansing "[[puja]]" to eradicate all negative energetics. It is about [[elimination]], allowing for a fresher participation in our relational existence, like snow as it falls: peaceful, silent, serene, and timeless.
         
@@ -116,8 +116,8 @@ There are four upper directional cards placed on the roof of the Energy House. T
 | ---------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Central (8)**        |                    | Arrangement 157 - [[A0157\|The Solid Cosmic Heart]]<br><br>• The Seed of Mineral Life.<br><br>• Effect: Makes feeling the current of Love a possibility. It is the pulse of Love contained in this form, a pulse of Heart opening.                                                                                                          |
 | **Position 1**         |                    | Arrangement 133 - [[A0133\|The Intelligence of the Heart]]<br><br>• The Transcendental [[A0437\|Sun]] appears in vision; the Holy Spirit initiates the form and brings it to life.<br><br>• The right side of the Heart brings volume to "mental" life; that intelligence is the volume of life itself.                                     |
-| **Position 2**         |                    | • [[A0158]] - The Corporeal Octahedral Nucleus: The seeding of the Pulsating seed Heart of Love Current—initiating, igniting. Effect: Release of a new secretion, the Anthropocosmic possibility of a new form.<br><br>• [[A0146]] - [[A0146\|The Royal Pharaonic Throne]]: The Throne of the World. It appears as a corridor to the Touch. |
-| **Position 3**         |                    | [[A0051]] - [[A0051\|The Forces of the Present Moment]]<br><br>• These forces are first a coming to life as sensation—everything is felt presently. The current of Volumetric Intelligence is initiated as a felt and tangible experience of Awakening.                                                                                     |
+| **Position 2**         |                    | • [[A0158]] - The Corporeal Octahedral Nucleus: The seeding of the Pulsating seed Heart of Love Current—initiating, igniting. Effect: Release of a new secretion, the Anthropocosmic possibility of a new form.<br><br>• [[A0146]] - [[A0146\|The Royal Pharaonic Throne]]: [[A0146|The Throne of the World]]. It appears as a corridor to the Touch. |
+| **Position 3**         |                    | [[A0051]] - [[A0051\|The Forces of the Present Moment]]<br><br>• These forces are first a coming to life as sensation—everything is felt presently. The current of [[Volumetric Intelligence]] is initiated as a felt and tangible experience of Awakening.                                                                                     |
 | **Position 4**         |                    | [[A0118]] - [[A0118\|The Revelation of Memphis]]<br><br>• Opens the Heart Center. Tunnel of light forward and to the right. The Heart Current on the right side, awakening the dimension of "Feeling".                                                                                                                                      |
 | **Position 5**         |                    | [[A0138]] - Action of Φ−1 (PHI)<br><br>• Dispersion of the Heart Center in four directions.                                                                                                                                                                                                                                                 |
 | **Position 6**         |                    | [[A0113]] - The Word is the Root of Heaven<br><br>• The Word is the Root of Heaven. When the root of Action is Radiance = Love. Action is Love - Love is Action.<br><br>• Effect: Activates the current, ignites the Creative Force.                                                                                                        |

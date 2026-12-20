@@ -2,7 +2,6 @@
 
 | Note                                                                                          | Added        |
 | --------------------------------------------------------------------------------------------- | ------------ |
-| [[HyperDrive/Alchemy/Energies/Untitled.md\|Untitled]]                                         | Jan 14, 2026 |
 | [[HyperDrive/Alchemy/Energies/Glastron Adaptation.md\|Glastron Adaptation]]                   | Jan 14, 2026 |
 | [[HyperDrive/Alchemy/Energies/Central Coagulating Activity.md\|Central Coagulating Activity]] | Jan 14, 2026 |
 | [[HyperDrive/Alchemy/Energies/Phone Talk.md\|Phone Talk]]                                     | Jan 14, 2026 |

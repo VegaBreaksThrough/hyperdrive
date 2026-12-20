@@ -8,7 +8,7 @@ In perfect identification with the Divine, at last *Only God* stands out, and no
 
 
 Divine madness refers to the state of being beyond conventional reason and logic, where one is completely immersed in the ecstatic experience of the Divine. It is a form of spiritual intoxication, where the individual transcends ordinary understanding and operates from a place of pure love and inspiration.
--The Will Of God Is The Obligation To Love
+-[[The Will Of God Is The Obligation To Love]]
 
 ---
 

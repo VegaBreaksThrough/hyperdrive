@@ -48,13 +48,13 @@
 “As above, so below.” This energy refers to the current process of working these two aspects, like stone to gold. The process of transforming ordinary chemistry into the chemistry of illumination is work that requires fire, heat, pressure, and awakening through spiritual crisis. Therefore, the “Alchemy” of this matter is contained within this Vial.
 
 ### **Alkahest**
-“Alkahest” here refers to the real universal alchemical solvent. In the contemplation of the vision, blue flames appeared resting on the crown of the head and above. It appeared as the literal burning of what was required for the transformation of the higher mind. While witnessing this, the smell of sulfur arose, producing what seemed almost like a chemical burn in the subtle plane.
+“[[Alkahest]]” here refers to the real universal alchemical solvent. In the contemplation of the vision, blue flames appeared resting on the crown of the head and above. It appeared as the literal burning of what was required for the transformation of the higher mind. While witnessing this, the smell of sulfur arose, producing what seemed almost like a chemical burn in the subtle plane.
 
 ### **Bath of Stars**
-This refers to the Philosopher’s work, for example, transformation: the principle of activating and energizing the process of illumination at a cellular level. Here, the Philosopher refers to the Alchemist: the true form, whose inherent disposition is love, as opposed to the ordinary Philosopher whose disposition is based on doubt about love.
+This refers to the Philosopher’s work, for example, transformation: the principle of activating and energizing the process of illumination at a cellular level. Here, the Philosopher refers to [[A1441|the Alchemist]]: the true form, whose inherent disposition is love, as opposed to the ordinary Philosopher whose disposition is based on doubt about love.
 
 ### **Celestial Dew**
-In the vision, drops of water appeared from the heavens. Each drop reminded me of the tears of the Divine, each drop being a drop of the essence of love itself. The energy of “Celestial Dew” is perfect nourishment.
+In the vision, drops of water appeared from the heavens. Each drop reminded me of the tears of the Divine, each drop being a drop of the essence of love itself. The energy of “[[Celestial Dew]]” is perfect nourishment.
 
 ---
 
@@ -64,7 +64,7 @@ In the vision, drops of water appeared from the heavens. Each drop reminded me o
 Upon witnessing this energy, an alchemical explosion seemed to occur, throwing out black debris that could be understood as the fixed nature of the usual structure.
 
 ### **Herb of Saturn**
-A tasting of illumination. The vibrational current of “Herb of Saturn” is to receive and taste the illuminated form.
+A tasting of illumination. The vibrational current of “[[Herb of Saturn]]” is to receive and taste the illuminated form.
 
 ### **Mercurial Vinegar**
 The energy of purified mercury, added to the [[philosophical water]], gives you the prime material to begin the initial process. Vinegar is the bitter—bringing the bitter with the sweet allows for the true mixture.

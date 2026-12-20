@@ -874,7 +874,7 @@ No One Will Remain Untouched
 
 Forging The Sphere Within The Square
 
-Life In The Crucible
+Life In The [[Crucible]]
 
   
 
@@ -922,7 +922,7 @@ The Wheel Keeps On Burning
 
 All That Binds Burns In Yielding
 
-Last Gasp At The OK Corral
+Last Gasp At The [[Full Of Holes At The OK Corral|OK Corral]]
 
 The Holograms Of Time
 
@@ -978,7 +978,7 @@ Dancing On A Hotplate
 
 Warmth Melts Through The Ice (It became: Warmth Through The Ice)
 
-Heart Of Space
+[[A0012|Heart Of Space]]
 
 Touch-Down In The Galaxy
 
@@ -1117,7 +1117,7 @@ Out Of The Sun Under A Tree
 
 Just A Little Bit More
 
-Better Go With The Flow
+[[Better Go With The Flow]]
 
 Only By Me
 
@@ -1153,7 +1153,7 @@ Haven’t We Seen This Mulberry Bush Before
 
 Rocking The Bye Bye Ants
 
-Lost In The Quantum Vacuum
+Lost In The [[A0192|Quantum Vacuum]]
 
 Time To Lose Face
 

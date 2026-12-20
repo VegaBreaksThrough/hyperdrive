@@ -4,6 +4,6 @@ We are set up for the ready-set-go posture through the instilled contemplation o
 
 We are convinced absolutely by the belief that we are this one and that there are other ones and this carries with it severe implications of mortality and suffering unto death.
 
-Our relationship to Truth, relieves us of being that one who must live and must die and blows the welcome
+Our relationship to [[Truth]], relieves us of being that one who must live and must die and blows the welcome
 
 winds of release through the overwhelmed and distressed one who lies in bed at night listening to his Teddy Bear.

@@ -2,7 +2,6 @@
 
 | Note                                                                                             | Modified               |
 | ------------------------------------------------------------------------------------------------ | ---------------------- |
-| [[HyperDrive/Alchemy/Energies/Untitled.md\|Untitled]]                                            | Jan 14, 2026, 11:15 PM |
 | [[HyperDrive/Alchemy/Collections/Golden Pack of Manifestation.md\|Golden Pack of Manifestation]] | Jan 14, 2026, 11:15 PM |
 | [[HyperDrive/Alchemy/Arrangements/A0031.md\|A0031]]                                              | Jan 14, 2026, 11:08 PM |
 | [[HyperDrive/Alchemy/Arrangements/A0035.md\|A0035]]                                              | Jan 14, 2026, 11:08 PM |

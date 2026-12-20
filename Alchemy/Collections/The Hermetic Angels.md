@@ -4,7 +4,7 @@ aliases:
 tags:
   - Index
 ---
-The Hermetic Angels are Powers (see [[ƒ00#SINGING THE SECRET HYMN]])
+The Hermetic Angels are [[Powers]] (see [[ƒ00#SINGING THE SECRET HYMN]])
 
 [[Angel Of Good]]
 [[Angel Of Continence]]

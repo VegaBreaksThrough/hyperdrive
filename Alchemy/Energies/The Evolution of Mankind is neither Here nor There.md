@@ -2,4 +2,4 @@ Every day we have an opportunity to make right our relationship to all matters. 
 
 ---
 
-1. Adi Da Samraj
+1. [[Adi Da|Adi Da Samraj]]

@@ -1,6 +1,4 @@
 ---
-tags:
-  - TagDelete
 Astrology: "[[Aquarius]]"
 Biddy Tarot: https://biddytarot.com/tarot-card-meanings/major-arcana/star/
 ---

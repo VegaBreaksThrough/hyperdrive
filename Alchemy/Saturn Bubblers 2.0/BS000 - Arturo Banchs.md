@@ -66,7 +66,7 @@ arrangement: "[[A0463]]"
 
 ### 4. Maestros no visibles
 - [[P0001]] : Mariana Isabel Banchs Gil
-- [[P0011]] : Carl Jung
+- [[P0011]] : [[Carl Jung]]
 - [[P0014]] : Mikao Usui
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0016]] : Chamán Abuelo Bolívar
@@ -79,8 +79,8 @@ arrangement: "[[A0463]]"
 - [[P0203]] : Donald J. Trump
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0513]] : Joseph Hubertus Pilates
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0681]] : Howard Sasportas
 

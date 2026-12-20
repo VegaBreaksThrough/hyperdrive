@@ -32,21 +32,21 @@ This being the sub-atomic structure of the electric field within the Proton. Hol
 
 # Neutron
 
-_Neutron,_ or neutral energy, i.e. neither the + proton, or male force of Consciousness, nor the -- electron, or feminine force, or actualiser. The _neutron_ is neutral, thus it is beyond + or -, beyond male or female, thus beyond all duality.
+_Neutron,_ or neutral energy, i.e. neither the + proton, or male force of [[Consciousness]], nor the -- electron, or feminine force, or actualiser. The _neutron_ is neutral, thus it is beyond + or -, beyond male or female, thus beyond all duality.
 
-The vision that was witnessed was the Sacrifice or Cross of Christ, and the felt response was that of perfect submission. Thus this _energy_ is about perfect submission of the Body as Love - yielded to one's existence, neither moving to the left nor right, neither assuming male nor female, living as the already submitted form of Eternal Life. Thus the true beginnings of the Immortal Form.
+The vision that was witnessed was the [[Sacrifice]] or Cross of Christ, and the felt response was that of perfect submission. Thus this _energy_ is about perfect submission of the Body as Love - yielded to one's existence, neither moving to the left nor right, neither assuming male nor female, living as the already submitted form of Eternal Life. Thus the true beginnings of the Immortal Form.
 
 Submission-Life of Sacrifice, thus Confessed as Happiness (Beyond action and reaction)
 
-The _Neutron_ thus is the perfection of the dissolution of Separative Self, which can only exist in the creation of dualities. (The moment of separation and identification with the separative one is the moment of recoil from Perfect Submission. The separative one is the disposition of forgetfulness, and thus through fear is driven into the separative position of male female, left - right, in - out, self and other. Which is the knot of fear of mortal form.) Thus the energy of _Neutron_ brings us to the reawakening of Remembrance to the Truth of us as our Eternal Form, beyond all dualities, into the Recognition that Only God stands out.
+The _Neutron_ thus is the perfection of the dissolution of Separative Self, which can only exist in the creation of dualities. (The moment of separation and identification with the separative one is the moment of recoil from Perfect Submission. The separative one is the disposition of forgetfulness, and thus through fear is driven into the separative position of male female, left - right, in - out, self and other. Which is the knot of fear of mortal form.) Thus the energy of _Neutron_ brings us to the reawakening of [[Remembrance]] to the [[Truth]] of us as our Eternal Form, beyond all dualities, into the Recognition that Only God stands out.
 
 # Electron
 
-The Electron is the very active energy, the birthing current, the actualiser, the feminine creative force that combines with the dust particle of the Proton Structure to bring forth manifest existence. Thus this _energy_ of _Electron_ is the very active principle of Creation itself.
+The Electron is the very active energy, the birthing current, the actualiser, the feminine creative force that combines with the dust particle of the [[Proton Structure]] to bring forth manifest existence. Thus this _energy_ of _Electron_ is the very active principle of Creation itself.
 
 # East Neutron
 
-Bring the [East] or renewing energy and combine it with the _Neutron_. In the witnessing, this reveals the vision of the Divine Finger Resting on one point. That point is the Self Point on the Right side of the Heart - the terminal point of the universe, the point the Divine enters the soul. Thus this _energy_ is affecting the Whole Body by the touch of God, and by this touch, initiating the Remembrance of the Heart's Recognition of Love.
+Bring the [East] or renewing energy and combine it with the _Neutron_. In the witnessing, this reveals the vision of the Divine Finger Resting on one point. That point is the Self Point on the Right side of the Heart - the terminal point of the universe, the point the Divine enters the soul. Thus this _energy_ is affecting the Whole Body by the touch of God, and by this touch, initiating the [[Remembrance]] of the Heart's Recognition of Love.
 
 # West Neutron
 
@@ -54,9 +54,9 @@ This _energy_, moving into relationship with the submitted disposition of the _N
 
 # North and South Neutron
 
-As witnessed, the [South] representing the unconsciousness below, when combined with _Neutron,_ becomes an _energy_ of Radiant Light exploding downward, into what is obviously the Spider Realm that takes hold in that unconscious space. Thus the Spider is out of unconsciousness.
+As witnessed, the [South] representing the unconsciousness below, when combined with _Neutron,_ becomes an _energy_ of Radiant Light exploding downward, into what is obviously the Spider Realm that takes hold in that unconscious space. Thus the [[A0185|Spider]] is out of unconsciousness.
 
-The [North,] combining with the _Neutron,_ exploding upward, returning attention to the God Light, almost appears in the witnessing as the resurrection of the form, from the position of being bowed over into unconscious life, to the free standing, stretched out position and resurrection of Consciousness into Eternal Life.
+The [North,] combining with the _Neutron,_ exploding upward, returning attention to the God Light, almost appears in the witnessing as the resurrection of the form, from the position of being bowed over into unconscious life, to the free standing, stretched out position and resurrection of [[Consciousness]] into Eternal Life.
 
 # Minus North, South, East and West Energies
 
@@ -68,7 +68,7 @@ Minusing the [North] wing of the Cross of the _Neutron_ forces the Radiant _ener
 
 # Minus South Neutron
 
-Minusing the [South] wing of the Cross held within the _Neutron_, this is the alchymeic process of awakening penetrating Consciousness, or the male aspect. In the witnessing, when minusing the South, the unconscious energy of below, or the spider realms, are made non-existent. The _energy_ explodes upwards from the horizontal above to the highest point, forcing the Radiant Light, and thus attention, to move infinitely above.
+Minusing the [South] wing of the Cross held within the _Neutron_, this is the alchymeic process of awakening penetrating [[Consciousness]], or the male aspect. In the witnessing, when minusing the South, the unconscious energy of below, or the spider realms, are made non-existent. The _energy_ explodes upwards from the horizontal above to the highest point, forcing the Radiant Light, and thus attention, to move infinitely above.
 
 # West Neutron
 
@@ -162,7 +162,7 @@ _Causal Concomitant_ is a transformer this _energy_ relates to the causal dimens
 
 # Slow Gold
 
-The alchymised essence of Gold is strength, is the purity of the Divine Form. _Slow Gold_ takes it beyond space and time. Thus combining these _energies, Slow Gold_ creates the Divine Space and holds it beyond time and space, thus creates and enhances the Heart of Space.
+The alchymised essence of [[Gold]] is strength, is the purity of the Divine Form. _Slow Gold_ takes it beyond space and time. Thus combining these _energies, Slow Gold_ creates the Divine Space and holds it beyond time and space, thus creates and enhances the [[A0012|Heart of Space]].
 
 # Slow Chromium
 
@@ -220,7 +220,7 @@ The Red-Back energy appeared when witnessing the unconscious disposition where o
 
 Again witnessing the disposition where the spider takes hold in the unconscious, this disposition reflects in the nature of this spider, which is to create a way of trapping its prey and drawing it into the hidden doorway that covers the hole of its trap. In other words, the unexpected hidden trap that catches and then overwhelms its prey embracing fear paralyses its victim. This disposition can be witnessed in the human form where people draw others, in their determination and protection of self, into their own hidden, unconscious, aberrated states. Thus trying to draw all things into the disposition of fear. People who get drawn into such spaces are generally naive, unaccountable, and unconscious, and thus available to be overwhelmed by such poison.
 
-In the witnessing, it was seen that the Doorway to Hell literally had the Trapdoor Spider over it, sucking people in, through their sympathetic unconscious movement, into the hellish emotions of the untransformed, where fear is clung to as the essence of existence, and love is forgotten here. The Spider became more active as we began to move through these Doorways within the world. Again, the reflection of more people either sympathetically moving against the Light, or the liberation of people beginning to move out of Hell.
+In the witnessing, it was seen that the [[Doorway To Hell|Doorway to Hell]] literally had the Trapdoor Spider over it, sucking people in, through their sympathetic unconscious movement, into the hellish emotions of the untransformed, where fear is clung to as the essence of existence, and love is forgotten here. The [[A0185|Spider]] became more active as we began to move through these Doorways within the world. Again, the reflection of more people either sympathetically moving against the Light, or the liberation of people beginning to move out of Hell.
 
 # Tarantula Nebula
 
@@ -260,7 +260,7 @@ The inspiration for this _energy_ was the witnessing of sophisticated technical 
 
 # Combinatorial Solar Actinide Zombie
 
-This _energy_ is to deal with the enormous density locked within the unconscious structure of the conventional form. It is based on heavy radioactive metals - actinide refers to a group of the most dense elemental forms. Energetically, the light beginning to penetrate even the densest of substances within this Earth structure. Therefore moving the conventional form and breaking it now to begin to activate the process of conductivity. (Conductivity is the process of reception and release of the Infinite Current, awakening the mortal structure to its true capacity of Divine Enlightenment.)
+This _energy_ is to deal with the enormous density locked within the unconscious structure of the conventional form. It is based on heavy radioactive metals - actinide refers to a group of the most dense elemental forms. Energetically, the light beginning to penetrate even the densest of substances within this Earth structure. Therefore moving the conventional form and breaking it now to begin to activate the process of conductivity. ([[Conductivity]] is the process of reception and release of the Infinite Current, awakening the mortal structure to its true capacity of Divine Enlightenment.)
 
 # A.D.D. Elixir
 
@@ -272,13 +272,13 @@ Energetically, this _energy_ deals with the total pressure that is the consequen
 
 # Future Future
 
-This _energy_ relates to the terror and concern that arises out of our projection into the unknown, the uncertainty, the mystery, of what is to come. When the grip of fear overwhelms the Heart of Love, one draws the lessons to oneself to have this fear understood. Thus _Future Future_ is the gift of enabling us to learn to trust in a greater process, that Grace _is_ operative, and to cling to that recognition and release into the infinitely unknowable matter of the Living Divine.
+This _energy_ relates to the terror and concern that arises out of our projection into the unknown, the uncertainty, the mystery, of what is to come. When the grip of fear overwhelms the Heart of Love, one draws the lessons to oneself to have this fear understood. Thus _Future Future_ is the gift of enabling us to learn to trust in a greater process, that [[Grace]] _is_ operative, and to cling to that recognition and release into the infinitely unknowable matter of the Living Divine.
 
 In learning such trust, the karmic lessons begin to be dissolved prior to their manifestation at the level of the gross physical life.
 
 # Glucose Browning
 
-Being alive in this human physical form, has a 'Catch 22' liability, in that for every in-breath, in order to maintain life, we receive oxygen (oxygen is required to initiate the conversion process of sugars, which provides nourishment of the blood to carry). As one knows, pure oxygen creates fire, so for every in-breath, to stay alive costs us. We begin to burn, or age, the flesh form. This process is unavoidable, if one is to maintain life at all. Thus energetically, this _vial_ is to enhance in slowing the consequence of such an essential process to enable us the time that is essential, if we are to pass through the process of whole body transformation in Consciousness with this lifetime. May it be so.
+Being alive in this human physical form, has a 'Catch 22' liability, in that for every in-breath, in order to maintain life, we receive oxygen (oxygen is required to initiate the conversion process of sugars, which provides nourishment of the blood to carry). As one knows, pure oxygen creates fire, so for every in-breath, to stay alive costs us. We begin to burn, or age, the flesh form. This process is unavoidable, if one is to maintain life at all. Thus energetically, this _vial_ is to enhance in slowing the consequence of such an essential process to enable us the time that is essential, if we are to pass through the process of whole body transformation in [[Consciousness]] with this lifetime. May it be so.
 
 # Rusting
 
@@ -290,7 +290,7 @@ Energetically, this _vial_ is to enhance and strengthen the immunity of our bodi
 
 # Chaos Sweeper
 
-Out of Jessa O' My Heart's own contemplation, it came out of a dream state. A Divine Being appeared in white clothes, doing something magical or miraculous, ordering things into a special way. It appears in the witnessing of this vision, to be ordering the essential elements into a design that would accommodate a Divine structure of the Heart of Space. Without the Divine's penetrating form, chaos is the outcome, when witnessing the usual conventional disposition, being lived without discipline at the level of attention and conscious responsibility.
+Out of Jessa O' My Heart's own contemplation, it came out of a dream state. A Divine Being appeared in white clothes, doing something magical or miraculous, ordering things into a special way. It appears in the witnessing of this vision, to be ordering the essential elements into a design that would accommodate a Divine structure of the [[A0012|Heart of Space]]. Without the Divine's penetrating form, chaos is the outcome, when witnessing the usual conventional disposition, being lived without discipline at the level of attention and conscious responsibility.
 
 # Metabolism
 
@@ -366,7 +366,7 @@ The enzyme that is used in genetic engineering that can transmute RNA to double-
 
 # Sexual Attractiveness
 
-To allow the whole body to yield to the penetrative force of Consciousness.
+To allow the whole body to yield to the penetrative force of [[Consciousness]].
 
 # Projection of Death
 

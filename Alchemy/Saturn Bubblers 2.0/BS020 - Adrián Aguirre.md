@@ -79,7 +79,7 @@ arrangement: "[[A0463]]"
 
 ### 4. Maestros no visibles
 - [[P0002]] : SPDA Santiago
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0016]] : Chamán Abuelo Bolívar
 - [[P0017]] : Taita Óscar Giovanni Queta
@@ -93,8 +93,8 @@ arrangement: "[[A0463]]"
 - [[P0345]] : Ludwig Van Beethoven
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
-- [[P0631]] : Allan Kardec
+- [[P0425]] : [[Aleister Crowley]]
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0708]] : Juan Carlos Dao
 - [[P0709]] : Juan Carlos Antillano
 

@@ -1,1 +1,1 @@
-Nettoyage Total(Contenant; [[A0168]], [[A0186]], Soulfire of the House Five-Sky)
+Nettoyage Total(Contenant; [[A0168]], [[A0186]], [[A0168|Soulfire]] of the House Five-Sky)

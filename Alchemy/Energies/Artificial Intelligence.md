@@ -16,5 +16,5 @@ Is there a way back from all this horror? Can we storm the ‘alien citadel’ a
 So come on kiddies, follow the Pied Piper!
 
 ---
-1. q.v. The Hermes Prophecy - in the Glossary
+1. q.v. The [[A0014|Hermes Prophecy]] - in the Glossary
 2. For example the boxing promoter and criminal, Don King invited to the white house. 

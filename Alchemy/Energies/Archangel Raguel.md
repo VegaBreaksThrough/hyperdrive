@@ -7,7 +7,7 @@ aliases:
 ---
 **
 
-Is the companion of Archangel Michael on the battlefield.  While Michael leads, Raguel executes.  Therefore, his knowledge assists our intuition in discovering every corner of darkness and sheds Light on those spaces in our being so that they no longer go unnoticed.  His teaching also invites order and discipline. 
+Is the companion of [[Archangel Michael]] on the battlefield.  While Michael leads, Raguel executes.  Therefore, his knowledge assists our intuition in discovering every corner of darkness and sheds Light on those spaces in our being so that they no longer go unnoticed.  His teaching also invites order and discipline. 
 
 Keywords: equity, discipline, clearing.
 

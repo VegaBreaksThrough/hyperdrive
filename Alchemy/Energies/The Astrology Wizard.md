@@ -20,16 +20,16 @@ For the planets and Signs meaning, lookup [[The Gifts Of Jofiel]]
 ---
 Ignorance - Leo
 Grief - Cancer
-Incontinence - Gemini
+Incontinence - [[Gemini]]
 Desire - Taurus
-Injustice - Aries
-Greed - Pisces
-Deceit - Aquarius
-Envy - Capricorn
+[[Torment Of Injustice|Injustice]] - Aries
+[[Torment Of Greed|Greed]] - Pisces
+Deceit - [[Aquarius]]
+[[Torment Of Envy|Envy]] - [[Capricorn]]
 Treachery - Sagittarius
-Anger - Scorpio
-Wrecklessness - Libra
-Malice - Virgo
+[[Torment Of Anger|Anger]] - [[Scorpio]]
+Wrecklessness - [[Fire from the Heart of Alpha Librae|Libra]]
+[[Torment Of Malice|Malice]] - Virgo
 
 ---
 ### **The Main Elements of a Birth Chart**
@@ -47,7 +47,7 @@ Taking my chart as an example
 
 
 
-**The Planets**
+**The [[The Hermetic Gods|Planets]]**
 
 - Inside the circle, each planet is marked with coordinates from 1 to 30 (a low number = early in the sign, a high number = later in the sign).
     
@@ -132,7 +132,7 @@ Taking my chart as an example
 
 ### **Summary**
 
-- **Planets** = Basic drives, needs, and energies.
+- **[[The Hermetic Gods|Planets]]** = Basic drives, needs, and energies.
     
 - **Signs** = How these forces express.
     
@@ -160,7 +160,7 @@ The signs can be grouped according to different characteristics, alternating fro
 
   
 
-**Polarity**
+**[[Polarity]]**
 
 - **Positive (Masculine, Yang):** extroverted, energetic, objective, assertive
     
@@ -193,7 +193,7 @@ The signs can be grouped according to different characteristics, alternating fro
 - **[[Water]]:** emotional, intuitive, empathetic, vulnerable
     
 
-| **Sign**            | **Symbol** | **Ruler**         | **Keyword**                                                                            | **Date**                     | **Polarity** | **Modality** | **Element** |
+| **Sign**            | **Symbol** | **Ruler**         | **Keyword**                                                                            | **Date**                     | **[[Polarity]]** | **Modality** | **Element** |
 | ------------------- | ---------- | ----------------- | -------------------------------------------------------------------------------------- | ---------------------------- | ------------ | ------------ | ----------- |
 | **[[Aries]]**       | ♈︎         | Mars              | **Action**: bold, energetic, youthful, skilled at initiating action.                   | mid-March to mid-April       | yang         | cardinal     | fire        |
 | **[[Taurus]]**      | ♉︎         | Venus             | **Sense**: tenacious, pragmatic, resourceful, sensual.                                 | mid-April to mid-May         | yin          | fixed        | earth       |
@@ -217,15 +217,15 @@ The signs can be grouped according to different characteristics, alternating fro
 
   
 
-Planets symbolize different types of energy and aspects of the self. Each expresses itself in the style of the sign it occupies.
+[[The Hermetic Gods|Planets]] symbolize different types of energy and aspects of the self. Each expresses itself in the style of the sign it occupies.
 
 |**Planet**|**Symbol**|**Keyword**|**Ruled Signs**|**In the Houses**|
 |---|---|---|---|---|
 |Sun|☉|Self, will, individuality, purpose|Leo|Will, purpose, core self|
 |Moon|☾|Emotions, subconscious, instincts|Cancer|Emotional well-being, fluctuating feelings|
 |Mercury|☿|Communication, reasoning, curiosity|Gemini, Virgo|Thought processes, how we communicate|
-|Venus|♀|Love, beauty, attraction, art|Taurus, Libra|Pleasure, ability to connect|
-|Mars|♂|Action, desire, aggression, energy|Aries (Scorpio)|Risk-taking, impulsiveness, assertiveness|
+|Venus|♀|Love, beauty, attraction, art|Taurus, [[Fire from the Heart of Alpha Librae|Libra]]|Pleasure, ability to connect|
+|Mars|♂|Action, desire, aggression, energy|Aries ([[Scorpio]])|Risk-taking, impulsiveness, assertiveness|
 |Jupiter|♃|Growth, wisdom, abundance, luck|Sagittarius (Pisces)|Areas of blessing, expansion|
-|Saturn|♄|Discipline, structure, fears|Capricorn (Aquarius)|Limits, boundaries, need for structure|
+|Saturn|♄|Discipline, structure, fears|Capricorn ([[Aquarius]])|Limits, boundaries, need for structure|
 |Uranus|♅|Innovation, rebellion, awakening|Aquarius|(Continued…)|

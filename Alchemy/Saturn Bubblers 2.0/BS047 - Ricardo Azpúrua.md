@@ -69,7 +69,7 @@ arrangement: "[[A0463]]"
 
 ### 4. Maestros no visibles
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0006]] : OC
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0017]] : Taita Óscar Giovanni Queta
@@ -81,9 +81,9 @@ arrangement: "[[A0463]]"
 - [[P0349]] : Serapis Bey
 - [[P0355]] : Sanat Kumara
 - [[P0374]] : Prisca Dale
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0513]] : Joseph Hubertus Pilates
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P1089]] : Henry Kissinger
 - [[P1393]] : Luisa Elena Sucre
 - [[P1394]] : Maria Angelicoussis

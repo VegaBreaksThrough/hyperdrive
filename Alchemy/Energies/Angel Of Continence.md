@@ -1,12 +1,18 @@
 ---
+template: energy
+category:
+  - hermetic_angels
+  - alqvinergias
 aliases:
   - ange de la continence
-tags:
-  - TagDelete/ƒ2
+collections:
+  - "[[The Hermetic Angels]]"
 ---
-In a second your attention is possessed by the activity of your [[Nous|mind]] that seeks and does not find where peace rests, stubbornly seeks answers to what it does not understand and in the pain of its restlessness, the appetite of its desire is insatiable, incontinence drags the unconscious individual to spill its energy unnecessarily. 
+In a second your attention is possessed by the activity of your mind, which seeks and does not find where peace rests; stubborn, it seeks answers to what it does not understand, and in the pain of its restlessness the appetite of its desire is insatiable: incontinence drags you to spill your energy unnecessarily. I am the sweet power that tempers that appetite and returns your attention to its rest.
 
-The Angel Of Continence awakens the intelligence to operate and navigate the phenomena that arise in our relationship with life, it provides the temperance that is necessary to agency and embody the creative flow of the changing cycles. It is not about holding back energy, as constipation collapses the natural cycle of flow, it is about maintaining a relaxed flow that frees and drives ideas to fruition. Continence comes with the sweet and true mastery of reason. 
+The Angel Of Continence awakens the intelligence to act and navigate among the phenomena that arise in our relationship with life, it delivers the temperance necessary to take charge of and embody the creative flow of the changing cycles. To contain energy is not to dam it, because constipation collapses the natural cycle of flow; it is to maintain a relaxed flow that frees ideas and leads them to their form. Continence comes with the sweet and true mastery of reason.
+
+In [[Hermetica XIII - Rebirth|Corpus Hermeticum XIII]] ([[Torments]]), ἐγκράτεια (*enkrateia*) drives out [[Torment Of Incontinence]].
 
 **Continence** may refer to:
 

@@ -1,1 +1,1 @@
-Turns everything to Gold
+Turns everything to [[Gold]]

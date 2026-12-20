@@ -8,7 +8,7 @@ His hand held out for yours as a myriad times past
 And blessed He died for your most sacred sake. 
 But you, shrouded in fancy, clung to illusion 
 In all the artlessness of your shallow dying.
-His Heart opened and bade you enter in Truth 
+His Heart opened and bade you enter in [[Truth]] 
 Yet you turned to dreams in your night
 And forsook Him with but a glance behind.
 Your own bleating beating heart 

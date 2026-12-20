@@ -64,7 +64,7 @@ arrangement: "[[A0463]]"
 ### 3. Maestros visibles
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
 - [[P0007]] : SPDA Reina Orden Sagrada Guerreros Del Arcoíris
 - [[P0009]] : SPDA Robert Detzler
 - [[P0014]] : Mikao Usui
@@ -73,7 +73,7 @@ arrangement: "[[A0463]]"
 - [[P0100]] : Diego De Jesús Cisneros Bermúdez
 
 ### 4. Maestros no visibles
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0637]] : María Corina Machado
 - [[P0792]] : Emily Goetz
 

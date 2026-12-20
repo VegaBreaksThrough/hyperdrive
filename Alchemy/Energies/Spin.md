@@ -4,8 +4,6 @@ aliases:
   - Epiphysis
   - Pineal
   - Pinéale
-tags:
-  - TagDelete/ƒ7
 ---
 The crown = violet = pineal. This Energy is associated with the 7th chakra or the crown chakra. This chakra is visualised as a shining lotus of a thousand petals. In the centre of the lotus is a radiant symbol of pure consciousness. This centre when open is said to give us direct absolute perception of reality. It is a receptor of light and is often depicted in mythology as a pine cone. This Energy is about tuning us to the light of consciousness.
 

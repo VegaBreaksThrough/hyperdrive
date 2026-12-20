@@ -5,7 +5,7 @@ Created: 2026-03-23
 **Me**
 
 Gabriel
-Chérubins
+[[Cherubim|Chérubins]]
 Autolimitation
 FC Spica
 Dulce Rendicion
@@ -18,7 +18,7 @@ Dominion
 Quejas
 Capricorne
 Sueno Reparador
-Angel of Truth
+[[Angel Of Truth|Angel of Truth]]
 
 
 P0003, P0011, P0017

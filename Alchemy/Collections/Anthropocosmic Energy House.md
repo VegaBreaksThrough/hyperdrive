@@ -1,7 +1,7 @@
 ![[Pasted image 20240903235336.png]]
 # Anthropocosmic Energy House
 
-This Energy House assists the realisation of whole-body Enlightenment. It is allowing the True Form the vehicle for Divine Enlightenment to be made manifest. It is given to support us as we begin to transmute the cramped condition and the chemistry of stress into the chemistry of Enlightenment. Therefore this House is all about the spark, the ignitiatory current taking hold. It is [[The Temple Of Man]] and that which allows the Consciousness of existence to be realised as non-separation from the prior condition, which is always, already, eternally the case.
+This Energy House assists the realisation of whole-body Enlightenment. It is allowing the True Form the vehicle for Divine Enlightenment to be made manifest. It is given to support us as we begin to transmute the cramped condition and the chemistry of stress into the chemistry of Enlightenment. Therefore this House is all about the spark, the ignitiatory current taking hold. It is [[The Temple Of Man]] and that which allows the [[Consciousness]] of existence to be realised as non-separation from the prior condition, which is always, already, eternally the case.
 
 # The Central Vial
 
@@ -43,7 +43,7 @@ Central Vial
 
 # The Anthropocosmic Energy House Base
 
-Held within the inscription of the base of the Anthropocosmic House is a configuration of the sacred architecture and evocation of perfect man or the Enlightened One, based on the direct interpretation of the Temple of Luxor. In 1957 Schwaller de Lubicz philosopher "The Temple of Man", imposed a discipline of Pharonic thought and submitted to a journey of awakening during a 12 year period.
+Held within the inscription of the base of the Anthropocosmic House is a configuration of the sacred architecture and evocation of perfect man or the Enlightened One, based on the direct interpretation of the Temple of Luxor. In 1957 Schwaller de Lubicz philosopher "[[The Temple Of Man|The Temple of Man]]", imposed a discipline of Pharonic thought and submitted to a journey of awakening during a 12 year period.
 
 His miraculous interpretation and gnostic awakening left not one inscription, hieroglyph or line untouched. Never before has any human in contemporary time been able to interpret the volumetric current of the ancient Egyptian Pharonoic thought. His awakening and wisdom is synchronistic with Divine Enlightenment. So the evocation of this Temple and its shape, holds the human structure.
 

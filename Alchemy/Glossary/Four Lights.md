@@ -48,4 +48,4 @@ In Mahamudra practice, these Four Lights represent stages of increasingly refine
 
   
 
-Would you like more details about how these lights are cultivated in meditation or their role in the Six Yogas?
+Would you like more details about how these lights are cultivated in meditation or their role in the [[Six Yogas]]?

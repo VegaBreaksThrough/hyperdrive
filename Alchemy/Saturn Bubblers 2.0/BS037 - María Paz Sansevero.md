@@ -61,19 +61,19 @@ arrangement: "[[A0463]]"
 - [[P0000]] : El Maestro Correcto y Perfecto en todo momento
 - [[P0003]] : SPDA Pallisade Vital Movement Mon Dieu
 - [[P0007]] : SPDA Reina Orden Sagrada Guerreros Del Arcoíris
-- [[P0010]] : Rudolf Steiner
+- [[P0010]] : [[Rudolf Steiner]]
 - [[P0020]] : SPDA Leela O'Heart
 - [[P0030]] : Hermes Trismegisto
 - [[P0040]] : SPDA Medou Néter Guerrero Del Arcoíris
 - [[P0179]] : Lionel Messi
-- [[P0631]] : Allan Kardec
+- [[P0631]] : [[P0631|Allan Kardec]]
 - [[P0912]] : Pablo Córdoba
 - [[P0930]] : María Paz Sansevero
 
 ### 4. Maestros no visibles
 - [[P0004]] : SPDA Jessa O'My Heart
-- [[P0005]] : SPDA Adi Da Samraj
-- [[P0011]] : Carl Jung
+- [[P0005]] : SPDA [[Adi Da|Adi Da Samraj]]
+- [[P0011]] : [[Carl Jung]]
 - [[P0014]] : Mikao Usui
 - [[P0015]] : Taita Mayor Querubín Queta
 - [[P0017]] : Taita Óscar Giovanni Queta
@@ -81,7 +81,7 @@ arrangement: "[[A0463]]"
 - [[P0203]] : Donald J. Trump
 - [[P0213]] : Saint Germain
 - [[P0355]] : Sanat Kumara
-- [[P0425]] : Aleister Crowley
+- [[P0425]] : [[Aleister Crowley]]
 - [[P0678]] : Joseph Greenstein
 - [[P1156]] : Vicentino Córdoba Sansevero
 - [[P1157]] : Victoriano Córdoba Sansevero

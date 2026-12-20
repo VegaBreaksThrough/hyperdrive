@@ -48,7 +48,7 @@ When used with another *vial*, [[Slow Glass]] slows events down to enable the pe
 [[Peace On Earth]] - These are the initial four vials that come in the four comers. 
 ### Further options of Vials that can be placed in the four corners
 
-There are many changes possible due to varying the positions of the corner vials which can be drawn from any of the Threshold Pack vials or any specially prepared vials that may be deemed useful to provide a particular nuance of healing and clearing: these options are described below.
+There are many changes possible due to varying the positions of the corner vials which can be drawn from any of [[The Threshold Pack|the Threshold Pack]] vials or any specially prepared vials that may be deemed useful to provide a particular nuance of healing and clearing: these options are described below.
 ### The Chone Vials: One through Four 
 
 [[Chone 1]]- _(Placed in the_ west) _All diseases._
@@ -89,7 +89,7 @@ Is placed in the **Southern** **corners.**
 
 [[Jack and the Beanstalk]]- Is placed in the **Eastern** **corners.**
 
-[[A0464|Pole Star]]- It should _only_ ever be placed in the Northern comers.
+Pole Star- It should _only_ ever be placed in the Northern comers.
 
 [[Snowflake]]- Is placed in the **Western** **corners.**
 

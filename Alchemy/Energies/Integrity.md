@@ -1,4 +1,4 @@
-ƒi(Container of magicians or incarnations; Integrity; Stopping and returning their actions that affect something in the Rainbow Warriors Set, as well as deactivate, transform and liberate their altars)
+ƒi(Container of magicians or incarnations; Integrity; Stopping and returning their actions that affect something in the [[Rainbow Warriors Set]], as well as deactivate, transform and liberate their altars)
 
 • [[Abandonment]]
 
@@ -126,7 +126,7 @@
 
 • [[Self-Destruction]]
 
-• [[Self-Limitation]]
+• Self-Limitation
 
 • [[Self-Punishment]]
 

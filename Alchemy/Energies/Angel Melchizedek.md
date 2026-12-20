@@ -3,7 +3,7 @@ Archangel on high
 Frees slaves from bondage 
 To lower planes of existence
 
-Standing in Truth 
+Standing in [[Truth]] 
 Bringing fire and strength 
 To those who call upon him
 
